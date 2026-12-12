@@ -58,6 +58,7 @@ After the first completed manual role search containing a verified role, Career 
 
 ## Repository layout
 
+- `interview-studio/` — interview preparation foundation: host coaching instructions, an evidence/assessment validation core, and a browser companion for PDF/text intake, spoken-answer capture and manual Career Centre handoff. See its [implementation status](interview-studio/IMPLEMENTATION_STATUS.md) and [QA record](interview-studio/WEB_QA.md). Browser AI transcription and scoring are not connected; this source addition is not a new public plugin release.
 - `plugins/career-command-centre/` — installable plugin.
 - `plugins/career-command-centre/skills/career-command-centre/` — provider-neutral workflow, contracts, scripts and evaluations.
 - `plugins/claude-career-centre/` — native Claude custom-plugin package using the same evidence-safe core.
