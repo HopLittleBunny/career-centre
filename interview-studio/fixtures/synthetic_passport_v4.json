@@ -1,0 +1,77 @@
+{
+  "schema_version": "4.0",
+  "profile": {
+    "name": "Alex Example (fictional)",
+    "headline": "People operations coordinator",
+    "location": "Example City",
+    "contact": [],
+    "work_rights": null
+  },
+  "preferences": {
+    "target_directions": [
+      "People operations"
+    ],
+    "locations": [
+      "Example City"
+    ],
+    "remote_preference": "unknown",
+    "salary_minimum": null,
+    "currency": "AUD",
+    "employment_types": [
+      "permanent"
+    ],
+    "excluded_employers": [],
+    "excluded_role_patterns": [],
+    "selectivity": "focused",
+    "source_preferences": {
+      "strategy": "automatic",
+      "preferred": [],
+      "excluded": []
+    },
+    "document_preferences": {
+      "format_mode": "smart_default",
+      "reference_template_name": null,
+      "page_strategy": "adaptive",
+      "section_order": [],
+      "additional_sections": [],
+      "omitted_sections": [],
+      "cover_letter_mode": "paired",
+      "style_notes": []
+    }
+  },
+  "source_documents": [
+    {
+      "source_id": "SRC-FICTIONAL-CV",
+      "name": "Fictional CV",
+      "source_type": "current_cv",
+      "target_directions": [
+        "People operations"
+      ],
+      "is_primary": true,
+      "ingested_at": "2026-12-12T09:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-FICTIONAL-01",
+      "claim": "Coordinated onboarding checklists.",
+      "safe_wording": "I coordinated onboarding checklists.",
+      "source_type": "current_cv",
+      "source_name": "Fictional CV",
+      "source_excerpt": "Coordinated onboarding checklists.",
+      "confidence": "source_only",
+      "restrictions": [
+        "Do not claim HRIS ownership or invented outcomes."
+      ],
+      "role_relevance": [
+        "People operations"
+      ],
+      "captured_at": "2026-12-12T09:00:00Z"
+    }
+  ],
+  "role_history": [],
+  "application_events": [],
+  "corrections": [],
+  "feedback": [],
+  "updated_at": "2026-12-12T09:00:00Z"
+}

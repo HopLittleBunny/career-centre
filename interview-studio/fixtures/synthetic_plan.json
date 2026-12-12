@@ -1,0 +1,394 @@
+{
+  "schema_version": "1.0",
+  "plan_id": "PLAN-FICTIONAL",
+  "created_at": "2026-12-12T09:00:00Z",
+  "title": "Fictional people operations preparation",
+  "synthetic": true,
+  "candidate": {
+    "schema_version": "1.0",
+    "source_schema_version": "4.0",
+    "passport_fingerprint": "sha256:18fcbe19be10ea20b39da46ca10ca98f89c20048045f72a1457a57e246fe3315",
+    "name": "Alex Example (fictional)",
+    "headline": "People operations coordinator",
+    "claims": [
+      {
+        "evidence_id": "EV-FICTIONAL-01",
+        "claim": "Coordinated onboarding checklists.",
+        "safe_wording": "I coordinated onboarding checklists.",
+        "source_type": "current_cv",
+        "source_name": "Fictional CV",
+        "source_excerpt": "Coordinated onboarding checklists.",
+        "confidence": "source_only",
+        "restrictions": [
+          "Do not claim HRIS ownership or invented outcomes."
+        ],
+        "captured_at": "2026-12-12T09:00:00Z",
+        "claim_fingerprint": "sha256:dfb20aa4eae427ddfbc4f4df55c955c07401132999b3fb55e04edd6537ee1c17"
+      }
+    ],
+    "corrections_fingerprint": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "verification": "candidate_provided_not_independently_verified"
+  },
+  "sources": [
+    {
+      "source_id": "SRC-JD",
+      "kind": "job_description",
+      "name": "Fictional job description",
+      "uri": "https://example.org/fictional-role",
+      "retrieved_at": "2026-12-12T09:00:00Z",
+      "text": "Coordinate accurate onboarding. Explain process decisions to stakeholders.",
+      "fingerprint": "sha256:107ee5c971bad3e10522bf6637e7f71c2a917294dbfccffe99d56af6afb678d4"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "REQ-1",
+      "text": "Coordinate accurate onboarding.",
+      "essential": true,
+      "basis": "explicit",
+      "inference_reason": null,
+      "evidence_requirement": "transfer_acceptable",
+      "source_spans": [
+        {
+          "source_id": "SRC-JD",
+          "start": 0,
+          "end": 31,
+          "quote": "Coordinate accurate onboarding."
+        }
+      ]
+    },
+    {
+      "requirement_id": "REQ-2",
+      "text": "Explain process decisions to stakeholders.",
+      "essential": true,
+      "basis": "explicit",
+      "inference_reason": null,
+      "evidence_requirement": "transfer_acceptable",
+      "source_spans": [
+        {
+          "source_id": "SRC-JD",
+          "start": 32,
+          "end": 74,
+          "quote": "Explain process decisions to stakeholders."
+        }
+      ]
+    }
+  ],
+  "competencies": [
+    {
+      "competency_id": "COMP-1",
+      "name": "Onboarding judgment",
+      "definition": "Demonstrates onboarding judgment at coordinator level.",
+      "critical": true,
+      "requirement_ids": [
+        "REQ-1"
+      ],
+      "weight": 1,
+      "weight_rationale": null
+    },
+    {
+      "competency_id": "COMP-2",
+      "name": "Stakeholder communication",
+      "definition": "Demonstrates stakeholder communication at coordinator level.",
+      "critical": true,
+      "requirement_ids": [
+        "REQ-2"
+      ],
+      "weight": 1,
+      "weight_rationale": null
+    }
+  ],
+  "evidence_map": [
+    {
+      "requirement_id": "REQ-1",
+      "status": "direct",
+      "evidence_ids": [
+        "EV-FICTIONAL-01"
+      ],
+      "note": "Candidate-provided CV claim; not independently verified."
+    },
+    {
+      "requirement_id": "REQ-2",
+      "status": "adjacent",
+      "evidence_ids": [
+        "EV-FICTIONAL-01"
+      ],
+      "note": "Onboarding coordination is adjacent; specific stakeholder example needs preparation."
+    }
+  ],
+  "rubrics": [
+    {
+      "rubric_id": "RUB-1",
+      "version": "1",
+      "competency_id": "COMP-1",
+      "weight_rationale": null,
+      "criteria": [
+        {
+          "criterion_id": "relevance",
+          "name": "Answers the role-specific question",
+          "weight": 1,
+          "anchors": {
+            "1": "No relevant approach described.",
+            "2": "Some relevance, major gaps.",
+            "3": "A workable relevant approach.",
+            "4": "A clear approach with reasons.",
+            "5": "A precise approach with relevant limitations."
+          }
+        },
+        {
+          "criterion_id": "reasoning",
+          "name": "Explains decisions and boundaries",
+          "weight": 1,
+          "anchors": {
+            "1": "No decision reasoning supplied.",
+            "2": "Names an action without explaining it.",
+            "3": "Explains the main decision.",
+            "4": "Explains trade-offs and escalation.",
+            "5": "Explains trade-offs, checks and learning."
+          }
+        }
+      ],
+      "fingerprint": "sha256:b3dc7776e9a0c97f6f4d852cf3dd28f92df066ea046c01483cd7570c952220e3"
+    },
+    {
+      "rubric_id": "RUB-2",
+      "version": "1",
+      "competency_id": "COMP-2",
+      "weight_rationale": null,
+      "criteria": [
+        {
+          "criterion_id": "relevance",
+          "name": "Answers the role-specific question",
+          "weight": 1,
+          "anchors": {
+            "1": "No relevant approach described.",
+            "2": "Some relevance, major gaps.",
+            "3": "A workable relevant approach.",
+            "4": "A clear approach with reasons.",
+            "5": "A precise approach with relevant limitations."
+          }
+        },
+        {
+          "criterion_id": "reasoning",
+          "name": "Explains decisions and boundaries",
+          "weight": 1,
+          "anchors": {
+            "1": "No decision reasoning supplied.",
+            "2": "Names an action without explaining it.",
+            "3": "Explains the main decision.",
+            "4": "Explains trade-offs and escalation.",
+            "5": "Explains trade-offs, checks and learning."
+          }
+        }
+      ],
+      "fingerprint": "sha256:b47187f5445532b5f3601b97ed6545d0c83be27bd6ea270c77f236e9c467346e"
+    }
+  ],
+  "question_families": [
+    {
+      "family_id": "FAM-1-0",
+      "competency_id": "COMP-1",
+      "purpose": "Independent scenario 0 for onboarding judgment."
+    },
+    {
+      "family_id": "FAM-1-1",
+      "competency_id": "COMP-1",
+      "purpose": "Independent scenario 1 for onboarding judgment."
+    },
+    {
+      "family_id": "FAM-1-2",
+      "competency_id": "COMP-1",
+      "purpose": "Independent scenario 2 for onboarding judgment."
+    },
+    {
+      "family_id": "FAM-1-3",
+      "competency_id": "COMP-1",
+      "purpose": "Independent scenario 3 for onboarding judgment."
+    },
+    {
+      "family_id": "FAM-1-4",
+      "competency_id": "COMP-1",
+      "purpose": "Independent scenario 4 for onboarding judgment."
+    },
+    {
+      "family_id": "FAM-2-0",
+      "competency_id": "COMP-2",
+      "purpose": "Independent scenario 0 for stakeholder communication."
+    },
+    {
+      "family_id": "FAM-2-1",
+      "competency_id": "COMP-2",
+      "purpose": "Independent scenario 1 for stakeholder communication."
+    },
+    {
+      "family_id": "FAM-2-2",
+      "competency_id": "COMP-2",
+      "purpose": "Independent scenario 2 for stakeholder communication."
+    },
+    {
+      "family_id": "FAM-2-3",
+      "competency_id": "COMP-2",
+      "purpose": "Independent scenario 3 for stakeholder communication."
+    },
+    {
+      "family_id": "FAM-2-4",
+      "competency_id": "COMP-2",
+      "purpose": "Independent scenario 4 for stakeholder communication."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q-1-0",
+      "family_id": "FAM-1-0",
+      "text": "Fictional scenario 0: how would you demonstrate onboarding judgment when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-1",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-1-1",
+      "family_id": "FAM-1-1",
+      "text": "Fictional scenario 1: how would you demonstrate onboarding judgment when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-1",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-1-2",
+      "family_id": "FAM-1-2",
+      "text": "Fictional scenario 2: how would you demonstrate onboarding judgment when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-1",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-1-3",
+      "family_id": "FAM-1-3",
+      "text": "Fictional scenario 3: how would you demonstrate onboarding judgment when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-1",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-1-4",
+      "family_id": "FAM-1-4",
+      "text": "Fictional scenario 4: how would you demonstrate onboarding judgment when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-1",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-2-0",
+      "family_id": "FAM-2-0",
+      "text": "Fictional scenario 0: how would you demonstrate stakeholder communication when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-2",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-2-1",
+      "family_id": "FAM-2-1",
+      "text": "Fictional scenario 1: how would you demonstrate stakeholder communication when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-2",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-2-2",
+      "family_id": "FAM-2-2",
+      "text": "Fictional scenario 2: how would you demonstrate stakeholder communication when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-2",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-2-3",
+      "family_id": "FAM-2-3",
+      "text": "Fictional scenario 3: how would you demonstrate stakeholder communication when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-2",
+      "rubric_version": "1"
+    },
+    {
+      "question_id": "Q-2-4",
+      "family_id": "FAM-2-4",
+      "text": "Fictional scenario 4: how would you demonstrate stakeholder communication when a deadline conflicts with accuracy?",
+      "type": "situational",
+      "modes": [
+        "practice",
+        "diagnostic",
+        "assessment"
+      ],
+      "rubric_id": "RUB-2",
+      "rubric_version": "1"
+    }
+  ],
+  "prior_exposed_family_ids": [],
+  "readiness_policy": {
+    "critical_min_families": 2,
+    "other_min_families": 1,
+    "minimum_coverage": 0.8,
+    "target_rating": 3,
+    "require_resolved_essential_evidence": true,
+    "policy_status": "proposed_unvalidated_coaching_policy"
+  },
+  "modules": [
+    {
+      "module_id": "MOD-1",
+      "title": "Your role evidence",
+      "competency_ids": [
+        "COMP-1",
+        "COMP-2"
+      ],
+      "learning_objective": "Explain confirmed examples and identify missing details.",
+      "source_ids": [
+        "SRC-JD"
+      ]
+    }
+  ]
+}

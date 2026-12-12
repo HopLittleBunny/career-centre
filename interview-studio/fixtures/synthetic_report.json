@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "plan_id": "PLAN-FICTIONAL",
+  "session_id": "SESSION-FICTIONAL",
+  "status": "provisional_target_met",
+  "latest_assessment_run_id": "RUN-1",
+  "weighted_coverage": 1.0,
+  "observed_content_index": 50.0,
+  "competencies": [
+    {
+      "competency_id": "COMP-1",
+      "name": "Onboarding judgment",
+      "critical": true,
+      "weight": 1,
+      "rated_distinct_families": 2,
+      "required_families": 2,
+      "coverage_status": "sufficient",
+      "content_rating": 3.0,
+      "content_index": 50.0
+    },
+    {
+      "competency_id": "COMP-2",
+      "name": "Stakeholder communication",
+      "critical": true,
+      "weight": 1,
+      "rated_distinct_families": 2,
+      "required_families": 2,
+      "coverage_status": "sufficient",
+      "content_rating": 3.0,
+      "content_index": 50.0
+    }
+  ],
+  "attempts": [
+    {
+      "attempt_id": "ATT-Q-1-0-RUN-1",
+      "run_id": "RUN-1",
+      "mode": "assessment",
+      "question_id": "Q-1-0",
+      "transcript_revision_id": "REV-ATT-Q-1-0-RUN-1",
+      "rating_status": "rated",
+      "content_rating": 3.0,
+      "content_index": 50.0,
+      "assistance": "none",
+      "eligible_for_current_assessment": true,
+      "assessment_exclusion_reasons": [],
+      "delivery_observations": null
+    },
+    {
+      "attempt_id": "ATT-Q-1-1-RUN-1",
+      "run_id": "RUN-1",
+      "mode": "assessment",
+      "question_id": "Q-1-1",
+      "transcript_revision_id": "REV-ATT-Q-1-1-RUN-1",
+      "rating_status": "rated",
+      "content_rating": 3.0,
+      "content_index": 50.0,
+      "assistance": "none",
+      "eligible_for_current_assessment": true,
+      "assessment_exclusion_reasons": [],
+      "delivery_observations": null
+    },
+    {
+      "attempt_id": "ATT-Q-2-0-RUN-1",
+      "run_id": "RUN-1",
+      "mode": "assessment",
+      "question_id": "Q-2-0",
+      "transcript_revision_id": "REV-ATT-Q-2-0-RUN-1",
+      "rating_status": "rated",
+      "content_rating": 3.0,
+      "content_index": 50.0,
+      "assistance": "none",
+      "eligible_for_current_assessment": true,
+      "assessment_exclusion_reasons": [],
+      "delivery_observations": null
+    },
+    {
+      "attempt_id": "ATT-Q-2-1-RUN-1",
+      "run_id": "RUN-1",
+      "mode": "assessment",
+      "question_id": "Q-2-1",
+      "transcript_revision_id": "REV-ATT-Q-2-1-RUN-1",
+      "rating_status": "rated",
+      "content_rating": 3.0,
+      "content_index": 50.0,
+      "assistance": "none",
+      "eligible_for_current_assessment": true,
+      "assessment_exclusion_reasons": [],
+      "delivery_observations": null
+    }
+  ],
+  "evidence_gaps": [],
+  "blockers": [],
+  "score_meaning": "Coaching index for observed answers, not probability of hiring or verified capability.",
+  "policy_status": "proposed_unvalidated_coaching_policy",
+  "exposure_scope": "Only the plan and supplied session history; external prior practice cannot be detected.",
+  "integrity_scope": "Hash chain detects mismatches and API appends preserve prior records; it is not authenticated against someone rebuilding the chain.",
+  "evidence_scope": "Literal source/transcript binding checks provenance pointers, not truth or whether an interpretation follows from a quote.",
+  "family_scope": "Distinctness is checked by supplied family IDs; authors must review semantic overlap and exposure classification.",
+  "last_event_hash": "sha256:42151d9fa7718d261d575d51098e21d8ab43963dc892ebf697ac19d2fbfbdcf6"
+}

@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "session_id": "SESSION-FICTIONAL",
+  "plan_fingerprint": "sha256:ae11a6460fc028a096c17080c76932ace9eb928e9dddb3dee86789bcb7fd37ef",
+  "created_at": "2026-12-12T09:00:00Z",
+  "prior_exposed_family_ids": [],
+  "history_basis": "plan_only",
+  "events": [
+    {
+      "event_id": "EVENT-1",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "run_started",
+      "payload": {
+        "run_id": "RUN-1",
+        "mode": "assessment"
+      },
+      "sequence": 1,
+      "previous_hash": "sha256:1cb77f0db24fb04efcdfce120025b823f11169a896cc23ab65bfd9a80c1499eb",
+      "event_hash": "sha256:16b1c7c915b7ab570ad52e98d4818182c1fa530dfa2dd4222c46217ea56bcbaf"
+    },
+    {
+      "event_id": "EVENT-2",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "question_presented",
+      "payload": {
+        "run_id": "RUN-1",
+        "question_id": "Q-1-0"
+      },
+      "sequence": 2,
+      "previous_hash": "sha256:16b1c7c915b7ab570ad52e98d4818182c1fa530dfa2dd4222c46217ea56bcbaf",
+      "event_hash": "sha256:bb7ab6efe7ef0c308e6c0b1635b679f5563e608a2ebe9a4ed3398dce9146c0d8"
+    },
+    {
+      "event_id": "EVENT-3",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "attempt_submitted",
+      "payload": {
+        "attempt_id": "ATT-Q-1-0-RUN-1",
+        "presentation_event_id": "EVENT-2",
+        "transcript_revision_id": "REV-ATT-Q-1-0-RUN-1",
+        "text": "I would check the missing information, explain the risk, and agree a safe next step.",
+        "input_mode": "written",
+        "capture_quality": "usable",
+        "delivery": null,
+        "assistance": "none"
+      },
+      "sequence": 3,
+      "previous_hash": "sha256:bb7ab6efe7ef0c308e6c0b1635b679f5563e608a2ebe9a4ed3398dce9146c0d8",
+      "event_hash": "sha256:f3d8ac566341f3c0ffde00e13e47f21da034fa3819d38a4c20f2eec0dcd86f4e"
+    },
+    {
+      "event_id": "EVENT-4",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "rating_recorded",
+      "payload": {
+        "rating_id": "RATE-ATT-Q-1-0-RUN-1",
+        "attempt_id": "ATT-Q-1-0-RUN-1",
+        "transcript_revision_id": "REV-ATT-Q-1-0-RUN-1",
+        "rubric_id": "RUB-1",
+        "rubric_version": "1",
+        "evaluator": {
+          "kind": "human",
+          "identifier": "fictional-fixture-author",
+          "version": "1"
+        },
+        "status": "rated",
+        "criteria": [
+          {
+            "criterion_id": "relevance",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          },
+          {
+            "criterion_id": "reasoning",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          }
+        ],
+        "feedback_claims": [],
+        "unsupported_claims": []
+      },
+      "sequence": 4,
+      "previous_hash": "sha256:f3d8ac566341f3c0ffde00e13e47f21da034fa3819d38a4c20f2eec0dcd86f4e",
+      "event_hash": "sha256:31756f7da0b8a2de580a9c1b7f5fc3ece69dfff403ae124a3aeaabf07f305776"
+    },
+    {
+      "event_id": "EVENT-5",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "question_presented",
+      "payload": {
+        "run_id": "RUN-1",
+        "question_id": "Q-1-1"
+      },
+      "sequence": 5,
+      "previous_hash": "sha256:31756f7da0b8a2de580a9c1b7f5fc3ece69dfff403ae124a3aeaabf07f305776",
+      "event_hash": "sha256:038a0b4ec07e7c2dd29e2fceb106b4a68293d85708364e69aa54fe4d61e23591"
+    },
+    {
+      "event_id": "EVENT-6",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "attempt_submitted",
+      "payload": {
+        "attempt_id": "ATT-Q-1-1-RUN-1",
+        "presentation_event_id": "EVENT-5",
+        "transcript_revision_id": "REV-ATT-Q-1-1-RUN-1",
+        "text": "I would check the missing information, explain the risk, and agree a safe next step.",
+        "input_mode": "written",
+        "capture_quality": "usable",
+        "delivery": null,
+        "assistance": "none"
+      },
+      "sequence": 6,
+      "previous_hash": "sha256:038a0b4ec07e7c2dd29e2fceb106b4a68293d85708364e69aa54fe4d61e23591",
+      "event_hash": "sha256:e0657feab9bf82d629d64dd0ba3c5579b1cb1f8e5a8d85bd0f1cff51369fc6db"
+    },
+    {
+      "event_id": "EVENT-7",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "rating_recorded",
+      "payload": {
+        "rating_id": "RATE-ATT-Q-1-1-RUN-1",
+        "attempt_id": "ATT-Q-1-1-RUN-1",
+        "transcript_revision_id": "REV-ATT-Q-1-1-RUN-1",
+        "rubric_id": "RUB-1",
+        "rubric_version": "1",
+        "evaluator": {
+          "kind": "human",
+          "identifier": "fictional-fixture-author",
+          "version": "1"
+        },
+        "status": "rated",
+        "criteria": [
+          {
+            "criterion_id": "relevance",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          },
+          {
+            "criterion_id": "reasoning",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          }
+        ],
+        "feedback_claims": [],
+        "unsupported_claims": []
+      },
+      "sequence": 7,
+      "previous_hash": "sha256:e0657feab9bf82d629d64dd0ba3c5579b1cb1f8e5a8d85bd0f1cff51369fc6db",
+      "event_hash": "sha256:b18a4cf70950825c8574728654044c944e72ac1814361c52bc8ac7b03b031baf"
+    },
+    {
+      "event_id": "EVENT-8",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "question_presented",
+      "payload": {
+        "run_id": "RUN-1",
+        "question_id": "Q-2-0"
+      },
+      "sequence": 8,
+      "previous_hash": "sha256:b18a4cf70950825c8574728654044c944e72ac1814361c52bc8ac7b03b031baf",
+      "event_hash": "sha256:e173a804cac955d847358449381bb18c3feabecd2a93a6a08967e8779f098a38"
+    },
+    {
+      "event_id": "EVENT-9",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "attempt_submitted",
+      "payload": {
+        "attempt_id": "ATT-Q-2-0-RUN-1",
+        "presentation_event_id": "EVENT-8",
+        "transcript_revision_id": "REV-ATT-Q-2-0-RUN-1",
+        "text": "I would check the missing information, explain the risk, and agree a safe next step.",
+        "input_mode": "written",
+        "capture_quality": "usable",
+        "delivery": null,
+        "assistance": "none"
+      },
+      "sequence": 9,
+      "previous_hash": "sha256:e173a804cac955d847358449381bb18c3feabecd2a93a6a08967e8779f098a38",
+      "event_hash": "sha256:ac2a8efec5d3d82df1d41bab5dd2354e62c2c0bd5bb5b4b9bae9a758cae97b08"
+    },
+    {
+      "event_id": "EVENT-10",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "rating_recorded",
+      "payload": {
+        "rating_id": "RATE-ATT-Q-2-0-RUN-1",
+        "attempt_id": "ATT-Q-2-0-RUN-1",
+        "transcript_revision_id": "REV-ATT-Q-2-0-RUN-1",
+        "rubric_id": "RUB-2",
+        "rubric_version": "1",
+        "evaluator": {
+          "kind": "human",
+          "identifier": "fictional-fixture-author",
+          "version": "1"
+        },
+        "status": "rated",
+        "criteria": [
+          {
+            "criterion_id": "relevance",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          },
+          {
+            "criterion_id": "reasoning",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          }
+        ],
+        "feedback_claims": [],
+        "unsupported_claims": []
+      },
+      "sequence": 10,
+      "previous_hash": "sha256:ac2a8efec5d3d82df1d41bab5dd2354e62c2c0bd5bb5b4b9bae9a758cae97b08",
+      "event_hash": "sha256:335bb2f230e2be2837674f7333fd1a9923b5bea1f2e5010587f6258950313e6d"
+    },
+    {
+      "event_id": "EVENT-11",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "question_presented",
+      "payload": {
+        "run_id": "RUN-1",
+        "question_id": "Q-2-1"
+      },
+      "sequence": 11,
+      "previous_hash": "sha256:335bb2f230e2be2837674f7333fd1a9923b5bea1f2e5010587f6258950313e6d",
+      "event_hash": "sha256:bcba27bbb8a13ac5584cd208be4b503cced4ddaaf895af60ebc58e4a30055349"
+    },
+    {
+      "event_id": "EVENT-12",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "attempt_submitted",
+      "payload": {
+        "attempt_id": "ATT-Q-2-1-RUN-1",
+        "presentation_event_id": "EVENT-11",
+        "transcript_revision_id": "REV-ATT-Q-2-1-RUN-1",
+        "text": "I would check the missing information, explain the risk, and agree a safe next step.",
+        "input_mode": "written",
+        "capture_quality": "usable",
+        "delivery": null,
+        "assistance": "none"
+      },
+      "sequence": 12,
+      "previous_hash": "sha256:bcba27bbb8a13ac5584cd208be4b503cced4ddaaf895af60ebc58e4a30055349",
+      "event_hash": "sha256:745d6d7830c3f24842ef25583676c53acc6329af20cf7cd8522ffa05159486e0"
+    },
+    {
+      "event_id": "EVENT-13",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "rating_recorded",
+      "payload": {
+        "rating_id": "RATE-ATT-Q-2-1-RUN-1",
+        "attempt_id": "ATT-Q-2-1-RUN-1",
+        "transcript_revision_id": "REV-ATT-Q-2-1-RUN-1",
+        "rubric_id": "RUB-2",
+        "rubric_version": "1",
+        "evaluator": {
+          "kind": "human",
+          "identifier": "fictional-fixture-author",
+          "version": "1"
+        },
+        "status": "rated",
+        "criteria": [
+          {
+            "criterion_id": "relevance",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          },
+          {
+            "criterion_id": "reasoning",
+            "rating": 3,
+            "rationale": "Synthetic supplied rating for contract testing, not model evaluation.",
+            "evidence_status": "demonstrated",
+            "evidence_spans": [
+              {
+                "start": 0,
+                "end": 84,
+                "quote": "I would check the missing information, explain the risk, and agree a safe next step."
+              }
+            ]
+          }
+        ],
+        "feedback_claims": [],
+        "unsupported_claims": []
+      },
+      "sequence": 13,
+      "previous_hash": "sha256:745d6d7830c3f24842ef25583676c53acc6329af20cf7cd8522ffa05159486e0",
+      "event_hash": "sha256:89f61e3ea2116efce6be6e4cc59d3e9d39ac53801fa6117307de263eeff2cef6"
+    },
+    {
+      "event_id": "EVENT-14",
+      "at": "2026-12-12T09:00:00Z",
+      "type": "run_completed",
+      "payload": {
+        "run_id": "RUN-1"
+      },
+      "sequence": 14,
+      "previous_hash": "sha256:89f61e3ea2116efce6be6e4cc59d3e9d39ac53801fa6117307de263eeff2cef6",
+      "event_hash": "sha256:42151d9fa7718d261d575d51098e21d8ab43963dc892ebf697ac19d2fbfbdcf6"
+    }
+  ]
+}

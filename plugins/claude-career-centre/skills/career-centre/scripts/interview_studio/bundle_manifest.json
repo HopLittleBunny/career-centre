@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "files": {
+    "core/__init__.py": "b8ed1fedc73e61e737bba0b592c35a80496e1ca5bfaee7cb08c9aa05c4a8dff8",
+    "core/engine.py": "4d177b0ba4955f91fb46b68ba34809cd61a221b48a365bd869454ed218159815",
+    "core/cli.py": "626a3f3ab833f7b7d4ce33df207925bfd5992a8161a2ad76e399094ec0516682",
+    "core/requirements.txt": "4046ca1e3a64f4ea791fb4fb3d8566242086ff1c8e2431e2c349e1052ffc6ba0",
+    "schemas/plan.schema.json": "b620a184af6dcd653a30cc4495dfa56dadd8cf03fe737d34d7ca69023c9a1031",
+    "schemas/session.schema.json": "d10138cb589af98749db61fef7d516535efe8e1764f36f31f0fca7a97850c172",
+    "schemas/career_passport_v4.schema.json": "7b35dab42e12559dd9102d1c0efc13e3e65c2a638453739fb92df351b1639f81"
+  }
+}
