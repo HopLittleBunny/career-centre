@@ -1,0 +1,443 @@
+body.warm-site {
+  --door-navy: #07133d;
+  --door-navy-deep: #050f37;
+  --door-ink: #101d43;
+  --door-cream: #f6f8ff;
+  --door-paper: white;
+  --door-sage: #edf4ff;
+  --door-peach: #eff3ff;
+  --door-line: #d5dbea;
+  --door-teal: #103bd6;
+  --door-orange: #1744ee;
+  --door-muted: #465374;
+  --blue: #0638f4;
+}
+.desk,
+.horizon,
+.studio,
+#session {
+  color: #060f35;
+  font:
+    18px/1.35 Manrope,
+    Arial,
+    sans-serif;
+}
+.desk,
+.desk nav,
+.wordmark,
+.goRow,
+.verdictBody,
+.studio,
+.studio button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.desk {
+  height: 78px;
+  padding: 0 3.6%;
+  border-bottom: 1px solid #d2daec;
+  font-weight: 700;
+  background: white;
+}
+.desk details {
+  display: none;
+}
+.desk nav {
+  gap: 3.5vw;
+}
+.desk a,
+.goRow a {
+  color: inherit;
+  text-decoration: none;
+}
+.desk a:hover,
+.goRow a:hover,
+.verdict button:hover {
+  text-decoration: underline;
+}
+.wordmark {
+  font-weight: 800;
+  font-size: clamp(22px, 2.2vw, 36px);
+  letter-spacing: -0.06em;
+  gap: 12px;
+}
+.wordmark i {
+  width: 0.9em;
+  height: 1.25em;
+  background:
+    radial-gradient(circle at 78% 48%, white 5%, transparent 6%),
+    linear-gradient(155deg, var(--blue) 76%, #ff8938 77%);
+  clip-path: polygon(0 22%, 90% 0, 90% 80%, 100% 100%, 0 100%);
+}
+.desk .go,
+.goRow .go,
+#session .go {
+  display: inline-block;
+  font: 700 1em Arial;
+  padding: 0.8em 1.25em;
+  background: #07143e;
+  border-radius: 8px;
+  color: white;
+  border: 0;
+  text-decoration: none;
+}
+.horizon {
+  display: grid;
+  grid-template-columns: 40% 37%;
+  column-gap: 3%;
+  align-content: center;
+  min-height: clamp(580px, 46vw, 800px);
+  padding: 4vw 3.6%;
+  background:
+    linear-gradient(90deg, white 31%, transparent 64%),
+    url(doorway.webp) right center/69% 100% no-repeat white;
+}
+.pitch strong,
+.verdict strong {
+  font: bold clamp(12px, 1.15vw, 18px) Arial;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.pitch strong:before {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  border-top: 4px solid #f68122;
+  vertical-align: middle;
+  margin-right: 0.8em;
+}
+.pitch h1 {
+  font:
+    800 min(7.45vw, 130px) / 1 Manrope,
+    Arial,
+    sans-serif;
+  color: inherit;
+  letter-spacing: -0.075em;
+  margin: 0.23em 0 0.19em;
+}
+.pitch em {
+  font: bold italic 1.16em/0.9 Georgia;
+  color: var(--blue);
+}
+.pitch p {
+  font: clamp(19px, 1.85vw, 32px) / 1.3 Georgia;
+  margin: 0;
+  max-width: 21em;
+  color: #0c173e;
+}
+.goRow {
+  align-self: end;
+  justify-content: start;
+  flex-wrap: wrap;
+  gap: 2vw;
+  font-size: clamp(16px, 1.45vw, 26px);
+  margin-top: 2vw;
+}
+.goRow .go,
+#session .go {
+  background: var(--blue);
+}
+.goRow a {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  font-weight: 700;
+}
+.goRow small {
+  display: block;
+  font-size: 0.75em;
+  max-width: 90%;
+}
+.verdict {
+  align-self: center;
+  grid-area: 1/2/3/3;
+  background: #fffffff7;
+  border: 1px solid #cbd6ed;
+  border-radius: 14px;
+  box-shadow: 0 18px 44px #09287736;
+  padding: 1.9vw;
+  font-size: clamp(15px, 1.25vw, 23px);
+}
+.verdict strong,
+.verdict button {
+  color: var(--blue);
+}
+.verdict h2 {
+  font:
+    800 1.75em/1.1 Manrope,
+    Arial,
+    sans-serif;
+  color: inherit;
+  margin: 0.28em 0;
+  letter-spacing: -0.05em;
+}
+.verdictBody {
+  gap: 2em;
+  border-block: 1px solid #ced5e3;
+  padding: 1em 0;
+  margin-top: 1em;
+}
+.measure {
+  font-size: 0.78em;
+  text-align: center;
+  font-weight: 700;
+}
+.measure b {
+  display: grid;
+  place-items: center;
+  width: 4.1em;
+  aspect-ratio: 1;
+  background:
+    radial-gradient(circle, white 55%, transparent 56%),
+    conic-gradient(var(--blue) 78%, #e4e9f4 0);
+  border-radius: 100%;
+  font-size: 1.9em;
+  margin-bottom: 0.2em;
+}
+.verdictBody > div + div {
+  border-left: 1px solid #ced5e3;
+  padding-left: 1.25em;
+}
+.verdictBody > div + div b {
+  display: block;
+  color: #003c2e;
+  margin-bottom: 0.4em;
+  font-size: 1.16em;
+}
+.verdictBody > div + div b:before {
+  content: "";
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  background: #88e7a8;
+  margin-right: 0.45em;
+}
+.verdict dl {
+  display: grid;
+  grid-template-columns: 38% 62%;
+  margin: 0 0 0.6em;
+}
+.verdict dt,
+.verdict dd {
+  padding: 0.62em 0;
+  border-bottom: 1px solid #ced5e3;
+  margin: 0;
+}
+.verdict dt {
+  font-weight: 800;
+}
+.verdict button,
+.studio button,
+#session button,
+.goRow button {
+  font: inherit;
+  cursor: pointer;
+}
+.verdict button {
+  background: none;
+  padding: 0.3em 0;
+  border: 0;
+  font-weight: 700;
+}
+.studio {
+  padding: 2.5vw 3.6%;
+  background: #061139;
+  color: white;
+  gap: 1.25vw;
+}
+.studio > div {
+  border-right: 1px solid #ffffff85;
+  padding-right: 3vw;
+}
+.studio h2 {
+  font: bold 3.25vw Georgia;
+  color: white;
+  margin: 0;
+  letter-spacing: -0.045em;
+}
+.studio button {
+  justify-content: center;
+  gap: 0.65em;
+  flex: 1 0 auto;
+  background: none;
+  border: 1px solid #bbc7e7;
+  color: white;
+  font: bold 1.22vw Arial;
+  border-radius: 9px;
+  padding: 1.15em 0.6em;
+}
+.studio button:hover,
+.go:hover {
+  filter: brightness(1.25);
+  background-color: #143cc7;
+}
+#session {
+  width: min(92%, 560px);
+  margin: auto;
+  padding: 28px;
+  border: none;
+  border-radius: 14px;
+}
+#session::backdrop {
+  background: #03133e99;
+}
+#session h2 {
+  font: bold 32px Georgia;
+  margin: 0 0 16px;
+}
+#session button {
+  background: none;
+  color: var(--blue);
+  border: 0;
+  font-weight: bold;
+  padding: 10px;
+}
+#session form {
+  float: right;
+  font-size: 26px;
+}
+#session p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+#starter {
+  padding: 16px;
+  background: #eef3ff;
+  white-space: pre-line;
+}
+#session .go {
+  font-size: 16px;
+  float: right;
+}
+@media (max-width: 950px) {
+  .desk {
+    height: 62px;
+    padding: 0 5%;
+  }
+  .desk > .go,
+  .desk > nav,
+  .pitch p,
+  .goRow small {
+    display: none;
+  }
+  .desk details {
+    display: block;
+    position: relative;
+    z-index: 4;
+  }
+  .desk summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 10px;
+    font-size: 22px;
+  }
+  .desk details nav {
+    display: grid;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    width: 200px;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 6px 22px #0002;
+  }
+  .horizon {
+    display: block;
+    background: linear-gradient(125deg, white 34%, #d1e0ff);
+    min-height: 0;
+    padding: 20px max(5%, (100% - 500px)/2);
+  }
+  .pitch h1 {
+    font-size: clamp(44px, 12vw, 64px);
+    margin: 9px 0 18px;
+  }
+  .pitch strong,
+  .verdict strong {
+    font-size: 11px;
+  }
+  .verdict {
+    padding: 16px;
+    font-size: 14px;
+  }
+  .verdict h2 {
+    font-size: 1.5em;
+  }
+  .verdictBody {
+    gap: 1em;
+    padding: 10px 0;
+    margin-top: 8px;
+  }
+  .verdict dl {
+    margin: 0;
+  }
+  .verdict button {
+    padding: 10px 0 0;
+  }
+  .goRow {
+    justify-content: space-between;
+    font-size: clamp(13px, 3.7vw, 18px);
+    margin-top: 18px;
+  }
+  .studio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 20px max(5%, (100% - 500px)/2);
+  }
+  .studio > div {
+    grid-column: span 2;
+    border: none;
+    font-size: 14px;
+  }
+  .studio h2 {
+    font-size: 28px;
+  }
+  .studio button {
+    font-size: 14px;
+    padding: 13px 2px;
+  }
+  .studio button span {
+    font-size: 17px;
+  }
+}
+@media (max-width: 380px) {
+  .studio button span {
+    display: none;
+  }
+}
+.workflow-ribbon,
+.market-card.australia-card,
+.trust-pairs article,
+.faq-section {
+  background: #f3f6fe;
+}
+.warm-site main h2:not(.studio h2, .verdict h2, #sessionName) {
+  font-family: Georgia, serif;
+  letter-spacing: -0.045em;
+  line-height: 1.06;
+  font-size: clamp(32px, 4.1vw, 66px);
+}
+.warm-site main h3 {
+  font-family: Manrope, Arial, sans-serif;
+  letter-spacing: -0.03em;
+  font-size: clamp(18px, 1.5vw, 25px);
+}
+.warm-site :focus-visible {
+  outline: 3px solid #ec701c;
+  outline-offset: 3px;
+}
+@media (max-width: 950px) {
+  .studio {
+    padding-block: 15px;
+  }
+  .verdictBody {
+    margin-top: 5px;
+  }
+  .verdict button {
+    padding-top: 6px;
+  }
+  .horizon {
+    padding-block: 16px;
+  }
+}

@@ -3,59 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A global career plugin for honest CV review, verified role search, tailored Word applications and recurring searches inside ChatGPT or Claude.">
-  <title>Career Centre | Better-fit roles. Stronger applications.</title>
+  <meta name="description" content="Check a job against your experience, build a tailored application and start interview preparation with four guided chat prompts.">
+  <title>Career Centre | Check a role, tailor your CV and prepare for interviews</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/home.js"></script>
 </head>
 <body class="warm-site">
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header warm-header">
-    <div class="shell nav">
-      <a class="brand warm-brand" href="index.html" aria-label="Career Centre home">
-        <img src="assets/icon.png" alt="">
-        <span class="brand-lockup"><strong>Career Centre</strong><small>by Amit Sharma</small></span>
-      </a>
-      <nav class="nav-links warm-nav" aria-label="Primary navigation">
-        <a href="how-it-works.html">See how it works</a>
-        <a href="#application-pack">What you get</a>
-        <a href="#global">Global</a>
-        <a href="#trust">Trust</a>
-        <a href="#faq">FAQ</a>
-        <a class="nav-install warm-install" href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" rel="noreferrer">Install free on ChatGPT <span aria-hidden="true">→</span></a>
-      </nav>
-    </div>
+  <header class="desk">
+    <a class="wordmark" href="index.html"><i aria-hidden="true"></i>Career Centre</a>
+    <nav><a href="how-it-works.html">How it works</a><a href="#interview-studio">Interview Studio</a><a href="#faq">FAQ</a></nav>
+    <a class="go" href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open in ChatGPT ↗</a>
+    <details><summary aria-label="Menu">☰</summary><nav><a href="how-it-works.html">How it works</a><a href="#interview-studio">Interview Studio</a><a href="#faq">FAQ</a><a href="install.html">Install</a></nav></details>
   </header>
-
   <main id="main-content">
-    <section class="warm-hero">
-      <div class="shell warm-hero-grid">
-        <div class="warm-hero-copy">
-          <p class="eyebrow warm-eyebrow">Career Centre · Open Door</p>
-          <h1>Better-fit roles. <em>Stronger applications.</em></h1>
-          <p>Share your CVs and preferences once. Career Centre reviews your story, finds and verifies suitable roles, builds tailored Word CVs and cover letters, and helps you repeat the search on schedule.</p>
-          <div class="actions warm-actions">
-            <a class="button warm-primary" href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" rel="noreferrer">Install free on ChatGPT <span aria-hidden="true">→</span></a>
-            <a class="button warm-secondary" href="https://drive.google.com/file/d/1-Ixc1DnbeEUiceOikcWkTOjyuZ8ZPLjm/view?usp=sharing" target="_blank" rel="noreferrer">Download the Claude ZIP <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="free-note"><span class="material-symbols-rounded" aria-hidden="true">verified_user</span> No separate subscription from us. Provider plan limits apply.</p>
+    <section class="horizon">
+      <div class="pitch">
+        <strong>Your career workspace</strong>
+        <h1>Is this job<br><em>worth it?</em></h1>
+        <p>Compare a role with your experience, tailor your CV and practise for the interview.</p>
+      </div>
+      <article class="verdict">
+        <strong>Sample role review</strong>
+        <h2>AI Deployment Strategist</h2>
+        <span>Sydney · Full time</span>
+        <div class="verdictBody">
+          <div class="measure"><b>78%</b>Role fit</div>
+          <div><b>Worth applying</b>Strong advisory experience. Show more evidence of deployment.</div>
         </div>
-        <div class="product-hero" aria-label="Real Career Centre product screens">
-          <figure class="product-screen product-screen-main">
-            <img src="assets/product-chatgpt-plugin.png" alt="Career Centre plugin page in ChatGPT with starter prompts">
-          </figure>
-          <figure class="product-screen product-screen-float">
-            <img src="assets/product-chatgpt-review.png" alt="Career Centre role assessment in a real ChatGPT Work task">
-          </figure>
-          <span class="real-output-badge">Real product screens</span>
-        </div>
+        <dl><dt>Strength</dt><dd>Executive advisory</dd><dt>Gap</dt><dd>Production ownership</dd></dl>
+        <button data-mode="sample">View sample review →</button>
+      </article>
+      <div class="goRow"><button class="go" data-mode="role">Check a role ↗</button><a href="https://drive.google.com/file/d/1-Ixc1DnbeEUiceOikcWkTOjyuZ8ZPLjm/view?usp=sharing">Get it for Claude ↓</a>
+        <small>Share your CV in your chosen AI chat. This page needs no upload.</small>
       </div>
     </section>
-
+    <section id="interview-studio" class="studio">
+      <div><h2>Interview Studio</h2><span>Choose a chat starter.</span></div>
+      <button data-mode="learn"><span aria-hidden="true" class="material-symbols-rounded">menu_book</span>Teach me</button>
+      <button data-mode="practice"><span aria-hidden="true" class="material-symbols-rounded">smart_display</span>Practise with me</button>
+      <button data-mode="mock"><span aria-hidden="true" class="material-symbols-rounded">mic</span>Interview me</button>
+      <button data-mode="brief"><span aria-hidden="true" class="material-symbols-rounded">schedule</span>Final hour</button>
+    </section>
+    <dialog id="session" aria-labelledby="sessionName">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="sessionName"></h2>
+      <p id="instructions"></p>
+      <p id="starter"></p>
+      <button id="copyStarter" aria-live="polite">Copy starter</button>
+      <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" class="go">Open in ChatGPT ↗</a>
+    </dialog>
     <section class="warm-workflow" aria-labelledby="workflow-title">
       <div class="shell">
         <div class="section-heading centered">
@@ -77,7 +80,7 @@
           </li>
           <li>
             <span class="step-number">4</span><span class="material-symbols-rounded step-icon" aria-hidden="true">balance</span>
-            <h3>Decide with fit, salary and risk</h3><p>Live postings are checked with fit score, salary context and shortlist probability.</p>
+            <h3>Decide with fit, salary and risk</h3><p>Compare role fit, salary and a rough shortlist probability where the evidence allows.</p>
           </li>
           <li>
             <span class="step-number">5</span><span class="material-symbols-rounded step-icon" aria-hidden="true">contract_edit</span>
@@ -180,6 +183,8 @@
       <div class="shell faq-grid">
         <div><p class="eyebrow warm-eyebrow">Questions, answered</p><h2 id="faq-title">Before you install</h2><p>It should feel like adding a capable career partner, not setting up software.</p></div>
         <div class="faq-list">
+          <details><summary>How do I start Interview Studio?</summary><p>Choose a <a href="#interview-studio">chat starter</a>, copy it and paste it into ChatGPT or Claude with your job description and CV. For coaching after each answer, choose Practise with me. For feedback at the end, choose Interview me. You can type or use dictation where available.</p></details>
+          <details><summary>Can I prepare around my interview time?</summary><p>Include your date, time and time zone. Use Teach me two days out, rehearse the day before and open Final hour for a short brief. These prompts do not set reminders.</p></details>
           <details><summary>Is Career Centre really free?</summary><p>There is no separate Career Centre subscription. You use your own ChatGPT or Claude plan, so provider plan and usage limits still apply.</p></details>
           <details><summary>Is automatic scheduling included on every plan?</summary><p>No. Career Centre always offers the next step, but recurring Scheduled tasks require a provider plan and account that supports them. One-off searches still work without scheduling.</p></details>
           <details><summary>Why can the ChatGPT and Claude icons look different?</summary><p>The ChatGPT package includes the Open Door directory and composer images. Claude's personal plugin ZIP currently shows its own plugin presentation and does not take a separate image asset from this package.</p></details>
@@ -192,7 +197,7 @@
 
     <section class="warm-cta">
       <div class="shell warm-cta-grid">
-        <div><p class="eyebrow light-eyebrow">Ready when you are</p><h2>Install Career Centre. Your next strong application starts with one conversation.</h2><p>Install once, share your CVs and start with: “Help me find my next role.”</p></div>
+        <div><p class="eyebrow light-eyebrow">Ready when you are</p><h2>Start with a job you’re considering.</h2><p>Install once, share your CVs and start with: “Help me find my next role.”</p></div>
         <div class="actions warm-actions"><a class="button warm-primary" href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" rel="noreferrer">Install free on ChatGPT <span aria-hidden="true">→</span></a><a class="button footer-claude" href="https://drive.google.com/file/d/1-Ixc1DnbeEUiceOikcWkTOjyuZ8ZPLjm/view?usp=sharing" target="_blank" rel="noreferrer">Download the Claude ZIP <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
