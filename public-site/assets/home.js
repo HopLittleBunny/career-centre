@@ -31,36 +31,111 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
   button.addEventListener("click", () => {
     const mode = button.dataset.mode;
     const [title, prompt] = starters[mode];
-    const interview = !["role", "sample"].includes(mode);
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
       mode === "sample"
         ? "Example assessment"
-        : interview
-          ? "Paste this into ChatGPT or Claude with the job description and your experience. To switch, paste another starter into the same chat."
-          : "Copy this into Career Centre with a job link or description and your CV.";
-    starterText.textContent =
-      (interview
-        ? "Use the role and evidence already in this chat. Ask for anything essential that’s missing. "
-        : "") +
-      prompt +
-      (interview && mode !== "brief"
-        ? " Ask for the interview time and time zone if unknown. Plan only the remaining 48-hour, 24-hour and final-hour checkpoints. Do not schedule anything."
-        : "");
+        : "Copy this into Career Centre with a job link or description and your CV.";
+    starterText.textContent = prompt;
     copyButton.hidden = mode === "sample";
     copyButton.textContent = "Copy starter";
     sessionBox.showModal();
   });
 });
-copyButton.addEventListener("click", async () => {
+async function copyText(source, button) {
   try {
-    await navigator.clipboard.writeText(starterText.textContent);
-    copyButton.textContent = "Copied ✓";
+    await navigator.clipboard.writeText(source.textContent);
+    button.textContent = "Copied ✓";
   } catch {
-    window.getSelection().selectAllChildren(starterText);
-    copyButton.textContent = "Text selected. Use Copy.";
+    const details = source.closest("details");
+    if (details) details.open = true;
+    window.getSelection().selectAllChildren(source);
+    button.textContent = "Text selected. Use Copy.";
   }
-});
+}
+copyButton.addEventListener("click", () => copyText(starterText, copyButton));
 document.querySelector(".desk details nav").addEventListener("click", () => {
   document.querySelector(".desk details").open = false;
 });
+
+const studio = document.querySelector("#interview-studio");
+const find = (selector) => studio.querySelector(selector);
+const wave = find("svg");
+for (let i = 0; i < 28; i++) {
+  const line = document.createElementNS(wave.namespaceURI, "path");
+  line.setAttribute(
+    "d",
+    `M0 100 C90 ${80 - i * 3} 120 ${188 - i * 5} 205 80 S290 ${i * 7} 340 44`,
+  );
+  line.setAttribute("stroke", `hsl(${199 + i * 1.5} 97% 74%)`);
+  line.setAttribute("stroke-width", "0.8");
+  wave.append(line);
+}
+const examples = {
+  learn: [
+    "When is a pilot ready to scale?",
+    "A pilot tests whether an idea works. Before rolling it out, check the cost per task, the error rate and who handles mistakes.",
+    "Check your understanding",
+    "Your pilot saves five minutes per case. What would you need to know before recommending a rollout?",
+    "lesson",
+  ],
+  practice: [
+    "“What did you personally own in the rollout?”",
+    "“We worked closely with the business to get the pilot into production.”",
+    "Coach · Try again",
+    "You’ve explained what the team did. Pick one decision you made. What did you change, and how did you know it worked?",
+    "practice",
+  ],
+  mock: [
+    "“The pilot is accurate, but no one uses it. What would you do first?”",
+    "Answer as if you were speaking to the hiring manager. You can skip a question or finish early.",
+    "Mock interview",
+    "You’ll get feedback at the end. The interviewer will look for a clear decision and the evidence behind it.",
+    "mock interview",
+  ],
+  brief: [
+    "One hour to go. What should you remember?",
+    "Lead with the decision you owned. Have one example ready where you recommended stopping a pilot.",
+    "Ask the interviewer",
+    "“What usually stops a successful pilot from reaching production here?”",
+    "final brief",
+  ],
+};
+
+const modes = [...studio.querySelectorAll("[data-preview]")];
+const copy = find("#copy");
+const promptText = find("#prompt");
+function selectMode(button) {
+  const mode = button.dataset.preview;
+  const [question, answer, label, coaching, action] = examples[mode];
+  modes.forEach((item) =>
+    item.setAttribute("aria-pressed", String(item === button)),
+  );
+  find("article h3").textContent = question;
+  find("blockquote").textContent = answer;
+  find("aside small").textContent = label;
+  find("aside p").textContent = coaching;
+  find("details").open = false;
+  copy.textContent = "Copy " + action + " prompt";
+  promptText.textContent =
+    "Use the role and evidence already in this chat. Ask for anything essential that’s missing. " +
+    starters[mode][1] +
+    (mode !== "brief"
+      ? " Ask for the interview time and time zone if unknown. Plan only the remaining 48-hour, 24-hour and final-hour checkpoints. Do not schedule anything."
+      : "");
+}
+copy.addEventListener("click", () => copyText(promptText, copy));
+modes.forEach((button) =>
+  button.addEventListener("click", () => selectMode(button)),
+);
+studio.querySelectorAll("[data-select]").forEach((link) =>
+  link.addEventListener("click", () => {
+    const button = modes.find(
+      (item) => item.dataset.preview === link.dataset.select,
+    );
+    selectMode(button);
+    button.focus({ preventScroll: true });
+    find("nav").scrollIntoView({ block: "start" });
+  }),
+);
+selectMode(find('[data-preview="practice"]'));

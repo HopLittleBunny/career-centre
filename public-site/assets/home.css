@@ -14,7 +14,6 @@ body.warm-site {
 }
 .desk,
 .horizon,
-.studio,
 #session {
   color: #060f35;
   font:
@@ -26,9 +25,7 @@ body.warm-site {
 .desk nav,
 .wordmark,
 .goRow,
-.verdictBody,
-.studio,
-.studio button {
+.verdictBody {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -228,7 +225,6 @@ body.warm-site {
   font-weight: 800;
 }
 .verdict button,
-.studio button,
 #session button,
 .goRow button {
   font: inherit;
@@ -240,34 +236,6 @@ body.warm-site {
   border: 0;
   font-weight: 700;
 }
-.studio {
-  padding: 2.5vw 3.6%;
-  background: #061139;
-  color: white;
-  gap: 1.25vw;
-}
-.studio > div {
-  border-right: 1px solid #ffffff85;
-  padding-right: 3vw;
-}
-.studio h2 {
-  font: bold 3.25vw Georgia;
-  color: white;
-  margin: 0;
-  letter-spacing: -0.045em;
-}
-.studio button {
-  justify-content: center;
-  gap: 0.65em;
-  flex: 1 0 auto;
-  background: none;
-  border: 1px solid #bbc7e7;
-  color: white;
-  font: bold 1.22vw Arial;
-  border-radius: 9px;
-  padding: 1.15em 0.6em;
-}
-.studio button:hover,
 .go:hover {
   filter: brightness(1.25);
   background-color: #143cc7;
@@ -317,7 +285,6 @@ body.warm-site {
   }
   .desk > .go,
   .desk > nav,
-  .pitch p,
   .goRow small {
     display: none;
   }
@@ -379,32 +346,6 @@ body.warm-site {
     font-size: clamp(13px, 3.7vw, 18px);
     margin-top: 18px;
   }
-  .studio {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    padding: 20px max(5%, (100% - 500px)/2);
-  }
-  .studio > div {
-    grid-column: span 2;
-    border: none;
-    font-size: 14px;
-  }
-  .studio h2 {
-    font-size: 28px;
-  }
-  .studio button {
-    font-size: 14px;
-    padding: 13px 2px;
-  }
-  .studio button span {
-    font-size: 17px;
-  }
-}
-@media (max-width: 380px) {
-  .studio button span {
-    display: none;
-  }
 }
 .workflow-ribbon,
 .market-card.australia-card,
@@ -428,9 +369,6 @@ body.warm-site {
   outline-offset: 3px;
 }
 @media (max-width: 950px) {
-  .studio {
-    padding-block: 15px;
-  }
   .verdictBody {
     margin-top: 5px;
   }
@@ -439,5 +377,342 @@ body.warm-site {
   }
   .horizon {
     padding-block: 16px;
+  }
+}
+
+.pitch a,
+.workflow-ribbon a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.13em;
+}
+@media (max-width: 950px) {
+  .pitch p {
+    font: 16px/1.4 Georgia;
+    margin: 0 0 16px;
+  }
+}
+#interview-studio {
+  background: #060e29;
+  color: #f9fbff;
+  font:
+    16px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  .rehearsal {
+    max-width: 1360px;
+    margin: auto;
+    padding: 36px 5%;
+    background:
+      radial-gradient(ellipse at 94% 24%, #213aa0, transparent 49%),
+      linear-gradient(145deg, #060e29, #0a1747);
+    position: relative;
+    overflow: hidden;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    font-size: 19px;
+  }
+  header b {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+  header i {
+    width: 3px;
+    height: 10px;
+    border-radius: 5px;
+    background: #ffbb68;
+  }
+  header i:nth-child(2n) {
+    height: 22px;
+  }
+  header i:nth-child(3) {
+    height: 32px;
+  }
+  svg {
+    position: absolute;
+    right: -16px;
+    top: 0;
+    width: 50%;
+    pointer-events: none;
+    opacity: 0.76;
+  }
+  h2 {
+    font: 600 clamp(38px, 5vw, 62px) / 1.02 Georgia;
+    letter-spacing: -0.055em;
+    margin: 26px 0 18px;
+  }
+  em {
+    color: #ffcd89;
+    font-weight: 400;
+  }
+  p {
+    margin: 0;
+  }
+  .studio-intro > p {
+    max-width: 400px;
+    color: #d3defb;
+  }
+  nav {
+    margin: 24px 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  button {
+    color: white;
+    background: #06143e88;
+    font: 600 14px Arial;
+    border: 1px solid #8493c3;
+    border-radius: 12px;
+    padding: 13px 0;
+    cursor: pointer;
+  }
+  button[aria-pressed="true"] {
+    background: white;
+    color: #08154b;
+    border-color: white;
+  }
+  article {
+    background: #f9fbff;
+    color: #0c1944;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 15px 42px #01082565;
+    position: relative;
+  }
+  small {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    font-weight: 700;
+    color: #284db7;
+  }
+  article h3 {
+    font: 600 23px/1.14 Georgia;
+    letter-spacing: -0.65px;
+    margin: 12px 0 18px;
+  }
+  blockquote {
+    font-size: 16px;
+    color: #485774;
+    margin: 10px 0 18px;
+  }
+  aside {
+    background: #e7eeff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 16px;
+  }
+  aside p {
+    margin-top: 6px;
+  }
+  article button {
+    background: #153edc;
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    padding: 15px;
+  }
+  footer {
+    font-size: 13px;
+    text-align: center;
+    color: #c8d4f6;
+    margin-top: 18px;
+  }
+  #prompt {
+    font-size: 14px;
+    margin-bottom: 14px;
+    white-space: pre-line;
+  }
+  summary {
+    cursor: pointer;
+  }
+  details {
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  button:focus-visible {
+    outline: 3px solid #ffb039;
+    outline-offset: 3px;
+  }
+  @media (min-width: 850px) {
+    .rehearsal {
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+      align-items: center;
+      padding: 68px 5%;
+      border-radius: 0;
+    }
+    article {
+      padding: 32px;
+    }
+    article h3 {
+      font-size: 30px;
+    }
+    article p,
+    blockquote {
+      font-size: 18px;
+    }
+    .studio-intro > p {
+      font-size: 19px;
+    }
+    svg {
+      width: 60%;
+      top: -5%;
+      right: 0;
+    }
+  }
+
+  h2,
+  article h3,
+  blockquote,
+  aside p,
+  .studio-intro > p {
+    color: inherit;
+  }
+  .studio-intro > p {
+    color: #d3defb;
+  }
+  h2 {
+    position: relative;
+  }
+  article h3 {
+    font-family: Georgia, serif;
+  }
+  article p {
+    margin: 0;
+  }
+  footer a {
+    color: white;
+    text-decoration: underline;
+  }
+  summary {
+    padding: 9px 0;
+  }
+  button:hover {
+    border-color: #ffce86;
+  }
+  .prep {
+    max-width: 1060px;
+    margin: auto;
+    padding: 26px 5% 34px;
+    text-align: center;
+  }
+  .prep p {
+    color: #d3defb;
+    margin-bottom: 16px;
+  }
+  .prep div {
+    display: flex;
+    justify-content: center;
+  }
+  .prep button {
+    flex: 1;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    line-height: 1.6;
+  }
+  .prep button + button {
+    border-left: 1px solid #ffffff42;
+  }
+  .prep button:hover {
+    text-decoration: underline;
+  }
+  .prep b {
+    display: block;
+    font: italic 22px Georgia;
+    color: #ffcd89;
+  }
+  @media (max-width: 680px) {
+    .prep div {
+      display: block;
+    }
+    .prep button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .prep b {
+      font-size: 17px;
+    }
+    .prep button + button {
+      border: 0;
+      border-top: 1px solid #ffffff42;
+    }
+  }
+  @media (max-width: 370px) {
+    nav button {
+      font-size: 13px;
+    }
+    article {
+      padding: 16px;
+    }
+    .prep button {
+      font-size: 12px;
+    }
+  }
+}
+.warm-site .workflow-ribbon {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px 0;
+}
+.workflow-ribbon li {
+  grid-column: span 3;
+}
+.workflow-ribbon li:nth-child(n + 5) {
+  grid-column: span 4;
+}
+.workflow-ribbon li:nth-child(5)::before {
+  display: none;
+}
+.workflow-ribbon p {
+  font-size: 15px;
+}
+@media (max-width: 950px) {
+  .warm-site .workflow-ribbon {
+    grid-template-columns: 1fr 1fr;
+  }
+  .warm-site .workflow-ribbon li:nth-child(n) {
+    grid-column: auto;
+  }
+  .workflow-ribbon li + li:before {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .warm-site .workflow-ribbon {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 0;
+  }
+  .warm-site .workflow-ribbon li {
+    padding: 18px 0 18px 42px;
+    text-align: left;
+  }
+  .workflow-ribbon li + li {
+    border-top: 1px solid #d7deee;
+  }
+  .workflow-ribbon .step-number {
+    left: 0;
+    top: 16px;
+  }
+  .workflow-ribbon .step-icon {
+    display: none;
+  }
+  .workflow-ribbon h3 {
+    margin-bottom: 5px;
   }
 }

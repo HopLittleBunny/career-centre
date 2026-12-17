@@ -27,7 +27,7 @@
       <div class="pitch">
         <strong>Your career workspace</strong>
         <h1>Is this job<br><em>worth it?</em></h1>
-        <p>Compare a role with your experience, tailor your CV and practise for the interview.</p>
+        <p>Check your fit, tailor your CV and rehearse for the role in <a href="#interview-studio">Interview Studio</a>.</p>
       </div>
       <article class="verdict">
         <strong>Sample role review</strong>
@@ -44,12 +44,39 @@
         <small>Share your CV in your chosen AI chat. This page needs no upload.</small>
       </div>
     </section>
-    <section id="interview-studio" class="studio">
-      <div><h2>Interview Studio</h2><span>Choose a chat starter.</span></div>
-      <button data-mode="learn"><span aria-hidden="true" class="material-symbols-rounded">menu_book</span>Teach me</button>
-      <button data-mode="practice"><span aria-hidden="true" class="material-symbols-rounded">smart_display</span>Practise with me</button>
-      <button data-mode="mock"><span aria-hidden="true" class="material-symbols-rounded">mic</span>Interview me</button>
-      <button data-mode="brief"><span aria-hidden="true" class="material-symbols-rounded">schedule</span>Final hour</button>
+    <section id="interview-studio" class="studio" aria-labelledby="studio-title">
+      <div class="rehearsal">
+        <svg viewBox="0 0 320 180" aria-hidden="true" fill="none"></svg>
+        <div class="studio-intro">
+          <header><b aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></b> Interview Studio</header>
+          <h2 id="studio-title">Got the interview?<br><em>Let’s rehearse.</em></h2>
+          <p>Bring the job description and your CV. Practise questions for this role, get specific feedback and try again.</p>
+          <nav aria-label="Interview mode">
+            <button data-preview="learn" aria-pressed="false">Teach me</button>
+            <button data-preview="practice" aria-pressed="true">Practise with me</button>
+            <button data-preview="mock" aria-pressed="false">Interview me</button>
+            <button data-preview="brief" aria-pressed="false">Final hour</button>
+          </nav>
+        </div>
+        <div>
+          <article>
+            <small>Sample · AI Deployment Strategist</small>
+            <div aria-live="polite" aria-atomic="true">
+              <h3></h3><blockquote></blockquote>
+              <aside><small></small><p></p></aside>
+            </div>
+            <details><summary>View chat starter</summary><p id="prompt"></p></details>
+            <button id="copy" aria-live="polite">Copy practice prompt</button>
+          </article>
+          <footer>Paste into <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">ChatGPT</a> or <a href="https://claude.ai/new">Claude</a>. Switch modes in the same chat.</footer>
+        </div>
+      </div>
+      <div class="prep">
+        <p>Include your interview date, time and time zone in the chat. Start wherever you are.</p>
+        <div><button data-select="learn"><b>48 hours before</b>Learn the role →</button>
+        <button data-select="mock"><b>24 hours before</b>Run a mock interview →</button>
+        <button data-select="brief"><b>Final hour</b>Review your brief →</button></div>
+      </div>
     </section>
     <dialog id="session" aria-labelledby="sessionName">
       <form method="dialog"><button aria-label="Close">×</button></form>
@@ -72,11 +99,11 @@
           </li>
           <li>
             <span class="step-number">2</span><span class="material-symbols-rounded step-icon" aria-hidden="true">content_paste_search</span>
-            <h3>Receive a broad Quick CV review</h3><p>Honest feedback on your CV angle, evidence, role fit and next edit.</p>
+            <h3>Strengthen your CV</h3><p>Honest feedback on your CV angle, evidence, role fit and next edit.</p>
           </li>
           <li>
             <span class="step-number">3</span><span class="material-symbols-rounded step-icon" aria-hidden="true">fact_check</span>
-            <h3>Your Career Centre is ready</h3><p>A friendly receipt shows sources, geography, salary, CV length and sections.</p>
+            <h3>Find relevant roles</h3><p>Check current openings against your target roles, location and preferences.</p>
           </li>
           <li>
             <span class="step-number">4</span><span class="material-symbols-rounded step-icon" aria-hidden="true">balance</span>
@@ -84,11 +111,15 @@
           </li>
           <li>
             <span class="step-number">5</span><span class="material-symbols-rounded step-icon" aria-hidden="true">contract_edit</span>
-            <h3>Get the polished Word application</h3><p>A tailored two-page CV and persuasive cover letter, ready to personalise.</p>
+            <h3>Tailor your application</h3><p>A tailored two-page CV and persuasive cover letter, ready to personalise.</p>
           </li>
           <li>
-            <span class="step-number">6</span><span class="material-symbols-rounded step-icon" aria-hidden="true">schedule_send</span>
-            <h3>Continue with a Scheduled task</h3><p>Track results, refine preferences, then schedule daily or weekday runs on an eligible provider plan.</p>
+            <span class="step-number">6</span><span class="material-symbols-rounded step-icon" aria-hidden="true">forum</span>
+            <h3><a href="#interview-studio">Interview Studio ↗</a></h3><p>Rehearse for the role, get feedback on your answers and prepare a final brief.</p>
+          </li>
+          <li>
+            <span class="step-number">7</span><span class="material-symbols-rounded step-icon" aria-hidden="true">schedule_send</span>
+            <h3>Track your search</h3><p>Track results, refine preferences, then schedule daily or weekday runs on an eligible provider plan.</p>
           </li>
         </ol>
         <p class="workflow-proof">Synthetic test candidate. Real product output.</p>

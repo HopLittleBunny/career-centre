@@ -2698,3 +2698,12 @@ h1 {
     min-width: 560px;
   }
 }
+
+.install-copy {
+  min-width: 0;
+}
+.install-copy .button {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
