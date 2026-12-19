@@ -4,6 +4,8 @@ title: Install Career Centre
 
 # Install in ChatGPT or Claude
 
+[Official site](https://hoplittlebunny.github.io/career-centre/) · [Setup and costs](https://hoplittlebunny.github.io/career-centre/install.html) · [Published version](https://hoplittlebunny.github.io/career-centre/release-notes.html) · [Interview Studio prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html)
+
 Choose one provider, install once, and start a normal conversation with **Help me find my next role.** There is no separate Career Centre fee, API key or account. Availability can vary by plan, region and organisation settings.
 
 ## ChatGPT plugin directory

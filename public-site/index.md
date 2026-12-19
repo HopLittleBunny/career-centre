@@ -4,6 +4,8 @@ title: Career Centre
 
 # Career Centre
 
+[Official site](https://hoplittlebunny.github.io/career-centre/) · [Setup and costs](https://hoplittlebunny.github.io/career-centre/install.html) · [Published version](https://hoplittlebunny.github.io/career-centre/release-notes.html) · [Interview Studio prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html)
+
 Career Centre is a free, global career plugin by Amit Sharma for the ChatGPT or Claude you already use. It reviews one CV or the key versions you use for different role directions, helps you find and judge roles worth your time, creates tailored Word CVs and cover letters, and keeps the confirmed evidence tied to its source.
 
 ## Simple by design

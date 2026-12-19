@@ -1,8 +1,16 @@
 # Career Centre — Open Door
 
+**Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
+
+[Try Interview Studio’s four chat prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html?utm_source=github&utm_medium=referral&utm_campaign=readme) to learn about the employer, practise an answer, run a mock interview or get a final-hour brief. Try this in chat without installing anything.
+
+> I coordinated testing across six branches. A director made the launch decision. Ask what I contributed. Wait for my answer, challenge the least specific part and let me try again.
+
+The website prompts work separately from the plugin. [Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. A fit score describes evidence for the role. Shortlist chances may be unknown. Scheduling needs confirmation from your provider.
+
 **Use it now:** [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f)
 
-**Learn more:** [Product site](https://hoplittlebunny.github.io/career-centre/) · [Installation guide](https://hoplittlebunny.github.io/career-centre/install.html) · [Apache 2.0 License](LICENSE)
+**Learn more:** [Product site](https://hoplittlebunny.github.io/career-centre/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Installation guide](https://hoplittlebunny.github.io/career-centre/install.html) · [Apache 2.0 License](LICENSE)
 
 Career Centre is created by Amit Sharma and published through his `HopLittleBunny` GitHub account.
 

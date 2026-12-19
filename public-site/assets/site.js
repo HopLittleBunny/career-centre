@@ -59,6 +59,18 @@
     return copied;
   };
 
+  document.querySelectorAll("article.prose blockquote").forEach((example) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button secondary";
+    button.dataset.copy = example.textContent.trim();
+    const label = document.createElement("span");
+    label.setAttribute("aria-live", "polite");
+    label.textContent = "Copy prompt";
+    button.append(label);
+    example.after(button);
+  });
+
   document.querySelectorAll("[data-copy]").forEach((button) => {
     const label = button.querySelector("span:last-child");
     const original = label ? label.textContent : "Copy prompt";

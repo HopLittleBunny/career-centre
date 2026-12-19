@@ -4,6 +4,8 @@ title: Privacy — Career Centre
 
 # Privacy
 
+[Official site](https://hoplittlebunny.github.io/career-centre/) · [Setup and costs](https://hoplittlebunny.github.io/career-centre/install.html) · [Published version](https://hoplittlebunny.github.io/career-centre/release-notes.html) · [Interview Studio prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html)
+
 Effective date: 14 July 2026
 
 Career Centre is a skills-only plugin for ChatGPT and Claude, published by Amit Sharma. It does not use an Amit-operated server, account system, analytics service, advertising service or CV database.

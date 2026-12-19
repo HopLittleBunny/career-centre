@@ -4,12 +4,12 @@ const starters = {
     "Compare this job with my CV. Recommend apply, maybe or pass. Cite one strength, one gap and my next step. Separate role fit from any rough shortlist estimate, explain uncertainty and do not invent numbers.",
   ],
   sample: [
-    "Worth applying",
-    "The sample candidate has led executive AI workshops. The role also calls for taking a pilot into production. Add a concrete example of a rollout, the decision you owned and the result. If you only advised the team, say so.\n\n78% illustrates role fit. It does not predict the chance of an interview or offer.",
+    "Check one gap",
+    "The sample candidate has led executive AI workshops. The role also calls for taking a pilot into production. They coordinated tests across six branches. A director made the launch decision. Ask whether owning that decision is essential before applying.\n\n78% illustrates role fit. It does not predict the chance of an interview or offer.",
   ],
   learn: [
     "Teach me",
-    "Build a short learning plan from the role and interview format. Cover the employer, fundamentals and specialist skills. Distinguish verified facts from assumptions. Teach one concept with a relevant example, then ask one understanding check and wait. Adapt to my answer.",
+    "Build a short learning plan from the role and interview format. Begin with Module 1 about the company. Cover the employer, fundamentals and specialist skills. Distinguish verified facts from assumptions. Teach one concept with a relevant example, then ask one understanding check and wait. Adapt to my answer.",
   ],
   practice: [
     "Practise with me",

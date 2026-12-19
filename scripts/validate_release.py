@@ -56,6 +56,10 @@ def _validate_public_site(
     html_paths = sorted(PUBLIC_SITE.glob("*.html"))
     for path in html_paths:
         text = path.read_text(encoding="utf-8")
+        if re.fullmatch(r"google[0-9a-f]+\.html", path.name):
+            if text.strip() != f"google-site-verification: {path.name}":
+                errors.append(f"Invalid verification file: {path.name}")
+            continue
         if "<meta name=\"viewport\"" not in text:
             errors.append(f"Static page lacks a viewport declaration: {path.relative_to(ROOT)}")
         if text.count('class="skip-link"') != 1 or 'href="#main-content"' not in text:
@@ -79,6 +83,8 @@ def _validate_public_site(
             if not clean_path:
                 continue
             target = (PUBLIC_SITE / clean_path.lstrip("/")) if clean_path.startswith("/") else (path.parent / clean_path)
+            if target.is_dir():
+                target = target / "index.html"
             if not target.resolve().is_file():
                 errors.append(
                     f"Broken local public-site reference in {path.relative_to(ROOT)}: {reference}"
@@ -100,7 +106,8 @@ def _validate_public_site(
         if phrase.casefold() not in homepage.casefold():
             errors.append(f"Static homepage is missing required product copy: {phrase}")
 
-    readiness_labels = re.findall(r"<dt>([^<]+)</dt>", homepage)
+    receipt = re.search(r'<aside class="ready-receipt".*?</aside>', homepage, re.S)
+    readiness_labels = re.findall(r"<dt>([^<]+)</dt>", receipt.group() if receipt else "")
     expected_readiness_labels = [
         "Target",
         "Geography",

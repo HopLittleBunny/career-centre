@@ -574,6 +574,7 @@ h1 {
 }
 
 .page-hero h1 {
+  text-wrap: balance;
   max-width: 920px;
   font-size: clamp(2.7rem, 6vw, 5rem);
 }
@@ -2707,3 +2708,13 @@ h1 {
   white-space: normal;
   text-align: center;
 }
+
+.prose blockquote {
+  margin: 1.2rem 0 .75rem;
+  background: #f1f5ff;
+  color: var(--navy-deep);
+  border-left: 3px solid #294ae4;
+  padding: 1.25rem;
+  line-height: 1.6;
+}
+.prose blockquote + button { cursor: pointer; font: inherit; font-weight: 650; }
