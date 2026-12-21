@@ -2718,3 +2718,6 @@ h1 {
   line-height: 1.6;
 }
 .prose blockquote + button { cursor: pointer; font: inherit; font-weight: 650; }
+
+.prose :is(h2, h3)[id] { scroll-margin-top: 6rem; }
+.prose a[href^="#"] { display: inline-block; margin-block: .4rem; }

@@ -1,4 +1,4 @@
-# Career Centre — Open Door
+# Career Centre by Amit Sharma
 
 **Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
 
@@ -17,6 +17,10 @@ Career Centre is created by Amit Sharma and published through his `HopLittleBunn
 Career Centre is a free, evidence-safe career decision agent packaged for ChatGPT and Claude. “Free” means there is no separate Career Centre subscription, API key or publisher-operated backend; the user still needs an eligible ChatGPT or Claude plan and uses that plan's allowance. It helps a job seeker move from an uploaded CV and a few natural preferences to selective role recommendations, exact posting links, honest fit commentary, Word application packs and application follow-through.
 
 The plugins are intentionally backend-free. Amit Sharma does not operate a model API, CV database or account system for them. The user's ChatGPT or Claude environment performs the reasoning and document work using the user's own plan and product limits.
+
+## Compare a job without uploading your CV
+
+[Save the job decision worksheet](https://hoplittlebunny.github.io/career-centre/job-decision-worksheet.md) as plain text. Write one requirement, your evidence and the question that could change your decision. [See three decisions for the same CV](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#decision), then [read the final-hour interview example](https://hoplittlebunny.github.io/career-centre/interview-studio.html#final-hour-example).
 
 ## A 30-second example
 
