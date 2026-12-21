@@ -1,6 +1,16 @@
 # Career Centre by Amit Sharma
 
-Career Centre is a free, open-source ChatGPT plugin and Claude skill for finding jobs, comparing vacancies with your CV and preparing tailored applications. Your provider’s plan limits apply.
+Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
+
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.14)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). The [Claude skill](plugins/claude-career-centre/skills/career-centre/) and [source package](release/LATEST.json) here are on beta.4. The GitHub Releases download is older. [See the version history](CHANGELOG.md).
+
+## Can ChatGPT help me find a job and tailor my CV?
+
+Try this with public job ads before sharing a CV.
+
+> Find three current analyst openings in Melbourne with at most two days in the office. Use the employer’s vacancy links. Mark each commute requirement as confirmed, incompatible or unknown. For any unknown, draft one question for the recruiter. Then ask for my experience before writing a CV bullet.
+
+A job listed as “hybrid” might require four office days. Keep it in the unknown group until you can check. If you cannot open the listing in chat, paste the criteria instead.
 
 [Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
 

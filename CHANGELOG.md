@@ -1,5 +1,18 @@
 # Changelog
 
+## 21 December 2026 · ChatGPT directory release 4.0.0-beta.14
+
+[Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) and say “Open Interview Studio”. Paste a job description and your interview time and time zone.
+
+- **Teach me** starts with the company and the job.
+- **Practise with me** gives feedback after one answer. Try the same question again.
+- **Interview me** saves feedback for the end of the mock interview.
+- **Final hour** turns your examples and practice feedback into a short brief.
+
+[Try the four interview modes](https://hoplittlebunny.github.io/career-centre/interview-studio.html) or [read the release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html).
+
+This entry describes the ChatGPT directory release only. The [source package record](release/LATEST.json) and [Claude package record](release/CLAUDE_LATEST.json) remain at 4.0.0-beta.4. Use the ChatGPT link above for the integrated Interview Studio experience.
+
 ## 4.0.0-beta.4 — 15 July 2026
 
 - Promoted the recurring-search handoff to a non-negotiable product milestone instead of leaving it as buried closing guidance.
