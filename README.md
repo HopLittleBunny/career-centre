@@ -2,7 +2,7 @@
 
 Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.14)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). The [Claude skill](plugins/claude-career-centre/skills/career-centre/) and [source package](release/LATEST.json) here are on beta.4. The GitHub Releases download is older. [See the version history](CHANGELOG.md).
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.15)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). The [Claude skill](plugins/claude-career-centre/skills/career-centre/) and [source package](release/LATEST.json) here are on beta.4. The GitHub Releases download is older. [See the version history](CHANGELOG.md).
 
 ## Can ChatGPT help me find a job and tailor my CV?
 
@@ -13,6 +13,8 @@ Try this with public job ads before sharing a CV.
 A job listed as “hybrid” might require four office days. Keep it in the unknown group until you can check. If you cannot open the listing in chat, paste the criteria instead.
 
 [Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
+
+[Set up weekday job alerts in ChatGPT](https://hoplittlebunny.github.io/career-centre/how-it-works.html?utm_source=github&utm_medium=referral&utm_campaign=readme#job-alerts). See a simulated search catch an earlier deadline and a change in office days without repeating yesterday’s results. Scheduling depends on account access.
 
 **Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
 
@@ -127,7 +129,7 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-ChatGPT version **4.0.0-beta.14** was published on 21 December 2026. The Claude download and the source packages here have separate release histories.
+ChatGPT version **4.0.0-beta.15** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
 
 ### Earlier beta.3 and beta.4 evaluation
 
