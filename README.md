@@ -1,5 +1,9 @@
 # Career Centre by Amit Sharma
 
+Career Centre is a free, open-source ChatGPT plugin and Claude skill for finding jobs, comparing vacancies with your CV and preparing tailored applications. Your provider’s plan limits apply.
+
+[Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
+
 **Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
 
 [Try Interview Studio’s four chat prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html?utm_source=github&utm_medium=referral&utm_campaign=readme) to learn about the employer, practise an answer, run a mock interview or get a final-hour brief. Try this in chat without installing anything.

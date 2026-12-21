@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="See the full Career Centre journey in ChatGPT and Claude, from CV review to verified roles, Word application packs and recurring searches.">
-  <title>See how it works | Career Centre</title>
+  <meta name="description" content="Build a job search prompt, check live vacancies and tailor your CV to one role. Try Career Centre, a free, open-source plugin for ChatGPT and Claude.">
+  <title>How to find a job with ChatGPT | Career Centre</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,12 +12,16 @@
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
   <link rel="canonical" href="https://hoplittlebunny.github.io/career-centre/how-it-works.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="See how it works | Career Centre">
-  <meta property="og:description" content="See the full Career Centre journey in ChatGPT and Claude, from CV review to verified roles, Word application packs and recurring searches.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to find a job with ChatGPT | Career Centre">
+  <meta property="og:description" content="Build a job search prompt, check live vacancies and tailor your CV to one role. Try Career Centre, a free, open-source plugin for ChatGPT and Claude.">
   <meta property="og:url" content="https://hoplittlebunny.github.io/career-centre/how-it-works.html">
-  <meta property="og:image" content="https://hoplittlebunny.github.io/career-centre/assets/icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://hoplittlebunny.github.io/career-centre/assets/career-centre.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Career Centre for ChatGPT and Claude">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How do I find a job with ChatGPT?", "description": "Build a job search prompt, check live vacancies and tailor your CV to one role. Try Career Centre, a free, open-source plugin for ChatGPT and Claude.", "url": "https://hoplittlebunny.github.io/career-centre/how-it-works.html", "dateModified": "2026-12-21", "image": "https://hoplittlebunny.github.io/career-centre/assets/career-centre.jpg", "author": {"@type": "Person", "name": "Amit Sharma", "url": "https://github.com/HopLittleBunny"}, "about": {"@id": "https://hoplittlebunny.github.io/career-centre/#source", "@type": "SoftwareSourceCode", "name": "Career Centre", "codeRepository": "https://github.com/HopLittleBunny/career-centre"}}</script>
 </head>
 <body class="warm-site walkthrough-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -41,22 +45,51 @@
     <section class="walkthrough-hero">
       <div class="shell walkthrough-hero-grid">
         <div>
-          <p class="eyebrow warm-eyebrow">See how it works</p>
-          <h1>One career conversation.<br><em>Two familiar places.</em></h1>
+          <p class="eyebrow warm-eyebrow">Career Centre · Job search</p>
+          <h1>How do I find a job <em>with ChatGPT?</em></h1>
         </div>
         <div class="walkthrough-intro">
-          <p>Career Centre works inside ChatGPT or Claude. Install once, share your CVs, then talk normally. Check a vacancy, prepare an application or go straight to <a href="#interview-guide">Interview Studio</a> for a role you already have in mind.</p>
-          <p class="free-note"><span class="material-symbols-rounded" aria-hidden="true">verified_user</span> No new account, API key or Career Centre subscription.</p>
+          <p>Start with your target role, where you can work and one deal-breaker. Ask for live vacancies with direct employer links. Check the strongest match against your CV before spending time on an application.</p>
+          <p><a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre by Amit Sharma</a> is a free, open-source ChatGPT plugin. You can also use it in Claude. Your provider’s access and limits apply.</p>
         </div>
       </div>
+    </section>
+
+    <section class="shell job-brief" id="job-search" aria-labelledby="job-brief-title">
+      <div>
+        <p class="eyebrow warm-eyebrow">Try it now</p>
+        <h2 id="job-brief-title">Build your job search</h2>
+        <p>Use the example or change the details. No CV needed. These fields only update the prompt on this page.</p>
+        <div class="brief-fields" hidden>
+          <label>Target role<input id="target-role" required maxlength="100" autocomplete="off" value="Business analyst"></label>
+          <label>Where you can work<input id="target-place" required maxlength="120" autocomplete="off" value="Melbourne, Australia"></label>
+          <label>What would rule a job out?<input id="target-limit" maxlength="150" autocomplete="off" value="More than two days a week in the office"></label>
+          <button type="button" id="brief-reset">Restore example</button>
+        </div>
+      </div>
+      <div class="brief-output">
+        <h3>Your search prompt</h3>
+        <blockquote id="job-prompt">Find up to three current openings matching “<span data-field="target-role">Business analyst</span>” in <span data-field="target-place">Melbourne, Australia</span>. My deal-breaker is “<span data-field="target-limit">More than two days a week in the office</span>”.
+
+Check the employer’s careers page. Give me the direct link, closing date if listed and any requirement I should clarify. Flag missing details. If you can’t check live listings, ask me for a job ad instead.</blockquote>
+        <button class="button secondary" data-copy="" hidden type="button"><span aria-live="polite">Copy search prompt</span></button>
+        <p>Paste into <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a> or try it in a chat with <a href="https://help.openai.com/en/articles/9237897-chatgpt-search">web search</a>.</p>
+      </div>
+    </section>
+
+    <section class="shell search-decision" aria-labelledby="listing-check">
+      <h2 id="listing-check">Which jobs are worth applying for?</h2>
+      <p>Suppose a listing says “hybrid” and you can only commute twice a week. The word alone tells you very little. Ask the recruiter, “How many days does the team work on site in a typical week?”</p>
+      <p><strong>Two days?</strong> <a href="is-this-job-worth-applying-for.html#decision">Check the essential requirements</a> against your experience. <strong>Three required?</strong> Skip this role if your limit is firm. <strong>Unclear?</strong> Keep it on hold until you know.</p>
+      <p>Once you have a match, <a href="install.html#first-task">tailor one CV bullet</a> using an example you can defend. Then <a href="interview-studio.html#practise">practise explaining it in Interview Studio</a>. Check the employer’s page again before you apply.</p>
     </section>
 
     <section class="provider-walkthrough" aria-labelledby="provider-heading">
       <div class="shell">
         <div class="section-heading centered compact-heading">
           <p class="eyebrow warm-eyebrow">Choose your AI</p>
-          <h2 id="provider-heading">Follow the path you will actually use</h2>
-          <p>The outcome is the same. Scheduling works a little differently in each provider.</p>
+          <h2 id="provider-heading">How to use Career Centre in ChatGPT or Claude</h2>
+          <p>Use a normal chat to review one job. For a repeating search, check what your plan supports and confirm the schedule in your provider.</p>
         </div>
 
         <div class="provider-tabs" data-tabs>

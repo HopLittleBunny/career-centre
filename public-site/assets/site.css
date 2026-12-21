@@ -2721,3 +2721,25 @@ h1 {
 
 .prose :is(h2, h3)[id] { scroll-margin-top: 6rem; }
 .prose a[href^="#"] { display: inline-block; margin-block: .4rem; }
+
+/* Job search example */
+.walkthrough-page .walkthrough-hero h1 { font-size: clamp(3rem, 6vw, 5.5rem); line-height: .99; }
+.walkthrough-intro p + p { margin-top: 1rem; }
+.walkthrough-intro a, .job-brief a, .search-decision a { text-decoration: underline; text-underline-offset: .18em; }
+.job-brief { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 6vw, 5rem); padding-block: 2rem; border-top: 1px solid var(--door-line); align-items: start; }
+.job-brief h2, .search-decision h2 { font-size: clamp(2.3rem, 4vw, 3.7rem); }
+.job-brief p:not(.eyebrow), .search-decision p { margin: 1rem 0 0; line-height: 1.6; }
+.job-brief > div { min-width: 0; }
+.job-brief [hidden] { display: none; }
+.brief-fields label { display: block; font-weight: 700; margin-top: 1rem; }
+.brief-fields input { display: block; width: 100%; font: inherit; font-weight: 400; color: inherit; background: var(--door-paper); border: 1px solid #8b8e8a; margin-top: .35rem; padding: .75rem; border-radius: .5rem; }
+#brief-reset { font: inherit; padding: .8rem 0; text-decoration: underline; border: none; color: inherit; background: transparent; cursor: pointer; }
+.brief-output { background: var(--door-navy-deep); color: white; padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: 1.4rem; }
+.brief-output h3 { color: var(--door-cream); font-size: 2rem; margin: 0; }
+.brief-output blockquote { white-space: pre-wrap; overflow-wrap: anywhere; margin: 1.3rem 0; line-height: 1.65; }
+.brief-output [data-field] { color: #ffce96; font-weight: 700; }
+.brief-output .button { font: inherit; font-weight: 700; cursor: pointer; background: var(--door-paper); color: var(--door-ink); }
+.brief-output .button:disabled { opacity: .8; cursor: default; }
+.brief-output a { color: inherit; }
+.search-decision { max-width: 790px; padding-block: 2rem 4rem; }
+@media (max-width: 780px) { .job-brief { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }

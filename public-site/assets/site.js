@@ -59,6 +59,30 @@
     return copied;
   };
 
+  const brief = document.querySelector(".job-brief");
+  if (brief) {
+    const fields = brief.querySelector(".brief-fields");
+    const prompt = brief.querySelector("#job-prompt");
+    const copy = brief.querySelector("[data-copy]");
+    const pairs = Array.from(prompt.querySelectorAll("[data-field]"), span =>
+      [span, document.getElementById(span.dataset.field)]);
+    const render = () => {
+      for (const [span, input] of pairs) {
+        span.textContent = input.value.trim() || (input.id === "target-limit" ? "No hard limits" : "[please specify]");
+      }
+      copy.dataset.copy = prompt.textContent;
+      copy.disabled = pairs.some(([, input]) => input.required && !input.value.trim());
+      copy.querySelector("span").textContent = copy.disabled ? "Add role and location" : "Copy search prompt";
+    };
+    fields.addEventListener("input", render);
+    brief.querySelector("#brief-reset").addEventListener("click", () => {
+      for (const [, input] of pairs) input.value = input.defaultValue;
+      render();
+    });
+    render();
+    fields.hidden = copy.hidden = false;
+  }
+
   document.querySelectorAll("article.prose blockquote").forEach((example) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -84,7 +108,7 @@
       }
 
       window.setTimeout(() => {
-        if (label) label.textContent = original;
+        if (label && !button.disabled) label.textContent = original;
       }, 1800);
     });
   });
