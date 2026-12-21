@@ -6,11 +6,13 @@ Career Centre is a free, open-source ChatGPT plugin and Claude skill for finding
 
 **Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
 
-[Try Interview Studio’s four chat prompts](https://hoplittlebunny.github.io/career-centre/interview-studio.html?utm_source=github&utm_medium=referral&utm_campaign=readme) to learn about the employer, practise an answer, run a mock interview or get a final-hour brief. Try this in chat without installing anything.
+**Interview Studio is included in [Career Centre for ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f).** Say “Open Interview Studio” and share the job description, interview time and time zone.
+
+[Try the four modes](https://hoplittlebunny.github.io/career-centre/interview-studio.html?utm_source=github&utm_medium=referral&utm_campaign=readme) to learn about the employer, practise an answer, run a mock interview or get a final-hour brief. Try this in chat without installing anything.
 
 > I coordinated testing across six branches. A director made the launch decision. Ask what I contributed. Wait for my answer, challenge the least specific part and let me try again.
 
-The website prompts work separately from the plugin. [Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. A fit score describes evidence for the role. Shortlist chances may be unknown. Scheduling needs confirmation from your provider.
+[Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. A fit score describes evidence for the role. Shortlist chances may be unknown. Scheduling needs confirmation from your provider.
 
 **Use it now:** [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f)
 
@@ -113,7 +115,11 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-Current honest rating after the first real application audit and fresh fictional India, Australia and US browser journeys: **8.9/10 for global setup and selective search; 8.6/10 overall product beta until automation is re-proven live**. Published ChatGPT beta.3 is strong on evidence safety, exact-role decisions, continuity and Word mechanics, but a real browser journey exposed a major failure: it completed a verified search and application pack without surfacing the recurring-search handoff. Version `4.0.0-beta.4` promotes automation to a required readiness, first-search and first-pack milestone; ChatGPT Work creates the Scheduled task after cadence/time/timezone are known, while Claude uses Cowork `/schedule`. The Open Door identity remains in the package and now has a manual portal-icon upload gate. Both provider packages pass 62 tests and submission-ready validation passes with zero errors or warnings. The rating returns above 9 only after the submitted beta.4 build passes a live ChatGPT Work creation test and Claude Cowork handoff test. See `docs/CLAUDE_INDEPENDENT_PACKAGE_AUDIT_2026-07-15.md`, `docs/GLOBAL_PROVIDER_TESTS_2026-07-15.md`, `docs/GLOBAL_BETA_TEST_RESULTS_2026-07-15.md`, `docs/PRODUCT_REVIEW_V4.md`, `docs/ROADMAP.md`, `docs/CLAUDE_COMPATIBILITY.md`, `docs/OPEN_SOURCE_REPO_AUDIT.md` and `docs/PUBLIC_RELEASE_RUNBOOK.md`.
+ChatGPT version **4.0.0-beta.14** was published on 21 December 2026. The Claude download and the source packages here have separate release histories.
+
+### Earlier beta.3 and beta.4 evaluation
+
+Rating after the first real application audit and fresh fictional India, Australia and US browser journeys: **8.9/10 for global setup and selective search; 8.6/10 overall product beta until automation is re-proven live**. ChatGPT beta.3 was strong on evidence safety, exact-role decisions, continuity and Word mechanics, but a real browser journey exposed a major failure: it completed a verified search and application pack without surfacing the recurring-search handoff. Version `4.0.0-beta.4` promotes automation to a required readiness, first-search and first-pack milestone; ChatGPT Work creates the Scheduled task after cadence/time/timezone are known, while Claude uses Cowork `/schedule`. The Open Door identity remains in the package and now has a manual portal-icon upload gate. Both provider packages pass 62 tests and submission-ready validation passes with zero errors or warnings. The rating returns above 9 only after the submitted beta.4 build passes a live ChatGPT Work creation test and Claude Cowork handoff test. See `docs/CLAUDE_INDEPENDENT_PACKAGE_AUDIT_2026-07-15.md`, `docs/GLOBAL_PROVIDER_TESTS_2026-07-15.md`, `docs/GLOBAL_BETA_TEST_RESULTS_2026-07-15.md`, `docs/PRODUCT_REVIEW_V4.md`, `docs/ROADMAP.md`, `docs/CLAUDE_COMPATIBILITY.md`, `docs/OPEN_SOURCE_REPO_AUDIT.md` and `docs/PUBLIC_RELEASE_RUNBOOK.md`.
 
 The dated job-source, competitor, mentor-voice, submission and website assessment is in `docs/ECOSYSTEM_BENCHMARK.md`.
 
