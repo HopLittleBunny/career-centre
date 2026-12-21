@@ -18,6 +18,8 @@ Career Centre is a free, evidence-safe career decision agent packaged for ChatGP
 
 The plugins are intentionally backend-free. Amit Sharma does not operate a model API, CV database or account system for them. The user's ChatGPT or Claude environment performs the reasoning and document work using the user's own plan and product limits.
 
+In ChatGPT, look for **Career Centre** by Amit Sharma. [Try a job-fit check](https://hoplittlebunny.github.io/career-centre/install.html#first-task) with a fictional candidate, then [practise explaining a gap](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#explain-gaps).
+
 ## Compare a job without uploading your CV
 
 [Save the job decision worksheet](https://hoplittlebunny.github.io/career-centre/job-decision-worksheet.md) as plain text. Write one requirement, your evidence and the question that could change your decision. [See three decisions for the same CV](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#decision), then [read the final-hour interview example](https://hoplittlebunny.github.io/career-centre/interview-studio.html#final-hour-example).
