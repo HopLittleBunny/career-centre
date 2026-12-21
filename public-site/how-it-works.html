@@ -82,7 +82,7 @@ Check the employer’s careers page. Give me the direct link, closing date if li
       <h2 id="job-alerts">How do I get weekday job alerts in ChatGPT without repeats?</h2>
       <p>Start with <a href="#job-search">one search</a> in Career Centre. When the results look right, ask ChatGPT to compare each new run with the last one. An earlier closing date deserves a second look. The same job on another board usually doesn’t.</p>
       <h3>Copy this into the same chat</h3>
-      <blockquote>Use the role, location and deal-breakers above. Check each weekday at 8 am Australia/Melbourne. Match jobs by employer and vacancy ID or original link. Show only new matches or changes to deadlines, requirements or work arrangements. Include the employer link and what changed. If you can’t check a source or see the previous results, say so. Show me the schedule before you set it up.</blockquote>
+      <blockquote>Use the role, location and deal-breakers above. Check each weekday at 8 am Australia/Melbourne. Match jobs by employer and vacancy ID or original link. Flag possible reposts. If a job disappears, verify before calling it closed. Show only new matches or changes to deadlines, requirements or work arrangements. Include the employer link and what changed. If you can’t check a source or see the previous results, say so. Show me the schedule before you set it up.</blockquote>
       <p>Change the time and time zone to suit you. Confirm the task and check it appears in <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt">Scheduled</a>. If scheduling is unavailable, paste your previous results into the chat and ask for a one-off comparison. Check the employer’s page before applying.</p>
       <h3>What changes make the cut?</h3>
       <p>We tried four fictional business analyst jobs in Melbourne with a limit of two office days a week.</p>
@@ -92,6 +92,18 @@ Check the employer’s careers page. Give me the direct link, closing date if li
         <li><strong>Quiet day.</strong> “No new or changed eligible roles since the last alert.”</li>
       </ul>
       <p><small>Three simulated checks in one Career Centre beta.15 conversation on ChatGPT 6.3 Astra Medium, 22 December 2026. We supplied the changes and summarised the first two replies. No task was scheduled. We didn’t test live vacancies or notification delivery.</small></p>
+      <details>
+        <summary>What if a job comes back with a different ID?</summary>
+        <p>Compare the employer, team, project and closing date before applying twice. A new reference number alone can be misleading.</p>
+        <p>In a fresh beta.15 chat we gave Career Centre two lists without saying what had changed. It flagged East Rail as a likely repost and West Water as missing, with closure unconfirmed. It asked us to check Bay Labs’ office days, omitted the reworded South Glass ad and highlighted North Power’s change from four office days to two.</p>
+        <p><strong>Try the same comparison.</strong> These are fictional employers. Both lists are supplied here, so the exercise works without browsing or a saved search.</p>
+        <blockquote>Help me find my next role. Compare these two fictional job lists as a weekday alert. Melbourne business analyst jobs only. Two office days a week maximum. No web, scheduling or real applications. Group new matches, changes worth acting on, and anything to verify. Use only the data here. Omit unchanged jobs. Under 130 words.
+
+Saved list on 2 May — East Rail B09 business analyst Melbourne billing migration, office Mon/Tue, closes 12 May, east.example/jobs/B09. West Water A17 business analyst Melbourne claims team, 1 office day, closes 19 May. South Glass C04 Melbourne business analyst ERP rollout, two office days, closes 14 May. North Power D22 business analyst Melbourne onboarding, four office days, closes 15 May.
+
+List on 3 May — East Rail 944 business analyst Melbourne billing migration, office Mon/Tue, closes 12 May, jobs.example/ad/944. North Power D22 business analyst Melbourne onboarding, two office days, closes 15 May. South Glass C04 business analyst Melbourne ERP implementation, on site twice weekly, closes 14 May. Bay Labs E30 business analyst Melbourne, hybrid, closes 11 May.</blockquote>
+        <p><small>One run in ChatGPT 6.3 Astra Medium on 22 December 2026. This checks comparison of two lists. It doesn’t test whether a future task remembers previous results.</small></p>
+      </details>
     </article>
 
     <section class="shell search-decision" aria-labelledby="listing-check">

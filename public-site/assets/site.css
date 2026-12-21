@@ -2741,6 +2741,7 @@ h1 {
 .brief-output .button { font: inherit; font-weight: 700; cursor: pointer; background: var(--door-paper); color: var(--door-ink); }
 .brief-output .button:disabled { opacity: .8; cursor: default; }
 .brief-output a { color: inherit; }
+.search-decision blockquote { white-space: pre-line; overflow-wrap: anywhere; }
 .search-decision { max-width: 790px; padding-block: 2rem 4rem; }
 @media (max-width: 780px) { .job-brief { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 .prose > details { border-bottom: 1px solid #dce2ea; }
