@@ -24,7 +24,7 @@ A job listed as “hybrid” might require four office days. Keep it in the unkn
 
 [Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. A fit score describes evidence for the role. Shortlist chances may be unknown. Scheduling needs confirmation from your provider.
 
-[Compare Career Centre, Career Ops and Recruiter BFF](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html). Change one mandatory requirement and check whether the advice changes.
+[Compare Career Centre, Qarera, Career Ops and Recruiter BFF](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html). See [three vacancies for one candidate](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#three-jobs) and the question that resolves an unclear requirement.
 
 **Use it now:** [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f)
 
