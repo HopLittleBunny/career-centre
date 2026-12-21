@@ -1,7 +1,7 @@
 const starters = {
   role: [
     "Check a role",
-    "Compare this job with my CV. Recommend apply, maybe or pass. Cite one strength, one gap and my next step. Separate role fit from any rough shortlist estimate, explain uncertainty and do not invent numbers.",
+    "Compare this job with my CV. Recommend apply, maybe or pass. Cite one strength, one gap and my next step. Score role fit separately. Show the hiring data and assumptions behind any shortlist percentage. Without supporting data, say “shortlist chance unknown”.",
   ],
   sample: [
     "Check one gap",

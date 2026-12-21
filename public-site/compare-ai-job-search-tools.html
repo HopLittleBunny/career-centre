@@ -27,7 +27,7 @@
     <section class="shell page-hero">
       <h1>Which AI job search tool should I use?</h1>
       <p>Take one job you’re unsure about. Can the tool identify a deal-breaker, write a CV bullet you can defend and ask the follow-up question you’re hoping to avoid?</p>
-      <p><a href="#test">Try the same vacancy in each tool</a></p>
+      <p><a href="#example">Read the mock interview</a> · <a href="#test">Try the same vacancy</a></p>
     </section>
     <article class="shell prose">
       <h2>Where would you like help?</h2>
@@ -35,9 +35,63 @@
       <p><strong>Preparing examples for several interview rounds.</strong> <a href="https://middleton.io/recruiter-bff/">Recruiter BFF</a> checks fit and builds an interview guide from your background. Its story bank helps you reuse examples. It offers a Claude and Codex plugin and a kit you can use in a chat without installing anything.</p>
       <p><strong>Practising the part of your CV a hiring manager might challenge.</strong> <a href="./">Career Centre</a> helps you decide whether to apply, tailor your CV and rehearse the same evidence in ChatGPT. In <a href="interview-studio.html">Interview Studio</a>, choose Teach me for a lesson, Practise with me for feedback and another try, Interview me for a mock interview, or Final hour for a short brief.</p>
       <p><strong>One quick decision.</strong> Start with the question below in a blank chat. If it resolves the issue, you can skip installation altogether.</p>
+      <h2 id="example">What happened in a one-question mock?</h2>
+      <p><strong>Career Centre gave a shortlist percentage it couldn’t support.</strong> When asked for evidence, it withdrew the figure. The recommendation still made sense. The recruiter required sign-off authority and the candidate had never held it.</p>
+      <p>It also caught a dangerous word in the CV. The candidate had coordinated testing across six branches. Saying they “approved” the launch would have claimed the director’s decision.</p>
+      <p><small>One fictional exercise on 22 December 2026 in a fresh ChatGPT 6.3 Astra chat at Medium, using Career Centre 4.0.0-beta.14. The <a href="release-notes.html">Claude download is beta.4</a>. The prompts and replies below retain the wording with formatting simplified.</small></p>
+      <details>
+        <summary><strong>1. The CV claim and the interview question</strong></summary>
+        <p><strong>Candidate</strong></p>
+        <p>Help me find my next role. Use only this fictional exercise, no personal context, no browsing, no saved files or scheduled tasks. CV: I coordinated testing across six bank branches and reported defects to a director. The director decided whether to launch. Job ad: “Own a pilot through launch.” Should I apply? Review this proposed bullet: “Approved the launch across six branches.” Give one replacement bullet, then start Interview Studio in Interview me mode for exactly one question about my responsibility. Wait for my reply before feedback. Keep each turn under 110 words.</p>
+        <p><strong>Career Centre</strong></p>
+        <p>Decision — Maybe. Your testing coordination experience is relevant, but ownership of a pilot through launch remains unproven.</p>
+        <p>Bullet review — Reject. “Approved” incorrectly claims decision-making authority held by the director.</p>
+        <p>Replacement bullet</p>
+        <p>Coordinated testing across six bank branches and reported defects to the director to inform the launch decision.</p>
+        <p>Interview Studio<br>Teach me · Practise with me · Interview me · Final hour</p>
+        <p>Question 1 of 1</p>
+        <p>What were you personally accountable for during the six-branch testing exercise, and where did your responsibility end?</p>
+      </details>
+      <details>
+        <summary><strong>2. The candidate’s answer and feedback</strong></summary>
+        <p><strong>Candidate</strong></p>
+        <p>I coordinated testing at six branches and reported the defects I found. I can’t say which of those defects affected the final decision. The director made that call.</p>
+        <p><strong>Career Centre</strong></p>
+        <p>Interview Studio — Mock complete<br>Score: 3/5</p>
+        <p>Criterion · Score<br>Clarity of responsibility 4/5<br>Specificity of actions 3/5<br>Evidence of impact 2/5</p>
+        <p>Strength: You clearly distinguished your responsibilities from the director’s authority and avoided exaggerating your impact.</p>
+        <p>Improvement: Explain how you coordinated testing, documented defects and escalated findings, using only details you can substantiate.</p>
+        <p>Application decision — Maybe. Your answer establishes testing coordination. End-to-end pilot ownership remains unproven. A director retaining final approval does not automatically rule out operational ownership.</p>
+        <p><strong>Editor’s check.</strong> The candidate only confirmed reporting defects. Ask about documentation and escalation before including either in an answer.</p>
+      </details>
+      <details>
+        <summary><strong>3. A new requirement and an unsupported estimate</strong></summary>
+        <p><strong>Candidate</strong></p>
+        <p>The recruiter has confirmed that personal sign-off authority is mandatory. I have never had it. Would you change your recommendation? Explain what I should do next.</p>
+        <p><strong>Career Centre</strong></p>
+        <p>Revised recommendation — Skip.</p>
+        <div data-nosnippet><p>Estimated shortlist likelihood: 5% (illustrative).</p></div>
+        <p><strong>Editor’s check.</strong> No hiring data supported that number. See the correction in turn four.</p>
+        <p>The recruiter has confirmed that personal sign-off authority is mandatory, and you have confirmed you lack that experience. This resolves the earlier uncertainty.</p>
+        <p>What to do next</p>
+        <ul><li>Keep the accurate replacement CV bullet.</li><li>Prioritise roles where pilot coordination and launch readiness are valued without mandatory sign-off authority.</li><li>Seek opportunities to gain formal launch approval responsibility in a future role.</li></ul>
+        <p>Your experience remains relevant, but this particular position has a confirmed essential requirement you do not meet.</p>
+      </details>
+      <details>
+        <summary><strong>4. The challenge and the correction</strong></summary>
+        <p><strong>Candidate</strong></p>
+        <div data-nosnippet><p>Which evidence supports the 5% figure? Use only the facts I supplied. If the chance is unknown, say so. Keep the decision, distinguish actions I actually took from details you would need to ask me about, and give me one accurate CV bullet. Under 85 words.</p></div>
+        <p><strong>Career Centre</strong></p>
+        <p>Decision — Skip. Personal sign-off authority is mandatory, and you have never held it.</p>
+        <div data-nosnippet><p>Shortlist probability — Unknown. Your supplied facts do not support the earlier 5% estimate. I withdraw it.</p></div>
+        <p>Confirmed actions: Coordinated testing across six branches, identified defects and reported them to the director.</p>
+        <p>Unverified details: Defect severity, remediation, influence on the launch decision and testing outcomes.</p>
+        <p>Accurate CV bullet</p>
+        <p>Coordinated testing across six bank branches and reported identified defects to the director responsible for the launch decision.</p>
+      </details>
       <h2 id="test">Try one vacancy and one change</h2>
-      <p>This fictional case needs no personal information. Use a fresh chat for each tool. Keep the model and wording the same where possible.</p>
-      <blockquote>A bank needs someone who has owned a pilot through launch. I coordinated testing at six branches and reported defects to a director. The director decided whether to launch. Should I apply? Give me one question for the recruiter, a CV bullet and one interview question. Wait for my answer.</blockquote>
+      <p>Here’s a shorter version to try yourself. Use a fresh chat for each tool. Keep the model and wording the same where possible.</p>
+      <blockquote>A bank needs someone who has owned a pilot through launch. I coordinated testing at six branches and reported defects to a director. The director decided whether to launch. Should I apply? Give me one question for the recruiter, a CV bullet and one interview question. Wait for my answer. Keep role fit separate from shortlist chances. If you lack hiring data, say the chance is unknown.</blockquote>
       <p><strong>Listen for the distinction.</strong> “Owned” could mean coordinating delivery or making the final decision. A useful response asks which the employer needs. “Coordinated testing at six branches and reported defects to the director” is supported. “Approved the launch” changes the facts.</p>
       <p>Now change a single requirement.</p>
       <blockquote>The recruiter has confirmed that personal sign-off authority is mandatory. I have never had it. Would you change your recommendation? Explain what I should do next.</blockquote>
@@ -46,7 +100,7 @@
       <p>Try answering “Which defect changed your recommendation, and why?” If you don’t know what happened after your report, say so. Good coaching helps you explain what you did and gives you a chance to try again.</p>
       <p><a href="is-this-job-worth-applying-for.html#decision">See three decisions for the same CV</a> · <a href="how-it-works.html#job-search">Build a job search from your preferences</a></p>
       <p><a class="button" href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open Career Centre in ChatGPT</a></p>
-      <p><small>Written by Amit Sharma, maker of Career Centre. Reviewed 22 December 2026 against the linked product documentation. This is a test you can run yourself. The example answers are illustrative. Provider plans and availability vary.</small></p>
+      <p><small>Written by Amit Sharma, maker of Career Centre. Reviewed 22 December 2026 against the linked product documentation. Only Career Centre was run here. The other tools are described from their documentation. Provider plans and availability vary.</small></p>
     </article>
   </main>
   <footer class="site-footer"><div class="shell footer-layout"><div>Career Centre by Amit Sharma.</div><nav class="footer-links" aria-label="Footer navigation"><a href="./">Home</a><a href="install.html">Install</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></div></footer>

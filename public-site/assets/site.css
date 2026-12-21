@@ -2743,3 +2743,5 @@ h1 {
 .brief-output a { color: inherit; }
 .search-decision { max-width: 790px; padding-block: 2rem 4rem; }
 @media (max-width: 780px) { .job-brief { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
+.prose > details { border-bottom: 1px solid #dce2ea; }
+.prose > details > summary { padding: 1rem 0; cursor: pointer; }
