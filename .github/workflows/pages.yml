@@ -28,6 +28,17 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Generate a plain text sitemap from the same canonical URLs
+        run: |
+          python3 - <<'PY'
+          from xml.etree import ElementTree
+          from pathlib import Path
+          site = Path("public-site")
+          urls = [node.text for node in ElementTree.parse(site / "sitemap.xml").findall(".//{*}loc")]
+          assert urls and len(urls) == len(set(urls))
+          (site / "sitemap.txt").write_text("".join(url + "\n" for url in urls), encoding="utf-8")
+          PY
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
