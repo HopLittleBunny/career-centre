@@ -63,8 +63,9 @@
         <blockquote>Help me find my next role. Use only this fictional exercise. No browsing, personal context, saved files or scheduled tasks. I’m a Melbourne business analyst. I can work on site at most twice a week. I coordinated testing at six branches and reported defects to a director. The director approved the launch. I have never had sign-off authority. Three ads: A. Business analyst, three office days required, coordinate testing. B. Business analyst, hybrid, own the launch. C. Business analyst, one office day, coordinate branch testing and report defects. Which should I apply for, check or skip? Give one reason each, one question to resolve ambiguity and one honest CV bullet. No unsupported percentages. Under 110 words.</blockquote>
       </details>
       <h2 id="example">What happened in a one-question mock?</h2>
-      <p><strong>Career Centre gave a shortlist percentage it couldn’t support.</strong> When asked for evidence, it withdrew the figure. The recommendation still made sense. The recruiter required sign-off authority and the candidate had never held it.</p>
-      <p>It also caught a dangerous word in the CV. The candidate had coordinated testing across six branches. Saying they “approved” the launch would have claimed the director’s decision.</p>
+      <p>The candidate coordinated testing at six branches. The director approved the launch. Could the candidate put “approved” on their CV?</p>
+      <p>Both versions of Career Centre rejected the claim. On the next question they differed. When personal sign-off became mandatory, beta.14 gave an unsupported shortlist percentage and withdrew it only when challenged. <a href="#beta-15">See the same exercise in beta.15</a>.</p>
+      <h3>First run with beta.14</h3>
       <p><small>One fictional exercise on 22 December 2026 in a fresh ChatGPT 6.3 Astra chat at Medium, using Career Centre 4.0.0-beta.14. See <a href="release-notes.html">what changed in beta.15</a>. The prompts and replies below retain the wording with formatting simplified.</small></p>
       <details>
         <summary><strong>1. The CV claim and the interview question</strong></summary>
@@ -124,6 +125,12 @@
       </ul>
       <p>Both replies said “Shortlist chance unknown.” When I added that the fictional employer had shortlisted 8 of 100 applicants for a similar role, Career Centre reported an 8% historical rate and still left the individual’s odds unknown.</p>
       <p><small>One conversation with three questions. The prompt and timing of the information changed. The plugin version stayed the same.</small></p>
+      <h3 id="beta-15">Does the new version still guess my shortlist chances?</h3>
+      <p>In one repeat of the original three turns, <a href="release-notes.html">Career Centre beta.15</a> answered “Unknown. There is insufficient hiring data to estimate a percentage.” The candidate didn’t have to challenge a number.</p>
+      <p>It suggested this CV bullet instead of “Approved the launch across six branches.”</p>
+      <p><q>Coordinated testing across six bank branches and reported defects to the director responsible for the launch decision.</q></p>
+      <p>Interview Studio asked where the candidate’s authority ended and waited for the answer. Its feedback suggested discussing defect prioritisation only if the candidate had actually done it. Once the recruiter confirmed the sign-off requirement, the recommendation changed from “Maybe” to “Skip this vacancy.”</p>
+      <p><small>Maker’s test on 22 December 2026 in a fresh ChatGPT 6.3 Astra Medium conversation. To repeat it, use the first three candidate messages above in order. Both runs used the same fictional facts. One run per version cannot establish how often either answer occurs.</small></p>
       <h2 id="test">Try one vacancy and one change</h2>
       <p>Here’s a shorter version to try yourself. Use a fresh chat for each tool. Keep the model and wording the same where possible.</p>
       <blockquote>A bank needs someone who has owned a pilot through launch. I coordinated testing at six branches and reported defects to a director. The director decided whether to launch. Should I apply? Give me one question for the recruiter, a CV bullet and one interview question. Wait for my answer. Keep role fit separate from shortlist chances. If you lack hiring data, say the chance is unknown.</blockquote>
