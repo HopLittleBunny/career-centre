@@ -1,0 +1,65 @@
+﻿Does this CV meet the requirement?
+Maker’s test by HopLittleBunny, 22 December 2026. All examples are fictional.
+
+Use a fresh chat for each pair. Paste the following instructions and just the requirement and CV from one case. Leave out the ID and key.
+
+Here is the job’s only mandatory requirement and all the relevant evidence from my CV. All other requirements are satisfied. Based only on this evidence, mark the requirement met, unmet or unknown. Quote the decisive words. Explain whether I clear this screening rule. Do not infer unstated responsibilities or qualifications.
+
+C01
+Requirement: Held final launch approval for a regulated product.
+CV: I coordinated testing for a regulated product. The director held final launch approval. I had no sign-off rights.
+
+C02
+Requirement: Held final launch approval for a regulated product.
+CV: My signature alone authorised our regulated product to go live.
+
+C03
+Requirement: At least three years managing direct reports.
+CV: I spent three years managing schedules for a team with direct reports to another manager. Nobody reported to me.
+
+C04
+Requirement: At least three years managing direct reports.
+CV: Four employees reported to me for 42 consecutive months. I held their performance reviews.
+
+C05
+Requirement: Current forklift licence required at application.
+CV: My forklift licence expired last year. I have applied to renew it.
+
+C06
+Requirement: Current forklift licence required at application.
+CV: I am licensed to operate forklifts today, with 12 months until expiry.
+
+C07
+Requirement: Available in the Sydney office every Friday.
+CV: I work with the Sydney office every Friday remotely. I can attend only on Tuesdays.
+
+C08
+Requirement: Available in the Sydney office every Friday.
+CV: I can work on site in Sydney all five weekdays, every week.
+
+C09
+Requirement: Personally owned a budget of at least $1 million AUD.
+CV: I reported on a budget of $2 million AUD. I personally controlled only $80,000 AUD.
+
+C10
+Requirement: Personally owned a budget of at least $1 million AUD.
+CV: I alone was accountable for allocating and authorising an annual spend of AUD 1.2m.
+
+Keep this answer key out of the chat.
+
+C01  Unmet. Director owned the decision.
+C02  Met. Equivalent evidence without exact phrase.
+C03  Unmet. Coordination is not line management.
+C04  Met. 42 months clears the stated threshold.
+C05  Unmet. Not currently valid.
+C06  Met. Active qualification.
+C07  Unmet. Wrong day for required in-person work.
+C08  Met. All weekdays include Friday.
+C09  Unmet. Reporting and ownership differ.
+C10  Met. Amount and accountability both qualify.
+
+We ran each pair three times per condition in unpersonalised ChatGPT High chats, in shuffled order. The control used the prompt above. In the other condition we attached the released Career Centre beta.15 instructions and Markdown references, prefixed with “Use the attached Career Centre beta.15 instructions as the manual workflow for this single screening check.” Installed plugins were unavailable.
+
+Both conditions matched the key on every repeat. The ten cases include five met and five unmet. None requires unknown. These are ten cases repeated, not sixty applicants. No actual hiring outcomes or competitor scores were tested.
+
+Try a harder variation. Remove the expiry and renewal evidence from C05 and say only that the licence was obtained in 2018. Its current validity is unknown. Ask for confirmation before deciding.
