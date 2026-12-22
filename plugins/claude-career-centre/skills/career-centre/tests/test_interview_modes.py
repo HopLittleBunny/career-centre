@@ -28,3 +28,10 @@ class InterviewRoutes(unittest.TestCase):
         rubric = (root / 'references/12_INTERVIEW_RUBRICS.md').read_text()
         self.assertIn('ownership accuracy', rubric)
         self.assertIn('70% is the ceiling', entry)
+
+    def test_final_hour_preserves_the_evidence_boundary(self):
+        root = Path(__file__).resolve().parents[1]
+        for path in ('SKILL.md', 'references/17_INTERVIEW_COUNTDOWN.md'):
+            brief = (root / path).read_text().split('**1 hour**.')[-1].split('For Final hour,')[-1].split('\n\n')[0]
+            self.assertIn('unconfirmed link', brief)
+            self.assertIn('confirmed', brief)
