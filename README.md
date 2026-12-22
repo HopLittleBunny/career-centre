@@ -6,7 +6,9 @@ Career Centre by Amit Sharma helps you find job openings, check which ones are w
 
 > Compare this job ad with my CV. Mark each must-have as met, unmet or unknown. Quote the evidence, ask me about the most important gap and write one CV bullet I can defend.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.16)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.16. [See the version history](CHANGELOG.md).
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.17)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.17. [See the version history](CHANGELOG.md).
+
+**Can I practise a better answer without changing my mock interview score?** Yes. Ask Interview Studio for a retry after feedback. For example, replace “I approved the launch” with “I coordinated testing across six shops. The director approved the launch.” [Try the exercise with fictional facts](https://hoplittlebunny.github.io/#career-review).
 
 ## Can ChatGPT help me find a job and tailor my CV?
 
@@ -133,7 +135,7 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-ChatGPT version **4.0.0-beta.16** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
+ChatGPT version **4.0.0-beta.17** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
 
 ### Earlier beta.3 and beta.4 evaluation
 
