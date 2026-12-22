@@ -4,7 +4,7 @@
 
 [Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) covers finding jobs, CV fit, applications and Interview Studio. A role evidence percentage measures how much of the rubric your experience meets. Personal shortlist odds are unknown without calibrated hiring data. A confirmed missing requirement with no accepted equivalent leads to Skip.
 
-[Try the weekday alert example](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-alerts). This update applies to the ChatGPT listing only.
+[Try the weekday alert example](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-alerts). The manual ChatGPT skill and Claude plugin include all four Interview Studio modes in beta.15.
 
 ## 21 December 2026 · ChatGPT directory release 4.0.0-beta.14
 

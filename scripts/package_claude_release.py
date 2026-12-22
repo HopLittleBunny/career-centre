@@ -2,6 +2,7 @@
 """Validate and package the Claude Career Centre plugin."""
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -36,8 +37,8 @@ def validate() -> list[str]:
         errors.append("Claude plugin name must be career-centre.")
     if manifest.get("displayName") != "Career Centre":
         errors.append("Claude plugin displayName must be Career Centre.")
-    if manifest.get("version") != "4.0.0-beta.4":
-        errors.append("Claude plugin version must match the public beta.")
+    if not manifest.get("version"):
+        errors.append("Claude plugin must have a version.")
     try:
         marketplace = json.loads(MARKETPLACE.read_text(encoding="utf-8"))
     except Exception as exc:
@@ -50,6 +51,8 @@ def validate() -> list[str]:
         errors.append("Claude marketplace must contain exactly the Career Centre plugin.")
     elif entries[0].get("source") != "./plugins/claude-career-centre":
         errors.append("Claude marketplace source must point to the native plugin directory.")
+    if marketplace.get("version") != manifest.get("version") or not entries or entries[0].get("version") != manifest.get("version"):
+        errors.append("Claude plugin and marketplace versions must match.")
     skill_text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
     if not skill_text.startswith("---\nname: career-centre\n"):
         errors.append("Claude skill frontmatter must use the career-centre name.")
@@ -98,21 +101,26 @@ def build_zip(destination: Path) -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--draft", action="store_true", help="Keep the published Claude download manifest unchanged")
+    args = parser.parse_args()
     errors = validate()
     if errors:
         print(json.dumps({"passed": False, "errors": errors}, indent=2))
         return 1
     release = ROOT / "release"
     release.mkdir(exist_ok=True)
-    destination = release / "career-centre-4.0.0-beta.4-claude-plugin.zip"
+    version = json.loads(MANIFEST.read_text(encoding="utf-8"))["version"]
+    suffix = "-draft" if args.draft else ""
+    destination = release / f"career-centre-{version}{suffix}-claude-plugin.zip"
     build_zip(destination)
     latest = {
-        "version": "4.0.0-beta.4",
-        "status": "submission-candidate",
+        "version": version,
+        "status": "draft" if args.draft else "submission-candidate",
         "file": destination.name,
         "sha256": sha256(destination),
     }
-    latest_path = release / "CLAUDE_LATEST.json"
+    latest_path = release / ("CLAUDE_DRAFT.json" if args.draft else "CLAUDE_LATEST.json")
     latest_path.write_text(json.dumps(latest, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"passed": True, "plugin_zip": str(destination), "manifest": str(latest_path), "sha256": latest["sha256"]}, indent=2))
     return 0

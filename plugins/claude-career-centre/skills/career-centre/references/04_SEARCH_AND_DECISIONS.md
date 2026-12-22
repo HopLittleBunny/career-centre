@@ -6,7 +6,7 @@ Translate the Career Passport into several adjacent search lanes rather than one
 
 Search enough candidates to reject weak roles without consuming the user's plan on an open-ended crawl. On the first pass, use at most four focused search queries and inspect at most twelve plausible exact postings. Default presentation limit is five. Stop early when the remaining candidates are weak; a shortlist of two strong roles is better than five padded roles.
 
-The displayed-role contract applies to every user-visible title, company or posting link, including rejected search candidates and near misses. Either give that role the full decision record—salary and basis, employment type, exact URL, decision, fit, shortlist chance, match, risk and CV angle—or keep it anonymous and report only counts plus exclusion patterns. A linked or named rejection list without full assessments is invalid.
+The displayed-role contract applies to every user-visible title, company or posting link, including rejected search candidates and near misses. Either give that role the full decision record—salary and basis, employment type, exact URL, decision, fit, shortlist evidence and uncertainty, match, risk and CV angle—or keep it anonymous and report only counts plus exclusion patterns. A linked or named rejection list without full assessments is invalid.
 
 Choose sources for the user's market. Prefer exact employer postings and authorised recruiter postings, then use major job boards for discovery and public salary sources for estimates. Do not hard-code Australian boards, currency, employment conventions or work-right assumptions into the global product.
 
@@ -56,9 +56,7 @@ Do not average away a failed hard gate.
 
 ## Fit and shortlist estimates
 
-Fit score reflects requirement alignment, not enthusiasm. Shortlist chance must also account for seniority calibration, evidence specificity, location/work-rights risk and likely competition.
-
-Use ranges internally and report a rounded percentage with uncertainty. Avoid false precision when posting detail is thin.
+Apply the disclosure rules in SKILL.md. The legacy shortlist_chance_percent field stores the scripts/shortlist.py rubric score only. Never report it as an individual probability. On a confirmed mandatory gap explain Skip and leave the number out unless the user asks for the rubric. Fit measures alignment separately. Map only actual requirements. Use gap for confirmed absence and unknown for silence. Ask about one unknown essential before scoring. When clarification is unavailable explain each branch. Only give conditional rubric points when requested. Keep shortlist_chance_percent null until resolved. Do not infer improved odds from a rewritten CV alone.
 
 ## Contract roles
 

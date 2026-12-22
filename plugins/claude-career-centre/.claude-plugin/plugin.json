@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "career-centre",
   "displayName": "Career Centre",
-  "version": "4.0.0-beta.4",
-  "description": "A free, evidence-safe career partner for selective role search, CV review, Word application packs and application follow-through using the user's own Claude plan.",
+  "version": "4.0.0-beta.15",
+  "description": "A free, evidence-safe career partner for selective role search, CV review, Word application packs, interview coaching and application follow-through using the user's own Claude plan.",
   "author": {
     "name": "Amit Sharma"
   },
@@ -16,6 +16,8 @@
     "resume",
     "cv",
     "cover-letter",
-    "applications"
+    "applications",
+    "interview-preparation",
+    "mock-interview"
   ]
 }

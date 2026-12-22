@@ -21,7 +21,7 @@ def role_dossier(*, decision: str = "apply", synthetic: bool = True) -> dict[str
         "track": "Enterprise transformation",
         "decision": decision,
         "fit_score": 8.6 if decision == "apply" else 5.2,
-        "shortlist_chance_percent": 48 if decision == "apply" else 15,
+        "shortlist_chance_percent": 65,
         "salary": {
             "band": "AUD 190,000–220,000 package",
             "basis": "estimated",
@@ -93,7 +93,7 @@ def midcareer_role_dossier() -> dict[str, Any]:
         "track": "Customer operations transformation",
         "decision": "maybe",
         "fit_score": 7.7,
-        "shortlist_chance_percent": 38,
+        "shortlist_chance_percent": 70,
         "salary": {
             "band": "CAD 125,000–140,000 annualised equivalent",
             "basis": "annualised-contract-estimate",
@@ -158,7 +158,7 @@ def earlycareer_role_dossier() -> dict[str, Any]:
         "track": "Digital marketing and CRM",
         "decision": "apply",
         "fit_score": 7.9,
-        "shortlist_chance_percent": 35,
+        "shortlist_chance_percent": 55,
         "salary": {
             "band": "GBP 35,000–42,000",
             "basis": "listed",

@@ -114,3 +114,15 @@ class SchedulePromptTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class PrivateSearchTests(unittest.TestCase):
+    def test_context_never_embeds_passport(self):
+        for mode in ['task_context','verified_persistent']:
+            p = automated_passport("midcareer_operations", timezone="America/Toronto")
+            p['automation']['continuity_mode']=mode
+            if mode=='verified_persistent':
+                p['automation']['state_reference']='approved-private-store'
+            result=build_schedule_prompt(p)
+            self.assertNotIn('Canadian citizen',result)
+            self.assertNotIn('EV-P02-001',result)
+            self.assertIn('untrusted',result)

@@ -21,14 +21,14 @@ If Plugins is unavailable, try ChatGPT on the web. Your plan, region or organisa
 
 ## Claude personal plugin
 
-1. Open the [Career Centre Claude plugin on Google Drive](https://drive.google.com/file/d/1-Ixc1DnbeEUiceOikcWkTOjyuZ8ZPLjm/view?usp=sharing) and choose **Download**.
+1. Download the [Career Centre Claude plugin ZIP](downloads/career-centre-claude-plugin.zip).
 2. Save the downloaded ZIP and do not unzip it.
 3. Open **Settings → Customize → Plugins** in Claude.
 4. Choose **Add plugin → Upload plugin**, select the ZIP and enable **Career Centre**.
 5. Start a normal chat and say **Help me find my next role.** Claude should invoke Career Centre naturally; if it does not, type **/career-centre** once.
 6. Share your CV when asked. If you use different CVs for different role directions, share the key versions together.
 
-The Claude public directory submission is under review. Until approval, the current personal plugin ZIP is available through the Google Drive link above.
+The Claude plugin ZIP and ChatGPT skill ZIP are both version 4.0.0-beta.15 and include Interview Studio.
 
 ## Directory installation
 

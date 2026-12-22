@@ -29,7 +29,7 @@
     "track": {"type": "string", "minLength": 1},
     "decision": {"enum": ["apply", "maybe", "skip"]},
     "fit_score": {"type": "number", "minimum": 0, "maximum": 10},
-    "shortlist_chance_percent": {"type": "integer", "minimum": 0, "maximum": 100},
+    "shortlist_chance_percent": {"description": "Legacy field for the role evidence rubric. Never interpret as a probability. Null if essential evidence is pending or criteria are insufficient.", "type": ["integer", "null"], "minimum": 0, "maximum": 100},
     "salary": {
       "type": "object",
       "additionalProperties": false,

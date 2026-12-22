@@ -58,3 +58,29 @@ class RenderMetricTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class RendererSafety(unittest.TestCase):
+    def test_rejects_active_input_and_preserves_plain_docx(self):
+        import zipfile
+        from docx import Document
+        from render_docx import _check_docx
+        with tempfile.TemporaryDirectory() as tmp:
+            f=Path(tmp)/'sample.docx'
+            Document().save(f)
+            _check_docx(f)
+            with zipfile.ZipFile(f,'a') as z:
+                z.writestr('word/vbaProject.bin',b'fixture')
+            with self.assertRaises(ValueError):
+                _check_docx(f)
+            Document().save(f)
+            with zipfile.ZipFile(f,'a') as z:
+                z.writestr('word/_rels/fixture.xml.rels','<Relationships><Relationship Type="image" TargetMode="External" Target="https://example.invalid/image"/></Relationships>')
+            with self.assertRaises(ValueError):
+                _check_docx(f)
+
+    def test_isolated_process(self):
+        from unittest.mock import patch
+        import render_docx
+        with patch.dict('os.environ',{'TEST_PRIVATE':'do not inherit'}), patch('render_docx.subprocess.run') as run:
+            render_docx._run(['test'])
+            self.assertNotIn('TEST_PRIVATE',run.call_args.kwargs['env'])

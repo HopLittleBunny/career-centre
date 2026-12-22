@@ -67,7 +67,7 @@ def main() -> int:
         "openai_upload": {"file": portal_zip.name, "sha256": _sha256(portal_zip)},
         "skill": {"file": skill_zip.name, "sha256": _sha256(skill_zip)},
     }
-    latest_path = release / "LATEST.json"
+    latest_path = release / ("LATEST.json" if args.submission_ready else "DRAFT.json")
     latest_path.write_text(json.dumps(latest, indent=2) + "\n", encoding="utf-8")
     print(
         json.dumps(

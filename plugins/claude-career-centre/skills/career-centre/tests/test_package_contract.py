@@ -46,14 +46,28 @@ class PackageContractTests(unittest.TestCase):
         text = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
         frontmatter = text.split("---", 2)[1]
         for phrase in (
-            "Primary skill for any request about a person's own job search",
-            "Must be used for creating a reusable CV base",
-            "generic document tools may assist only after this career skill is loaded",
+            "their own job search",
+            "CV or resume review",
+            "Exclude employer job ads",
             '"create a CV base"',
             '"use this CV as my format"',
         ):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, frontmatter)
+
+        self.assertNotIn("Must be used", frontmatter)
+        self.assertNotIn("Primary skill", frontmatter)
+
+    def test_display_separates_rubric_and_odds(self) -> None:
+        text = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("Personal shortlist chance unknown", text)
+        self.assertIn("Never volunteer a percentage for a failed gate", text)
+        self.assertIn("Role evidence score 5/100, fixed by rule", text)
+        self.assertIn("60% of rubric points", text)
+        self.assertIn("rankings, exports and reopened records", text)
+        self.assertIn("Never reuse an old chance label", text)
+        self.assertNotIn("Skip 5%", text)
+        self.assertNotIn("Estimated shortlist chance using the rubric", text)
 
     def test_multi_cv_review_continuity_and_recovery_contracts_are_explicit(self) -> None:
         skill = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")

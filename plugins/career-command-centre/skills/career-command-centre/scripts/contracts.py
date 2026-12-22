@@ -7,6 +7,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
 
+from shortlist import MISSING_ESSENTIAL, estimate
+
 SCHEMA_VERSION = "4.0"
 DECISIONS = {"apply", "maybe", "skip"}
 APPLICATION_STAGES = {
@@ -147,8 +149,8 @@ def validate_role_dossier(data: Any, *, path: str = "role") -> list[str]:
     if not isinstance(fit, (int, float)) or isinstance(fit, bool) or not 0 <= float(fit) <= 10:
         _error(errors, f"{path}.fit_score", "must be a number from 0 to 10")
     chance = role.get("shortlist_chance_percent")
-    if not isinstance(chance, int) or isinstance(chance, bool) or not 0 <= chance <= 100:
-        _error(errors, f"{path}.shortlist_chance_percent", "must be an integer from 0 to 100")
+    if "shortlist_chance_percent" not in role or (chance is not None and type(chance) is not int):
+        _error(errors, f"{path}.shortlist_chance_percent", "must be an integer or null pending evidence")
 
     salary = _mapping(role.get("salary"), f"{path}.salary", errors)
     _required_text(salary, "band", f"{path}.salary", errors)
@@ -206,6 +208,14 @@ def validate_role_dossier(data: Any, *, path: str = "role") -> list[str]:
             _error(errors, f"{req_path}.evidence_ids", "evidence is required for direct or adjacent assessment")
         if decision == "apply" and importance == "essential" and assessment in {"gap", "unknown"}:
             _error(errors, req_path, "Apply cannot contain an unresolved essential requirement")
+    if not errors:
+        expected = estimate(requirement_map)["percent"]
+        if chance != expected:
+            _error(errors, f"{path}.shortlist_chance_percent", "does not match the evidence rubric")
+        if expected == MISSING_ESSENTIAL and decision != "skip":
+            _error(errors, f"{path}.decision", "confirmed essential gap requires Skip")
+        if expected is None and decision == "apply":
+            _error(errors, f"{path}.decision", "clarify essential evidence before Apply")
     return errors
 
 

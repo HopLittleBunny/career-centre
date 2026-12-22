@@ -2,7 +2,7 @@
 
 Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.15)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). The [Claude skill](plugins/claude-career-centre/skills/career-centre/) and [source package](release/LATEST.json) here are on beta.4. The GitHub Releases download is older. [See the version history](CHANGELOG.md).
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.15)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.15. [See the version history](CHANGELOG.md).
 
 ## Can ChatGPT help me find a job and tailor my CV?
 

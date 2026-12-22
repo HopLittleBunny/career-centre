@@ -143,6 +143,12 @@ def _validate_public_site(
     except Exception as exc:
         errors.append(f"Public Claude plugin download cannot be validated: {exc}")
 
+    for page in ("install.html", "release-notes.html"):
+        content = (PUBLIC_SITE / page).read_text(encoding="utf-8")
+        for archive in (download, claude_download):
+            if archive.is_file() and hashlib.sha256(archive.read_bytes()).hexdigest() not in content:
+                errors.append(f"Stale checksum for {archive.name} on {page}.")
+
     try:
         site_latest = json.loads((ROOT / "release" / "PUBLIC_SITE_LATEST.json").read_text(encoding="utf-8"))
         site_bundle = ROOT / "release" / str(site_latest["file"])

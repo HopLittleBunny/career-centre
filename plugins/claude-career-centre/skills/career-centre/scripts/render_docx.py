@@ -5,13 +5,43 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import os
+import zipfile
 import re
 import shutil
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+
+def _run(argv, **kwargs):
+    # No inherited account tokens, proxy credentials, preload flags or user profiles.
+    with tempfile.TemporaryDirectory() as home:
+        env = {"HOME": home, "TMPDIR": home, "PATH": "/usr/bin:/bin", "LANG": "C"}
+        return subprocess.run(argv, env=env, cwd=home, **kwargs)
+
+
+def _check_docx(path):
+    if path.suffix.lower() != ".docx" or path.stat().st_size > 25_000_000:
+        raise ValueError("Expected a generated DOCX under 25 MB.")
+    with zipfile.ZipFile(path) as archive:
+        entries = archive.infolist()
+        if len(entries)>1500 or sum(x.file_size for x in entries)>80_000_000:
+            raise ValueError("Document exceeds the local rendering limit.")
+        if "word/document.xml" not in archive.namelist():
+            raise ValueError("Missing Word document.")
+        for item in entries:
+            name = item.filename.lower()
+            if "vbaproject" in name or "/embeddings/" in name or "/activex/" in name:
+                raise ValueError("Active or embedded content is unsupported.")
+            if name == "[content_types].xml" and b"macroenabled" in archive.read(item).lower():
+                raise ValueError("Macro-enabled files cannot be rendered.")
+            if name.endswith(".rels"):
+                for rel in ET.fromstring(archive.read(item)):
+                    if rel.get("TargetMode", "").lower() == "external":
+                        if not (rel.get("Type","").endswith("/hyperlink") and
+                                rel.get("Target","").lower().startswith(("https://","mailto:","http://"))):
+                            raise ValueError("External resources cannot be loaded.")
 
 
 def _sha256(path: Path) -> str:
@@ -27,7 +57,7 @@ def _tool(*names: str) -> str | None:
 
 
 def _page_count(pdf: Path, pdfinfo: str) -> int:
-    process = subprocess.run([pdfinfo, str(pdf)], check=True, capture_output=True, text=True, timeout=30)
+    process = _run([pdfinfo, str(pdf)], check=True, capture_output=True, text=True, timeout=30)
     match = re.search(r"^Pages:\s+(\d+)\s*$", process.stdout, re.MULTILINE)
     if not match:
         raise RuntimeError("pdfinfo did not report a page count")
@@ -38,7 +68,7 @@ def _density(pdf: Path, pdftotext: str) -> list[dict[str, float | int | None]]:
     with tempfile.NamedTemporaryFile(suffix=".html", delete=False) as handle:
         bbox_path = Path(handle.name)
     try:
-        subprocess.run([pdftotext, "-bbox-layout", str(pdf), str(bbox_path)], check=True, capture_output=True, text=True, timeout=60)
+        _run([pdftotext, "-bbox-layout", str(pdf), str(bbox_path)], check=True, capture_output=True, text=True, timeout=60)
         return _parse_density(bbox_path)
     finally:
         bbox_path.unlink(missing_ok=True)
@@ -104,6 +134,14 @@ def main() -> int:
         report_path.write_text(json.dumps(result, indent=2), encoding="utf-8")
         print(json.dumps(result, indent=2))
         return 2
+    try:
+        _check_docx(docx)
+    except (ValueError, OSError, RuntimeError, zipfile.BadZipFile, ET.ParseError):
+        result = dict(status="failed", source_docx=docx.name, layout_pass=False,
+                      visual_inspection="pending", pages=[], reasons=["Use a clean generated DOCX without active content or remote resources."])
+        report_path.write_text(json.dumps(result), encoding="utf-8")
+        print(json.dumps(result))
+        return 2
     office = _tool("libreoffice", "soffice")
     pdftoppm = _tool("pdftoppm")
     pdftotext = _tool("pdftotext")
@@ -124,11 +162,8 @@ def main() -> int:
         return 2
 
     with tempfile.TemporaryDirectory() as temporary:
-        environment = os.environ.copy()
-        environment["HOME"] = temporary
-        environment.setdefault("TMPDIR", "/private/tmp" if Path("/private/tmp").exists() else temporary)
         profile = Path(temporary) / "lo-profile"
-        process = subprocess.run(
+        process = _run(
             [
                 str(office),
                 f"-env:UserInstallation=file://{profile}",
@@ -139,7 +174,6 @@ def main() -> int:
                 str(output),
                 str(docx),
             ],
-            env=environment,
             capture_output=True,
             text=True,
             timeout=120,
@@ -164,7 +198,7 @@ def main() -> int:
     try:
         count = _page_count(pdf, str(pdfinfo))
         pages = _density(pdf, str(pdftotext))
-        subprocess.run(
+        _run(
             [str(pdftoppm), "-png", "-r", "144", str(pdf), str(output / docx.stem)],
             check=True,
             capture_output=True,
