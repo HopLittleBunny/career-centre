@@ -74,6 +74,8 @@ def extract_text(path: Path) -> str:
             from docx import Document
         except ImportError as exc:  # pragma: no cover
             raise RuntimeError("python-docx is required to review DOCX files") from exc
+        from render_docx import _check_docx
+        _check_docx(path)
         document = Document(path)
         blocks = [_docx_paragraph_text(paragraph) for paragraph in document.paragraphs]
         for table in document.tables:

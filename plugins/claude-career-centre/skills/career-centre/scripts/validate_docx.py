@@ -9,7 +9,8 @@ import re
 import zipfile
 from pathlib import Path
 from typing import Any
-from xml.etree import ElementTree as ET
+from lxml import etree as ET
+from render_docx import _check_docx, parse_xml
 
 from docx import Document
 
@@ -77,7 +78,7 @@ def _active_numbering_risks(document_xml: bytes, styles_xml: bytes | None, numbe
     """
     if not numbering_xml:
         return 0, []
-    document_root = ET.fromstring(document_xml)
+    document_root = parse_xml(document_xml)
     used_num_ids = {
         node.get(f"{{{WORD_NS}}}val")
         for node in document_root.findall(".//w:pPr/w:numPr/w:numId", NS)
@@ -89,7 +90,7 @@ def _active_numbering_risks(document_xml: bytes, styles_xml: bytes | None, numbe
         if node.get(f"{{{WORD_NS}}}val")
     }
     if styles_xml and used_style_ids:
-        styles_root = ET.fromstring(styles_xml)
+        styles_root = parse_xml(styles_xml)
         styles_by_id = {
             style.get(f"{{{WORD_NS}}}styleId"): style
             for style in styles_root.findall("w:style", NS)
@@ -115,7 +116,7 @@ def _active_numbering_risks(document_xml: bytes, styles_xml: bytes | None, numbe
                 if parent_id:
                     pending.append(parent_id)
 
-    numbering_root = ET.fromstring(numbering_xml)
+    numbering_root = parse_xml(numbering_xml)
     active_abstract_ids: set[str] = set()
     active_num_nodes: list[ET.Element] = []
     for num in numbering_root.findall("w:num", NS):
@@ -168,6 +169,7 @@ def validate(path: Path, rules: dict[str, Any] | None = None) -> dict[str, Any]:
     document_type = rules.get("document_type") or ("cover_letter" if "cover_letter" in path.stem.casefold() else "cv")
     report["metrics"]["document_type"] = document_type
     try:
+        _check_docx(path)
         doc = Document(path)
     except Exception as exc:
         errors.append(f"DOCX does not open: {exc}")

@@ -10,7 +10,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-import xml.etree.ElementTree as ET
+from lxml import etree as ET
 from pathlib import Path
 
 
@@ -19,6 +19,16 @@ def _run(argv, **kwargs):
     with tempfile.TemporaryDirectory() as home:
         env = {"HOME": home, "TMPDIR": home, "PATH": "/usr/bin:/bin", "LANG": "C"}
         return subprocess.run(argv, env=env, cwd=home, **kwargs)
+
+
+def parse_xml(data, *, bbox=False):
+    # pdftotext emits an XHTML doctype. Never load it or resolve entities.
+    parser = ET.XMLParser(resolve_entities=False, load_dtd=False, no_network=True,
+                          remove_comments=True, remove_pis=True)
+    root = ET.fromstring(data, parser)
+    if not bbox and root.getroottree().docinfo.doctype:
+        raise ValueError("DOCTYPE is not supported in Word documents.")
+    return root
 
 
 def _check_docx(path):
@@ -34,10 +44,15 @@ def _check_docx(path):
             name = item.filename.lower()
             if "vbaproject" in name or "/embeddings/" in name or "/activex/" in name:
                 raise ValueError("Active or embedded content is unsupported.")
-            if name == "[content_types].xml" and b"macroenabled" in archive.read(item).lower():
+            if not name.endswith((".xml", ".rels")):
+                continue
+            root = parse_xml(archive.read(item))
+            if name == "[content_types].xml" and any(
+                "macroenabled" in el.get("ContentType", "").lower() for el in root
+            ):
                 raise ValueError("Macro-enabled files cannot be rendered.")
             if name.endswith(".rels"):
-                for rel in ET.fromstring(archive.read(item)):
+                for rel in root:
                     if rel.get("TargetMode", "").lower() == "external":
                         if not (rel.get("Type","").endswith("/hyperlink") and
                                 rel.get("Target","").lower().startswith(("https://","mailto:","http://"))):
@@ -76,7 +91,7 @@ def _density(pdf: Path, pdftotext: str) -> list[dict[str, float | int | None]]:
 
 def _parse_density(bbox_path: Path) -> list[dict[str, float | int | None]]:
     """Parse pdftotext bbox output using logical page numbers, not XML node indexes."""
-    root = ET.parse(bbox_path).getroot()
+    root = parse_xml(bbox_path.read_bytes(), bbox=True)
     pages: list[dict[str, float | int | None]] = []
     for page_number, page in enumerate(
         (element for element in root.iter() if element.tag.endswith("page")),
@@ -136,7 +151,7 @@ def main() -> int:
         return 2
     try:
         _check_docx(docx)
-    except (ValueError, OSError, RuntimeError, zipfile.BadZipFile, ET.ParseError):
+    except (ValueError, OSError, RuntimeError, zipfile.BadZipFile, ET.XMLSyntaxError):
         result = dict(status="failed", source_docx=docx.name, layout_pass=False,
                       visual_inspection="pending", pages=[], reasons=["Use a clean generated DOCX without active content or remote resources."])
         report_path.write_text(json.dumps(result), encoding="utf-8")

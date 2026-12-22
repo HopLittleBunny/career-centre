@@ -78,6 +78,25 @@ class RendererSafety(unittest.TestCase):
             with self.assertRaises(ValueError):
                 _check_docx(f)
 
+    def test_docx_doctype_rejected_before_open_or_render(self):
+        import zipfile
+        from docx import Document
+        from render_docx import _check_docx
+        from validate_docx import validate
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "sample.docx"
+            for part in ("customXml/sample.xml", "word/_rels/sample.xml.rels"):
+                with self.subTest(part=part):
+                    Document().save(f)
+                    with zipfile.ZipFile(f, "a") as archive:
+                        archive.writestr(part, "<!DOCTYPE sample><sample/>".encode("utf-16"))
+                    with self.assertRaisesRegex(ValueError, "DOCTYPE"):
+                        _check_docx(f)
+                    self.assertIn("DOCTYPE", str(validate(f)["errors"]))
+                    from review_cv_text import extract_text
+                    with self.assertRaisesRegex(ValueError, "DOCTYPE"):
+                        extract_text(f)
+
     def test_isolated_process(self):
         from unittest.mock import patch
         import render_docx

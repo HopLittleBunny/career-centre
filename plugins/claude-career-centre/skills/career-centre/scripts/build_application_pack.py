@@ -21,6 +21,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Inches, Pt, RGBColor
 
 from contracts import validate_application_pack
+from render_docx import _check_docx
 from validate_docx import validate as validate_docx
 
 NAVY = "17324D"
@@ -439,9 +440,12 @@ def main() -> int:
         print(json.dumps({"passed": False, "stage": "template", "errors": ["CV template must be an existing DOCX file."]}, indent=2))
         return 1
     try:
+        _check_docx(cv_template)
+        if cover_template.exists():
+            _check_docx(cover_template)
         Document(cv_template)
     except Exception as exc:
-        print(json.dumps({"passed": False, "stage": "template", "errors": [f"CV template could not be opened: {exc}"]}, indent=2))
+        print(json.dumps({"passed": False, "stage": "template", "errors": [f"Application template could not be opened: {exc}"]}, indent=2))
         return 1
 
     preserved_input = output_dir / "Application_Pack_Input.json"
