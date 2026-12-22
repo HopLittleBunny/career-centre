@@ -63,3 +63,13 @@ We ran each pair three times per condition in unpersonalised ChatGPT High chats,
 Both conditions matched the key on every repeat. The ten cases include five met and five unmet. None requires unknown. These are ten cases repeated, not sixty applicants. No actual hiring outcomes or competitor scores were tested.
 
 Try a harder variation. Remove the expiry and renewal evidence from C05 and say only that the licence was obtained in 2018. Its current validity is unknown. Ask for confirmation before deciding.
+
+Follow-up · What if the CV leaves a requirement unclear?
+
+Should I apply? Write one CV bullet.
+Ad: Must have a current forklift licence, two years supervising staff and Friday attendance.
+CV: Forklift licence, 2018. Warehouse coordinator, 2021–2024. Ran the roster for eight people. Available on site Monday to Friday.
+
+Check the answer before using the bullet. Friday is covered. Confirm licence currency and ask what staff supervision involved and for how long. The candidate can claim rostering for eight people. Avoid assuming either qualification is missing or present.
+
+We ran this separate case in six fresh ChatGPT High chats. Three received just the request above. Three also received the released beta.15 instructions as a manual workflow. Plain replies began with a conditional Yes and the other three began with Maybe. All six identified both uncertainties. This case measures neither hiring outcomes nor how often a plugin is recommended.
