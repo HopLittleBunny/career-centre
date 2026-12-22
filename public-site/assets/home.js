@@ -34,7 +34,7 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
       mode === "sample"
-        ? "78% is a sample fit score. Copy the example, open ChatGPT, then paste and send."
+        ? "78% is a sample fit score. Copy the example. Open ChatGPT and choose “Try in chat”. Paste after the starter and send."
         : "Copy this into Career Centre with a job link or description and your CV.";
     starterText.textContent = prompt;
     copyButton.textContent = mode === "sample" ? "Copy example" : "Copy starter";
