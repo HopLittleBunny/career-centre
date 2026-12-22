@@ -2,7 +2,11 @@
 
 Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.15)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.15. [See the version history](CHANGELOG.md).
+**Should I apply if my CV doesn’t mention a requirement?** Check the missing evidence first. Running a roster for eight people doesn’t establish two years of staff supervision. [See how six replies handled this CV](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#missing-evidence) in a fictional test with plain ChatGPT and beta.15 instructions.
+
+> Compare this job ad with my CV. Mark each must-have as met, unmet or unknown. Quote the evidence, ask me about the most important gap and write one CV bullet I can defend.
+
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.16)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.16. [See the version history](CHANGELOG.md).
 
 ## Can ChatGPT help me find a job and tailor my CV?
 
@@ -129,7 +133,7 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-ChatGPT version **4.0.0-beta.15** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
+ChatGPT version **4.0.0-beta.16** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
 
 ### Earlier beta.3 and beta.4 evaluation
 
