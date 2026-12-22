@@ -14,3 +14,17 @@ class InterviewRoutes(unittest.TestCase):
         self.assertNotIn("show two natural entry choices", guide)
         self.assertIn("End this mock without a score and switch modes?", entry)
         self.assertLess(entry.index("End this mock"), entry.index("A final-hour summary"))
+
+    def test_ownership_and_rehearsal(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text()
+        safety = (root / 'references/03_EVIDENCE_SAFETY.md').read_text()
+        guide = (root / 'references/11_INTERVIEW_STUDIO.md').read_text()
+        for doc in (entry, safety):
+            self.assertIn('unconfirmed purpose', doc)
+        for doc in (entry, guide):
+            self.assertIn('separate unscored practice', doc)
+            self.assertIn('before giving a model answer', doc)
+        rubric = (root / 'references/12_INTERVIEW_RUBRICS.md').read_text()
+        self.assertIn('ownership accuracy', rubric)
+        self.assertIn('70% is the ceiling', entry)
