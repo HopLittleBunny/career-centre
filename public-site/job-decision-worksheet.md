@@ -23,5 +23,42 @@ Use one job description at a time. Omit contact details, confidential projects a
 - Interview follow-up I expect
 - Revised answer after practice
 
+## Carry one CV claim into interview practice
+
+Copy this record into your practice chat after filling it in. Keep a separate record for each claim. Use a fictional project if the details are confidential.
+
+- What I personally did and how I know it —
+- What I can quantify and what the number measures —
+- Who made the final decision —
+- What I cannot verify —
+- CV wording I can defend —
+- Wording that would overstate my part —
+
+### Fictional example
+
+| Check | Candidate’s evidence |
+| --- | --- |
+| My work | I coordinated testing in six branches. |
+| Decision | The director approved the launch. |
+| Unknown | Whether any time or money was saved. |
+| CV wording I can defend | Coordinated testing across six branches before launch. |
+| Overstatement | Approved the launch across six branches. |
+
+### Practise with the same evidence
+
+> Use only my completed record. Ask one question about my role without giving me the answer. Wait. If I overstate a claim, quote the exact words and give me a retry on the same question. Check my revision against the original evidence. Don’t fill in a missing result or invent a number.
+
+**Interviewer** — What was your part in the launch decision?
+
+**First answer** — I approved the launch.
+
+**Feedback** — “I approved” gives you the director’s authority. Try again. What did you personally do?
+
+**Retry** — I coordinated testing across six branches. The director made the launch decision.
+
+**Check** — The scope and ownership now match. If asked about impact, give a verified result or say what you don’t know.
+
+[Try the exercise in two chats](https://hoplittlebunny.github.io/#career-review). If the coach misses an overstatement, [report a fictional example](https://github.com/HopLittleBunny/career-centre/issues/new/choose). Keep real CVs and interview details private.
+
 ## Optional chat prompt
 Compare the job ad with these notes. Separate essential requirements from preferences. Flag gaps instead of filling them in. Give me a decision, the reason, a recruiter question and one truthful CV line. Leave shortlist odds unknown if evidence is missing. Ask one challenging interview question, wait for my answer and let me retry.

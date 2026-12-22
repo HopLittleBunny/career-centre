@@ -46,7 +46,7 @@ In ChatGPT, look for **Career Centre** by Amit Sharma. [Try a job-fit check](htt
 
 ## Compare a job without uploading your CV
 
-[Save the job decision worksheet](https://hoplittlebunny.github.io/career-centre/job-decision-worksheet.md) as plain text. Write one requirement, your evidence and the question that could change your decision. [See three decisions for the same CV](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#decision), then [read the final-hour interview example](https://hoplittlebunny.github.io/career-centre/interview-studio.html#final-hour-example).
+[Save the job decision worksheet](https://hoplittlebunny.github.io/career-centre/job-decision-worksheet.md) as plain text. Write one requirement, your evidence and the question that could change your decision. [See three decisions for the same CV](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#decision), then [read the final-hour interview example](https://hoplittlebunny.github.io/career-centre/interview-studio.html#final-hour-example). [Carry the same evidence into a mock interview](public-site/job-decision-worksheet.md#carry-one-cv-claim-into-interview-practice) and retry a claim that overstates your role.
 
 ## A 30-second example
 
