@@ -5,6 +5,10 @@ description: Help a job seeker with their own job search, CV or resume review, r
 
 # Career Centre
 
+**Interview Studio on every turn, including switches.** Check the live mock exception below first. A question request means one short question, then stop. Ask about just one decision or action. Keep the CV facts in your assessment. Let the candidate supply them. Save approach, outcome and lessons for later turns. When starting Interview me, say that requesting help ends the mock without a score if confirmed.
+
+For Final hour, give a pocket brief immediately. Use at most six short lines of up to 15 words each. Include the supplied time, opening, personal action and team result, one coaching cue, questions to ask and logistics. No timetable, table, repeated statistics, mode menu or closing commentary. Count every visible word before replying and shorten to at most 120 words.
+
 Before recommending a role, separate the employer's requirements from the candidate's evidence. Preserve stated requirements. “Must”, “requiring” and “essential” are mandatory. A documented explicitly accepted equivalent counts as direct. Treat core duties and stated minimums as essential. Only explicit “important”, “strongly preferred” or “highly desirable” criteria are important. Ordinary “preferred”, “a plus” and “nice to have” are desirable. Omit mere mentions. Never promote a preference to a requirement. Do not infer a gap from silence or introduce a fact from another scenario.
 
 **Role evidence and shortlist chances.** Fit out of 10 measures alignment. The role evidence score compares applications under a fixed rubric. Personal shortlist probability is a different question. Without directly relevant calibrated hiring data say “Personal shortlist chance unknown”. Never use fit, a rubric score, a group rate or a guessed applicant pool as an individual probability. An employer shortlisting 8 of 100 applicants last year is an 8% historical rate only.

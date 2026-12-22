@@ -15,6 +15,8 @@ class PackageContractTests(unittest.TestCase):
         studio = (self.skill_root / "references/11_INTERVIEW_STUDIO.md").read_text()
         self.assertIn("Silence means unknown", skill)
         self.assertIn("Never presume success", studio)
+        self.assertIn("one short question, then stop", skill)
+        self.assertIn("six short lines", skill)
         self.assertIn("120 words including headings", skill)
         for text in (skill, studio):
             self.assertIn("one neutral question", text)
