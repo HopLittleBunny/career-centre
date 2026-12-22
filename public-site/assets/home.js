@@ -4,8 +4,8 @@ const starters = {
     "Compare this job with my CV. Recommend apply, maybe or pass. Cite one strength, one gap and my next step. Score role fit separately. Show the hiring data and assumptions behind any shortlist percentage. Without supporting data, say “shortlist chance unknown”.",
   ],
   sample: [
-    "Check one gap",
-    "The sample candidate has led executive AI workshops. The role also calls for taking a pilot into production. They coordinated tests across six branches. A director made the launch decision. Ask whether owning that decision is essential before applying.\n\n78% illustrates role fit. It does not predict the chance of an interview or offer.",
+    "Try the sample role",
+    "An AI strategist role requires launch ownership. I led workshops and coordinated testing in six branches. My director approved the launch. Should I apply? Give me one recruiter question and one honest CV bullet. No hiring data is available.",
   ],
   learn: [
     "Teach me",
@@ -34,11 +34,10 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
       mode === "sample"
-        ? "Example assessment"
+        ? "78% is a sample fit score. Copy the example, open ChatGPT, then paste and send."
         : "Copy this into Career Centre with a job link or description and your CV.";
     starterText.textContent = prompt;
-    copyButton.hidden = mode === "sample";
-    copyButton.textContent = "Copy starter";
+    copyButton.textContent = mode === "sample" ? "Copy example" : "Copy starter";
     sessionBox.showModal();
   });
 });

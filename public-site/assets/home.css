@@ -278,6 +278,22 @@ body.warm-site {
   font-size: 16px;
   float: right;
 }
+@media (max-width: 480px) {
+  #session {
+    padding: 18px;
+  }
+  #session h2 {
+    font-size: 25px;
+  }
+  #session .go {
+    display: flex;
+    justify-content: center;
+    float: none;
+  }
+  #copyStarter {
+    width: 100%;
+  }
+}
 @media (max-width: 950px) {
   .desk {
     height: 62px;
