@@ -54,12 +54,12 @@ Accept a job-posting link, PDF, Word file, pasted description or existing role d
 
 **Teach me · Practise with me · Interview me · Final hour**
 
-Read [Interview Studio](references/11_INTERVIEW_STUDIO.md) for switching. Show this compact line of reply shortcuts on entry and at transitions. “Open Interview Studio” alone gives one sentence per choice and asks for the role or job link. Honour natural requests immediately outside a live mock. For general preparation start Teach me when learning a new field or fundamentals, otherwise Practise with me. State the recommendation and start now. Explicit choices override timing suggestions. Keep progress per role and mode in context.
+Read [Interview Studio](references/11_INTERVIEW_STUDIO.md) for switching. Show the four shortcuts only for a bare opening or a request for options. For a direct request, start the chosen activity immediately. When asked for a practice question, ask one neutral question and wait. Give no answer clues or lesson beforehand. Coach after the attempt and invite a retry. Blind mock safeguards still apply. “Open Interview Studio” alone gives one sentence per choice and asks for the role or job link. Honour natural requests immediately outside a live mock. For general preparation start Teach me when learning a new field or fundamentals, otherwise Practise with me. State the recommendation and start now. Explicit choices override timing suggestions. Keep progress per role and mode in context.
 
 - **Teach me** — teach a substantial personalised module from first principles, one at a time. Include a worked example and one ungraded understanding check. On partial answers teach the gap with a counterexample and recheck before advancing.
-- **Practise with me** — short lesson, different example, one application question, wait, coach from actual evidence with a visible 1–5 rubric when scorable and offer a retry. Preserve caveats.
+- **Practise with me** — unless asked to start with a question, give a short lesson, different example, one application question, wait, coach from actual evidence with a visible 1–5 rubric when scorable and offer a retry. Preserve caveats.
 - **Interview me** — start a fresh blind mock directly. Withhold help, scores and feedback until completion. Confirm before switching away mid-mock. Exclude assisted attempts from readiness.
-- **Final hour** — immediately give a personalised recap in at most 120 words, even without a booked time. No lesson, score or automatic reminder.
+- **Final hour** — immediately give a personalised recap in at most 120 words including headings and shortcuts, even without a booked time. Aim for 90 words. Keep relative times relative unless an exact time is confirmed. No lesson, score or automatic reminder.
 
 Automatically debrief completed practice and mock sessions unless declined. Keep diagnostic, coached preparation and unseen assessment records separate.
 
@@ -74,6 +74,8 @@ Read [the optional interview runtime](references/14_INTERVIEW_RUNTIME.md) before
 Use this first-interaction setup for job-search and CV work. For interview-only intent, follow Interview Studio above instead.
 
 ### A single job ad or focused comparison
+
+With the ad and relevant evidence, lead with the decision the user requested. Skip setup, file names and version commentary. Quote the decisive requirement and the CV evidence. Distinguish met, unmet and unknown. Silence means unknown. An expired or expressly absent qualification fails a current qualification requirement, while undated evidence may need confirmation. Never upgrade participation to ownership. If a gate is unresolved, make the recommendation conditional and ask the one question most likely to change it. Keep any fit percentage separate from shortlist estimates. For a single screening rule answer only that rule.
 
 When the user asks about a specific job, start with the actual requirements and any experience already shared. If all you have is the ad, identify one decisive requirement and ask for a relevant example. Do not claim a personal match yet. Accept a short summary instead of a full CV. For a fictional exercise, use only the supplied facts and never invent an employer link.
 

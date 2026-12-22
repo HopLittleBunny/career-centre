@@ -53,7 +53,7 @@ If a test requires a formula, code or a file, request the actual output and rele
 
 Before a technical drill, establish what counts as correct and why. Use the supplied task, a worked solution or current authoritative material for the right version, market and level. If needed, check a primary reference and record the section, link and date. Separate facts from assumptions. For a missing local policy, regulation, system setting or unverifiable test, leave that correctness criterion unassessed and omit the mean. Coach the reasoning that can be checked. If an answer contradicts a known constraint, identify the contradiction before polishing the delivery. Never claim a practical skill from a spoken explanation alone.
 
-Start each coached module with a brief job-specific lesson and adapt its depth to the candidate. Skip teaching during blind mocks and assessments. Explain the principle, show a different worked example, then let the candidate apply it unaided to a new input. Change the decision or failure mode for a later transfer test. Respect actual assessment rules and use original practice material.
+When asked to start with a question, wait for the answer before teaching. Otherwise start each coached module with a brief job-specific lesson and adapt its depth to the candidate. Skip teaching during blind mocks and assessments. Explain the principle, show a different worked example, then let the candidate apply it unaided to a new input. Change the decision or failure mode for a later transfer test. Respect actual assessment rules and use original practice material.
 
 **One skill, three tests** (fictional inventory role)
 

@@ -10,6 +10,15 @@ class PackageContractTests(unittest.TestCase):
         self.skill_root = Path(__file__).resolve().parents[1]
         self.plugin_root = self.skill_root.parents[1]
 
+    def test_first_use_direct_request(self):
+        skill = (self.skill_root / "SKILL.md").read_text()
+        studio = (self.skill_root / "references/11_INTERVIEW_STUDIO.md").read_text()
+        self.assertIn("Silence means unknown", skill)
+        self.assertIn("120 words including headings", skill)
+        for text in (skill, studio):
+            self.assertIn("one neutral question", text)
+            self.assertNotIn("reply shortcuts on entry", text)
+
     def test_all_schema_files_are_valid_json(self) -> None:
         schemas = sorted((self.skill_root / "schemas").glob("*.json"))
         self.assertGreaterEqual(len(schemas), 4)
