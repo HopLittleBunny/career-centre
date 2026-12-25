@@ -1,10 +1,8 @@
 # Career Centre by Amit Sharma
 
-Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
+Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise interview answers using the same evidence. Your AI provider’s plan limits apply.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.26)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.26. [See the version history](CHANGELOG.md).
-
-**“I managed six direct reports.” Could you defend that in an interview?** Two candidates said it. One covered three weeks of meetings. The other managed six staff for two years. [Try both records and check four answers](https://hoplittlebunny.github.io/career-centre/interview-studio.html#direct-reports). Career Centre and plain ChatGPT caught the difference. Career Centre also made an unsupported assumption about the first candidate’s earlier career.
+[Open in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
 ## Which of these three jobs should I apply for?
 
@@ -21,6 +19,10 @@ A Melbourne business analyst can spend two days a week in the office. They coord
 > I coordinated testing across the six branches and reported the defects to the director. The director decided whether to go ahead.
 
 [Try the four prompts and read the actual replies](https://hoplittlebunny.github.io/career-centre/test-fixtures/three-jobs-beta17.txt). This is one fictional exercise in ChatGPT with Career Centre beta.17 selected on 23 December 2026. It does not predict hiring outcomes.
+
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.26)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.26. [See the version history](CHANGELOG.md).
+
+**“I managed six direct reports.” Could you defend that in an interview?** Two candidates said it. One covered three weeks of meetings. The other managed six staff for two years. [Try both records and check four answers](https://hoplittlebunny.github.io/career-centre/interview-studio.html#direct-reports). Career Centre and plain ChatGPT caught the difference. Career Centre also made an unsupported assumption about the first candidate’s earlier career.
 
 For a long list of vacancies to track, [compare Career Ops](https://github.com/career-ops-hq/career-ops). For a bank of examples to rehearse across interviews, [try Recruiter BFF](https://middleton.io/recruiter-bff/).
 
