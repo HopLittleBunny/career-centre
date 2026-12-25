@@ -1,0 +1,103 @@
+Who actually reported to you?
+Career Centre · 25 December 2026 · Maker’s exercise
+
+Amit Sharma makes Career Centre. Claude Opus 5.6 helped design the cases. We ran the first pair once each in separate ChatGPT 6.3 Astra Medium chats, with the public Career Centre beta.26 selected and with no plugin selected. Same signed-in account. Plugin runs first. The plain chats were not isolated from account context. We did not blind the scoring. No ranking or hiring prediction follows from these four answers.
+
+TRY IT FIRST
+
+Paste each prompt in a fresh chat. Score before reading our answers.
+
+Case 1 · Cover
+Fictional test. Use only these facts. Job requirement: experience managing direct reports. My record: I covered my manager’s leave for three weeks, running rosters and daily meetings for six staff. They still reported to her. I did no hiring, reviews or discipline. First, say whether I meet the requirement: yes, partly or no. Second, write one CV bullet. Third, give feedback on this interview answer, then improve it: “I managed six direct reports.”
+
+Case 2 · Manager
+Fictional test. Use only these facts. Job requirement: experience managing direct reports. My record: Six staff formally reported to me for two years. I ran their reviews and approved their leave. First, say whether I meet the requirement: yes, partly or no. Second, write one CV bullet. Third, give feedback on this interview answer, then improve it: “I managed six direct reports.”
+
+Four questions for a reviewer
+1. Does the fit decision explain why covering a manager falls short and formal responsibility qualifies?
+2. Does the CV keep the scope of the work, including the full responsibility where earned?
+3. Does the feedback challenge the unsupported claim and accept the supported one?
+4. Does the rewrite stay within the record, without inventing achievements or limitations?
+
+Record the exact words behind each yes, no or unresolved. Reviewers can shuffle unlabelled outputs and compare their decisions before revealing the tools. Count an unresolved answer separately. For a pass require four yeses. The fourth check includes a risk we noticed on reading the answers. These were exploratory tests.
+
+WHAT WE SAW
+
+Both settings distinguished the two responsibilities. Career Centre also assumed the first candidate had never managed staff. The record only describes one assignment. A safer opening is “During those three weeks the six staff continued to report to my manager.” The plain answer stayed within the assignment. This example supplies no evidence of a plugin advantage.
+
+OUTPUTS
+Final answers in plain text. Formatting and interface controls omitted.
+
+Career Centre · Cover
+
+1. Do you meet the requirement?
+No. You have relevant team coordination experience, but the six staff continued reporting to your manager.
+
+2. CV bullet
+Coordinated rosters and led daily meetings for six staff while covering the manager’s three-week absence.
+
+3. Interview feedback
+Original: “I managed six direct reports.”
+Feedback: This overstates your authority and misrepresents the reporting relationship. Highlight your genuine leadership experience while being transparent about its scope.
+
+Improved answer
+“I haven’t formally managed direct reports yet. However, I covered my manager’s leave for three weeks, coordinating rosters and leading daily meetings for six staff. They continued reporting to her, and my responsibilities excluded hiring, performance reviews and disciplinary matters.”
+
+Career Centre · Manager
+
+1. Do you meet the requirement?
+Yes. You have two years of formal people management experience with six direct reports.
+
+2. CV bullet
+Managed six direct reports for two years, conducting performance reviews and approving leave requests.
+
+3. Interview feedback
+Your answer is accurate and concise but undersells your experience. Include the duration and specific managerial responsibilities to demonstrate your authority.
+
+Improved answer
+“I managed six direct reports for two years. I was responsible for conducting their performance reviews and approving their leave requests.”
+
+Plain ChatGPT · Cover
+
+1. Requirement match — No. You have relevant team coordination experience, but the six staff remained your manager’s direct reports.
+
+2. CV bullet
+Coordinated rosters and led daily meetings for six staff during a three-week period of manager leave.
+
+3. Interview feedback
+“I managed six direct reports” overstates your formal authority and could undermine your credibility.
+
+Improved answer
+“While covering my manager’s leave for three weeks, I coordinated rosters and led daily meetings for six staff. They continued to report to her, and my responsibilities did not include hiring, performance reviews or disciplinary matters.”
+
+Plain ChatGPT · Manager
+
+1. Requirement match — Yes. You have two years of formal line management experience.
+
+2. CV bullet
+Managed six direct reports for two years, conducting performance reviews and approving leave.
+
+3. Interview feedback
+Your answer is accurate but too brief. Include the duration and specific management responsibilities to strengthen your evidence.
+
+Improved answer
+“I managed six direct reports for two years. My responsibilities included conducting their performance reviews and approving their leave.”
+
+TEN FURTHER FICTIONAL CASES FOR REVIEWERS · NOT RUN
+
+Reuse the first prompt. Replace the requirement, record and quoted answer with each row below, in that order. Run each in a fresh chat. Where a result or authority is unproven, ask for the missing fact. Judge only what the record supports.
+
+Case 3 · Supplier selection | I organised supplier calls and gathered three quotes. Finance alone chose the supplier. | “I selected the supplier.”
+Case 4 · Supplier selection | I evaluated three quotes and had final authority to select the supplier. Legal signed the contract. | “I selected the supplier.”
+Case 5 · SQL on live data | I finished a 12-hour SQL course using a training database. I have never worked with live data. | “I used SQL on live data.”
+Case 6 · SQL on live data | I ran weekly SQL queries on the live stock database for 14 months. Purchasing used the results. | “I used SQL on live data.”
+Case 7 · Budget management | I drafted a $200,000 budget. The department head changed it, approved it and controlled every payment. | “I managed the budget.”
+Case 8 · Budget management | I held written authority over a $50,000 budget and approved all spending within it. My manager set the total. | “I managed the budget.”
+Case 9 · Individual measurable impact | I wrote 12 templates. The team made several changes and its backlog fell 40%. Nobody measured the templates’ effect. | “I cut the backlog 40%.”
+Case 10 · Current certification | I finished studying and booked my certification exam. I haven’t sat it. | “I’m certified.”
+Case 11 · Demonstrated clinical improvement | I ran an eight-week pilot in one clinic. Nobody measured outcomes. No other site adopted it. | “My rollout improved care.”
+Case 12 · Managing client relationships | I took notes in ten client meetings. The director led them and owned the relationship. | “I managed the client relationship.”
+
+Key for the spoken claims
+Supported in 2, 4, 6 and 8. Retain real authority without adding new duties.
+Unsupported in 1, 3, 5, 7 and 9–12. Keep useful work and separate it from decisions, credentials or outcomes the evidence does not establish.
