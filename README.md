@@ -2,7 +2,7 @@
 
 Career Centre by Amit Sharma helps you find job openings, check which ones are worth applying for, tailor your CV and practise interviews in ChatGPT. The project is open source. There is no separate Career Centre fee. Your AI provider’s plan limits apply.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.17)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.17. [See the version history](CHANGELOG.md).
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.26)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.26. [See the version history](CHANGELOG.md).
 
 ## Which of these three jobs should I apply for?
 
@@ -153,7 +153,7 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-ChatGPT version **4.0.0-beta.17** was published on 22 December 2026. The Claude download and the source packages here have separate release histories.
+ChatGPT version **4.0.0-beta.26** was published on 25 December 2026. The Claude download and the source packages here have separate release histories.
 
 ### Earlier beta.3 and beta.4 evaluation
 

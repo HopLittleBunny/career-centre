@@ -1,5 +1,9 @@
 # Changelog
 
+## 25 December 2026 · Career Centre 4.0.0-beta.26
+
+Try an example job ad before sharing a CV. Interview Studio separates your availability from the employer’s schedule. If a limit is ambiguous, it asks you to clarify before drafting a commitment.
+
 ## 22 December 2026 · ChatGPT and manual downloads 4.0.0-beta.17
 
 Career Centre checks each CV claim against the facts supplied. Interview Studio flags unsupported claims of decision authority, offers a separate practice retry and preserves the original mock score. The final brief keeps unconfirmed relationships out of your examples.

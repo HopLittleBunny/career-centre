@@ -1,6 +1,6 @@
 {
   "name": "career-command-centre",
-  "version": "4.0.0-beta.17",
+  "version": "4.0.0-beta.26",
   "description": "Help job seekers find openings, compare job descriptions with a CV or resume, tailor applications and practise interviews in ChatGPT.",
   "author": {
     "name": "Amit Sharma",
@@ -28,7 +28,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Career Centre",
-    "shortDescription": "Find jobs and check job fit",
+    "shortDescription": "Job search and interview prep",
     "longDescription": "Find jobs that fit your experience, location and constraints. Start with a job description, CV or a short summary of your experience. Compare roles, check essential requirements and tailor a CV and cover letter. Interview Studio teaches you about the role, coaches your answers, runs a mock interview and prepares a final-hour brief. Live vacancy checks require search access. You decide where to apply and submit each application yourself.",
     "developerName": "Amit Sharma",
     "category": "Productivity",
@@ -42,7 +42,7 @@
       "Scheduled Work"
     ],
     "defaultPrompt": [
-      "Help me find my next role.",
+      "Example job ad says “remote, three days a week in the office”. What should I check before applying?",
       "Compare this job ad with my CV. Should I apply? Show what fits and what I need to check.",
       "Start Interview Studio. Ask me one practice question for my role, then coach my retry."
     ],
