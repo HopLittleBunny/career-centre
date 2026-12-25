@@ -29,6 +29,16 @@ class InterviewRoutes(unittest.TestCase):
         self.assertIn('ownership accuracy', rubric)
         self.assertIn('70% is the ceiling', entry)
 
+    def test_scope_of_candidate_claims(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text()
+        self.assertIn('each CV phrase and model interview answer', entry)
+        self.assertIn('job, task or period described', entry)
+        self.assertIn('Keep explicit negatives and confirmed experience', entry)
+        safety = (root / 'references/03_EVIDENCE_SAFETY.md').read_text()
+        self.assertIn('during those three weeks', safety)
+        self.assertIn('four earlier direct reports', safety)
+
     def test_final_hour_preserves_the_evidence_boundary(self):
         root = Path(__file__).resolve().parents[1]
         for path in ('SKILL.md', 'references/17_INTERVIEW_COUNTDOWN.md'):
