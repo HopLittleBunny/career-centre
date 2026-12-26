@@ -632,6 +632,12 @@ h1 {
   font-size: clamp(1.65rem, 3vw, 2.35rem);
 }
 
+.job-evidence { width: 100%; border-collapse: collapse; text-align: left; }
+.job-evidence caption { text-align: left; padding-bottom: .65rem; font-weight: 650; }
+.job-evidence th, .job-evidence td { padding: .75rem .6rem; border-bottom: 1px solid #dce2ea; vertical-align: top; }
+.job-evidence thead { background: #eff4ff; color: var(--navy-deep); }
+.job-evidence tbody th { width: 32%; }
+
 .prose h3 {
   margin: 34px 0 12px;
   font-size: 1.35rem;

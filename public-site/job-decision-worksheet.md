@@ -1,7 +1,7 @@
 # Is this job worth applying for?
 
 Career Centre by Amit Sharma
-https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html
+https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#worked-example
 
 Use one job description at a time. Omit contact details, confidential projects and names. Keep a copy of the posting and verify the employer link and closing date.
 
@@ -39,10 +39,10 @@ Copy this record into your practice chat after filling it in. Keep a separate re
 | Check | Candidate’s evidence |
 | --- | --- |
 | My work | I coordinated testing in six branches. |
-| Decision | The director approved the launch. |
+| Decision | The director made the launch decision. |
 | Unknown | Whether any time or money was saved. |
 | CV wording I can defend | Coordinated testing across six branches before launch. |
-| Overstatement | Approved the launch across six branches. |
+| Overstatement | Made the launch decision. |
 
 ### Practise with the same evidence
 
