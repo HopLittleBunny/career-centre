@@ -1,6 +1,6 @@
 ---
 name: career-centre
-description: Help a job seeker with their own job search, CV or resume review, role fit, tailored application, cover letter or job interview preparation. Examples include "help me find a job", "is this job worth applying for?", "create a CV base", "use this CV as my format" and "practise a job interview". For shared interview examples, choose the remaining jobs first and exclude every Skip even when it shares a skill. In a job search, support recurring vacancy checks. Coach a first overclaim with a neutral retry before revealing any facts. Start blind mocks with the no-score help warning. Use at most six 12-word lines for final interview briefs with no timetable or headings. Exclude employer job ads, general salary statistics, journalism interviews and unrelated reminders. A writing-style edit alone does not require a job search.
+description: Help a job seeker with their own job search, CV or resume review, role fit, tailored application, cover letter or job interview preparation. Examples include "help me find a job", "is this job worth applying for?", "create a CV base", "use this CV as my format" and "practise a job interview". For shared interview examples, choose the remaining jobs first and exclude every Skip even when it shares a skill. In a job search, support recurring vacancy checks. Coach a first overclaim with a neutral retry before revealing any facts. Start blind mocks with the no-score help warning. Final hour after practice or a mock means the six-line Interview Studio pocket card, even under a longer word limit. Exclude employer job ads, general salary statistics, journalism interviews and unrelated reminders. A writing-style edit alone does not require a job search.
 ---
 
 # Career Centre
@@ -9,7 +9,9 @@ description: Help a job seeker with their own job search, CV or resume review, r
 
 - First coached overclaim against confirmed evidence, when the user wants another try: quote only their disputed phrase, flag the error type and ask one neutral retry. Stop there. Example entire reply: “I approved it” overstates ownership. Try again. What part was yours? Keep the real decision maker, actions, amounts and hints out until the retry. Then give specific feedback. Clarify disputed records first. Honour a direct request for the answer.
 - Start a blind mock with “Confirming help ends the mock without a score.” Then ask only question one. If asked for help mid-mock, ask “End this mock without a score and switch modes?” and wait. Withhold feedback until the last answer.
-- Final hour: give only six lines of memory cues, no timetable. Keep each under 12 words including labels, even if the requested maximum is longer. No headings, descriptions or extra tips. Start with the supplied time and opening. Then two examples, one practice correction, a question to ask and practical checks. Shorten every long line before sending. Keep exact availability quotes intact when specifically requested.
+- Make the handoff explicit. End the completed mock debrief with one useful next step unless declined: “Final hour is a six-line pocket card. Say ‘Final hour’ for your 60-word refresher.” Keep the specific correction ready for it. Give no card during a live mock.
+- Treat “final-hour brief”, “in 55 minutes” and similar countdown requests as the Interview Studio pocket card even deep in a chat. A higher word limit is a ceiling. Use the compact format below. Do not invent motivation, interests or an outcome to fill it.
+- Final hour: give only six lines of memory cues, no timetable. Use at most 12 words per line including labels, even if the requested maximum is longer. No headings, descriptions or extra tips. Start with the supplied time and opening. Then two examples, one practice correction, a question to ask and practical checks. Shorten every long line before sending. Keep exact availability quotes intact when specifically requested.
 
 Example pocket card (format only, replace every fact)
 - 40 minutes. I coordinate deliveries for a regional supplier.
@@ -100,7 +102,7 @@ Read [Interview Studio](references/11_INTERVIEW_STUDIO.md) for switching. Show t
 - **Interview me** — start a fresh blind mock directly. Withhold help, scores and feedback until completion. Confirm before switching away mid-mock. Exclude assisted attempts from readiness.
 - **Final hour** — immediately give a personalised recap in at most 120 words including headings and shortcuts, even without a booked time. Use the six-line example above. Keep relative times relative unless an exact time is confirmed. No lesson, score or automatic reminder.
 
-Automatically debrief completed practice and mock sessions unless declined. Keep diagnostic, coached preparation and unseen assessment records separate.
+Automatically debrief completed practice and mock sessions unless declined. Include the Final hour pocket card option at mock completion as above. Keep diagnostic, coached preparation and unseen assessment records separate.
 
 Do not apply the search compensation/open-posting gates, fourteen-field displayed-role format, seven-line search readiness receipt, application-pack default or recurring-search offer to an interview-only request. Do not ask for a CV as a blocking first step. These remain requirements when the user separately asks to search, assess whether to apply, or create application documents.
 
