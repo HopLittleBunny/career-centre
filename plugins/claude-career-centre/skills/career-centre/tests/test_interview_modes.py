@@ -90,6 +90,8 @@ class InterviewRoutes(unittest.TestCase):
             self.assertIn("no timetable", doc)
             self.assertIn("Final hour is a six-line pocket card", doc)
             self.assertIn("completed mock debrief", doc)
+            self.assertIn("Final hour (6 lines, 60 words)", doc)
+            self.assertLess(doc.index("Final hour (6 lines, 60 words)"), doc.index("Confirming help ends"))
 
     def test_final_card_example_fits_every_line(self):
         root = Path(__file__).resolve().parents[1]
