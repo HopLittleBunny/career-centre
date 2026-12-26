@@ -53,6 +53,9 @@ class InterviewRoutes(unittest.TestCase):
             with self.subTest(path=path):
                 for boundary in ('supervision, leadership or batch count', 'actor, activity, unit and status', 'target', 'unknown'):
                     self.assertIn(boundary, rules)
+        entry = (root / 'SKILL.md').read_text()
+        self.assertIn('same task', entry.split('**Interview Studio on every turn')[0])
+        self.assertIn('Keep confirmed autonomy on its own task only', entry)
         self.assertIn('two viable roles', (root / 'SKILL.md').read_text())
 
     def test_first_attempt_withholds_the_solution(self):
