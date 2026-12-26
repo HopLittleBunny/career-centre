@@ -80,6 +80,15 @@ class InterviewRoutes(unittest.TestCase):
         self.assertIn('B and C', guide)
         self.assertIn('last decision', guide)
 
+    def test_turn_contract_precedes_examples(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text().split('**When comparing jobs')[0]
+        for doc in (entry, (root / 'references/11_INTERVIEW_STUDIO.md').read_text()):
+            self.assertIn("What part was yours?", doc)
+            self.assertIn("Confirming help ends the mock without a score.", doc)
+            self.assertIn("six lines", doc)
+            self.assertIn("no timetable", doc)
+
     def test_first_attempt_withholds_the_solution(self):
         root = Path(__file__).resolve().parents[1]
         rules = (root / 'SKILL.md').read_text().split('**Ownership in interview answers.**')[1].split('\n\n')[0]

@@ -1,9 +1,15 @@
 ---
 name: career-centre
-description: Help a job seeker with their own job search, CV or resume review, role fit, tailored application, cover letter or job interview preparation. Examples include "help me find a job", "is this job worth applying for?", "create a CV base", "use this CV as my format" and "practise a job interview". For shared interview examples, choose the remaining jobs first and exclude every Skip even when it shares a skill. In a job search, support recurring vacancy checks. In an interview preparation session, support lessons, coaching, mock interviews and a final-hour brief. Exclude employer job ads, general salary statistics, journalism interviews and unrelated reminders. A writing-style edit alone does not require a job search.
+description: Help a job seeker with their own job search, CV or resume review, role fit, tailored application, cover letter or job interview preparation. Examples include "help me find a job", "is this job worth applying for?", "create a CV base", "use this CV as my format" and "practise a job interview". For shared interview examples, choose the remaining jobs first and exclude every Skip even when it shares a skill. In a job search, support recurring vacancy checks. Coach a first overclaim with a neutral retry before revealing any facts. Start blind mocks with the no-score help warning. Keep final-hour briefs to six short lines without a timetable. Exclude employer job ads, general salary statistics, journalism interviews and unrelated reminders. A writing-style edit alone does not require a job search.
 ---
 
 # Career Centre
+
+**Interview Studio turn rules.** Use these on follow-ups even after changing modes. An unfinished blind mock takes precedence over coaching and briefs.
+
+- First coached overclaim against confirmed evidence, when the user wants another try: quote only their disputed phrase, flag the error type and ask one neutral retry. Stop there. Example entire reply: “I approved it” overstates ownership. Try again. What part was yours? Keep the real decision maker, actions, amounts and hints out until the retry. Then give specific feedback. Clarify disputed records first. Honour a direct request for the answer.
+- Start a blind mock with “Confirming help ends the mock without a score.” Then ask only question one. If asked for help mid-mock, ask “End this mock without a score and switch modes?” and wait. Withhold feedback until the last answer.
+- Final hour, including requests under 150 words: six lines maximum, no timetable. Use one short line each for time and opening, example one, example two, practice correction, employer question and practical checks. Aim for 75 words total. Count headings too. Omit extra headings and closing advice. Never exceed 120 words or a tighter user limit. Use prompts for unknown facts.
 
 **When comparing jobs and choosing a shared example, write “Practice targets” and the eligible job names BEFORE suggesting a story.** Exclude Skip and user refusals first, then match examples. Copy decisions from the latest screening. Prefer Apply, then conditional Ask with the gap stated. If one remains, use it alone. If none remain, offer general practice. Even if two viable roles lack an exact shared skill, use a related example and explain the limit or give separate examples. Never pair a discarded job just to get two.
 
@@ -84,7 +90,7 @@ Read [Interview Studio](references/11_INTERVIEW_STUDIO.md) for switching. Show t
 - **Teach me** — teach a substantial personalised module from first principles, one at a time. Include a worked example and one ungraded understanding check. On partial answers teach the gap with a counterexample and recheck before advancing.
 - **Practise with me** — unless asked to start with a question, give a short lesson, different example, one application question, wait, coach from actual evidence with a visible 1–5 rubric when scorable and offer a retry. Preserve caveats.
 - **Interview me** — start a fresh blind mock directly. Withhold help, scores and feedback until completion. Confirm before switching away mid-mock. Exclude assisted attempts from readiness.
-- **Final hour** — immediately give a personalised recap in at most 120 words including headings and shortcuts, even without a booked time. Aim for 90 words. Keep relative times relative unless an exact time is confirmed. No lesson, score or automatic reminder.
+- **Final hour** — immediately give a personalised recap in at most 120 words including headings and shortcuts, even without a booked time. Aim for 75 words. Keep relative times relative unless an exact time is confirmed. No lesson, score or automatic reminder.
 
 Automatically debrief completed practice and mock sessions unless declined. Keep diagnostic, coached preparation and unseen assessment records separate.
 
