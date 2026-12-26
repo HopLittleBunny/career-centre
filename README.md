@@ -6,6 +6,8 @@ Career Centre is a free, open-source job search plugin for ChatGPT and Claude by
 
 [Compare one CV with three jobs in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). Both initially suggested practising for a job they’d ruled out. When the office requirement changed, both picked the one remaining job. Try the two prompts and check which roles survive each decision.
 
+**Want to practise out loud?** [Try the 45-second Interview Studio drill](https://hoplittlebunny.github.io/career-centre/interview-studio.html#aloud). Talk through a CV claim, check the transcript and try again. Switch to a blind mock for feedback at the end. Say “Final hour” to get a six-line brief.
+
 ## Which of these three jobs should I apply for?
 
 A Melbourne business analyst can spend two days a week in the office. They coordinated testing across six branches and reported defects. A director approved the launch.
@@ -148,6 +150,13 @@ Each suite should end with `OK`. Both runners suppress bytecode in their child p
 Maintainers also run `python3 scripts/validate_release.py` for repository-level release checks.
 
 ## Distribution model
+
+**Using the open-source Skills CLI?** Preview the available skill from GitHub before installing. Review the files first and use a supported agent. The CLI is optional.
+
+```sh
+npx skills@1.12.2 add HopLittleBunny/career-centre --list
+npx skills@1.12.2 add HopLittleBunny/career-centre --skill career-centre
+```
 
 The intended public routes are OpenAI's universal plugin directory and Claude's custom-plugin or marketplace flow. This keeps the publisher's ongoing infrastructure cost at zero: there is no hosted MCP server or paid publisher-side model usage. The free static site hosts the installers, privacy, terms and support pages.
 
