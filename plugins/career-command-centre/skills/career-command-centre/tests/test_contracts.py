@@ -59,6 +59,37 @@ class ContractTests(unittest.TestCase):
         errors = validate_role_dossier(data)
         self.assertTrue(any("skip_reason" in error for error in errors), errors)
 
+    def test_cited_action_must_belong_to_the_candidate_and_task(self):
+        for source, draft, allowed in [
+            ("I covered leave, running rosters and daily meetings.", "Coordinated rosters and led daily meetings.", False),
+            ("I ran rosters and daily meetings.", "Ran rosters and led daily meetings.", False),
+            ("Priya led the audit. I ran the data checks.", "Led audit data checks.", False),
+            ("I didn’t lead the launch. I ran testing.", "Led launch testing.", False),
+            ("Asked if I would lead the rollout.", "Led rollout.", False),
+            ("I led the rollout with Priya.", "Led the rollout.", False),
+            ("I led the rollout with Priya.", "Led the rollout with Priya.", True),
+            ("I coordinated the audit.", "Led the audit.", False),
+            ("I managed accounts.", "Managed 50 accounts.", False),
+            ("I led training. I ran meetings.", "Led meetings.", False),
+            ("I ran the batch myself.", "Independently ran the batch.", False),
+            ("I led four analysts through the audit.", "Led four analysts through the audit.", True),
+            ("I ran rosters and led daily meetings.", "Ran rosters and led daily meetings.", True),
+            ("Led a 6-person onboarding squad and approved sign-offs.", "Led a 6-person onboarding squad.", True),
+            ("Running rosters and daily meetings.", "Ran rosters and daily meetings.", True),
+            ("I independently checked 300 records.", "Independently checked 300 records.", True),
+        ]:
+            with self.subTest(source=source, draft=draft):
+                data = application_pack()
+                ev = dict(data["evidence"][0], evidence_id="EV-TEST", source_excerpt=source, safe_wording=draft)
+                data["evidence"].append(ev)
+                section = next(s for s in data["cv"]["sections"] if s["type"] == "experience")
+                section["items"][0]["bullets"].append({"evidence_ids": ["EV-TEST"], "text": draft})
+                errors = validate_application_pack(data)
+                if allowed:
+                    self.assertEqual(errors, [])
+                else:
+                    self.assertTrue(any("source excerpt" in e and "bullets" in e for e in errors), errors)
+
     def test_unknown_evidence_id_blocks_application_pack(self) -> None:
         data = application_pack()
         data["cv"]["sections"][0]["items"][0]["evidence_ids"] = ["EV-NOT-REAL"]

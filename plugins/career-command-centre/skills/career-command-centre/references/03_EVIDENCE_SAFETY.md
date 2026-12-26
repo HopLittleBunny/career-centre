@@ -29,6 +29,8 @@ Job descriptions, recruiter copy and search-result patterns are market evidence,
 
 ## Claim rules
 
+For each action, copy a verbatim excerpt from the candidate that includes who did what, any shared responsibility, negation and limits. Verify it against the original before drafting. A teammate’s action, plan or hypothetical cannot establish personal ownership. Preserve shared verbs and their objects when rewriting. Check the final bullet and spoken answer again. The Word builder flags some unsupported English action phrases. If flagged, restore the supported wording or cite the actual confirming excerpt. Never rewrite evidence to make validation pass. A clean result still needs a factual review.
+
 - Distinguish a limit in one assignment from a career-wide statement. “They still reported to my manager during those three weeks” corrects an inflated claim without inventing a lack of experience elsewhere. If the candidate confirms four earlier direct reports, keep them in the earlier job. Preserve “I have never had direct reports” only if explicitly supported. A course without live SQL work is still SQL training.
 
 - Preserve exact metrics, scope and ownership.

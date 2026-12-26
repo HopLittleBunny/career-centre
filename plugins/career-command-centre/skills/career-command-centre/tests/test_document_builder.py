@@ -17,6 +17,32 @@ from factory import application_pack, earlycareer_application_pack  # noqa: E402
 
 
 class DocumentBuilderTests(unittest.TestCase):
+    def test_reject_upgrade_before_writing_then_read_back_corrected_word_bullet(self):
+        data = application_pack()
+        data["evidence"].append(dict(data["evidence"][0], evidence_id="EV-COVER",
+                                     source_excerpt="I covered leave, running rosters and daily meetings."))
+        section = next(s for s in data["cv"]["sections"] if s["type"] == "bullets")
+        bullet = section["items"][0]
+        bullet.update(text="Coordinated rosters and led daily meetings.", evidence_ids=["EV-COVER"])
+        with tempfile.TemporaryDirectory() as folder:
+            source, dest = Path(folder) / "in.json", Path(folder) / "pack"
+            builder = FIXTURE_ROOT.parents[1] / "scripts" / "build_application_pack.py"
+            def build():
+                source.write_text(json.dumps(data), encoding="utf-8")
+                return subprocess.run([sys.executable, str(builder), "--input", str(source),
+                                       "--output-dir", str(dest)], capture_output=True, text=True)
+            bad = build()
+            self.assertNotEqual(bad.returncode, 0)
+            self.assertIn("source excerpt", bad.stdout)
+            self.assertFalse(dest.exists())
+            bullet["text"] = "Ran rosters and daily meetings during leave cover."
+            good = build()
+            self.assertEqual(good.returncode, 0, good.stdout + good.stderr)
+            manifest = json.loads((dest / "application_pack_manifest.json").read_text())
+            body = "\n".join(line.text for line in Document(dest / manifest["cv"]).paragraphs)
+            self.assertIn(bullet["text"], body)
+            self.assertNotIn("led daily meetings", body)
+
     def test_builder_creates_paired_structurally_valid_docx_files(self) -> None:
         skill_root = Path(__file__).resolve().parents[1]
         builder = skill_root / "scripts" / "build_application_pack.py"

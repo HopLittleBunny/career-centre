@@ -2,6 +2,7 @@
 """Dependency-free contract validation for Career Centre v4."""
 from __future__ import annotations
 
+import re
 from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
@@ -417,15 +418,50 @@ def validate_career_passport(data: Any) -> list[str]:
     return errors
 
 
-def _evidence_text(raw: Any, path: str, evidence_ids: set[str], errors: list[str], *, allow_empty_evidence: bool = False) -> None:
+# A narrow English check for ownership upgrades, not a semantic verifier.
+_ACTION = re.compile(r"(led|owned|managed|coordinated|supervised|negotiated|approved|independently)\s+(.+)")
+_ACTION_START = re.compile(r"^(?:i (?:have )?|i['’]ve )?(?:[a-z]+ed|ran|built|made|wrote|did|took|held|independently)\b")
+
+
+def _actions(text: str) -> Iterable[tuple[str, str]]:
+    for sentence in re.split(r"[.;!?\n]+", text.casefold()):
+        sentence = sentence.strip(" \t•-*“”\"")
+        # Only credit the speaker or a CV-style action. Don't inherit another person's verb.
+        if ", i " in sentence and not _ACTION_START.match(sentence):
+            sentence = "i " + sentence.split(", i ", 1)[1]
+        if not _ACTION_START.match(sentence) or re.match(r"^(i )?(did not|never|not)\b", sentence):
+            continue
+        for part in re.split(r",? and |, ", sentence):
+            phrase = re.sub(r"^(?:i (?:have )?|i['’]ve )", "", part.strip())
+            match = _ACTION.fullmatch(phrase)
+            if match:
+                verb, rest = match.groups()
+                task_text = re.split(
+                    r"\s+(?:for|during|across|through|to|by|in|at|covering|spanning|without)\s+", rest, 1
+                )[0]
+                words = re.findall(r"\w+", task_text)
+                task = " ".join(w for w in words if w not in {"a", "an", "the"})
+                if task:
+                    yield verb, task
+
+
+def _evidence_text(raw: Any, path: str, sources: dict[str, str], errors: list[str]) -> None:
     item = _mapping(raw, path, errors)
-    _required_text(item, "text", path, errors)
+    text = _required_text(item, "text", path, errors)
     refs = _sequence(item.get("evidence_ids"), f"{path}.evidence_ids", errors)
-    if not refs and not allow_empty_evidence:
+    if not refs:
         _error(errors, f"{path}.evidence_ids", "at least one evidence ID is required")
-    unknown = sorted({str(ref) for ref in refs if str(ref) not in evidence_ids})
+    unknown = sorted({str(ref) for ref in refs if str(ref) not in sources})
     if unknown:
         _error(errors, f"{path}.evidence_ids", "unknown evidence ID(s): " + ", ".join(unknown))
+    for verb, task in _actions(text):
+        # Compare a task phrase, not isolated words elsewhere in the same record.
+        if not any(
+            verb == action and (task == obj or (task.endswith(" " + obj) and not re.search(r"\d", task[:-len(obj)])))
+            for ref in refs for action, obj in _actions(sources.get(str(ref), ""))
+        ):
+            _error(errors, f"{path}.text", f"check '{verb}' against the cited source excerpt for this task "
+                   f"({', '.join(map(str, refs))}). Restore the candidate's wording or cite confirmation.")
 
 
 def validate_application_pack(data: Any) -> list[str]:
@@ -442,7 +478,10 @@ def validate_application_pack(data: Any) -> list[str]:
     if role.get("decision") == "skip":
         _error(errors, "application_pack.role.decision", "application packs are not produced for Skip roles")
 
-    evidence_errors, evidence_ids = validate_evidence(root.get("evidence"), path="application_pack.evidence")
+    evidence_errors, _ = validate_evidence(root.get("evidence"), path="application_pack.evidence")
+    sources = {} if evidence_errors else {
+        row["evidence_id"]: row["source_excerpt"] for row in root["evidence"]
+    }
     errors.extend(evidence_errors)
     settings = _mapping(root.get("document_settings"), "application_pack.document_settings", errors)
     template = _enum(settings, "template", {"professional", "executive", "reference"}, "application_pack.document_settings", errors)
@@ -489,15 +528,15 @@ def validate_application_pack(data: Any) -> list[str]:
                 _evidence_text(
                     {"text": "experience header", "evidence_ids": exp.get("evidence_ids")},
                     exp_path,
-                    evidence_ids,
+                    sources,
                     errors,
                 )
                 bullets = _sequence(exp.get("bullets"), f"{exp_path}.bullets", errors)
                 for bullet_index, bullet in enumerate(bullets):
-                    _evidence_text(bullet, f"{exp_path}.bullets[{bullet_index}]", evidence_ids, errors)
+                    _evidence_text(bullet, f"{exp_path}.bullets[{bullet_index}]", sources, errors)
         else:
             for item_index, item in enumerate(items):
-                _evidence_text(item, f"{section_path}.items[{item_index}]", evidence_ids, errors)
+                _evidence_text(item, f"{section_path}.items[{item_index}]", sources, errors)
     _unique(headings, "application_pack.cv.sections.heading", errors)
     expected_breaks = 0 if page_target == 1 else 1
     if break_count != expected_breaks:
@@ -516,7 +555,7 @@ def validate_application_pack(data: Any) -> list[str]:
         if not 4 <= len(paragraphs) <= 6:
             _error(errors, "application_pack.cover_letter.paragraphs", "an enabled cover letter requires four to six narrative paragraphs")
         for index, paragraph in enumerate(paragraphs):
-            _evidence_text(paragraph, f"application_pack.cover_letter.paragraphs[{index}]", evidence_ids, errors)
+            _evidence_text(paragraph, f"application_pack.cover_letter.paragraphs[{index}]", sources, errors)
         opening = str(paragraphs[0].get("text", "")).casefold() if paragraphs and isinstance(paragraphs[0], dict) else ""
         banned_openings = ("i am applying", "i'm applying", "i am excited to apply", "my skills align")
         if opening.startswith(banned_openings):
