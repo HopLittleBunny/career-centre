@@ -32,6 +32,8 @@ Job descriptions, recruiter copy and search-result patterns are market evidence,
 - Distinguish a limit in one assignment from a career-wide statement. “They still reported to my manager during those three weeks” corrects an inflated claim without inventing a lack of experience elsewhere. If the candidate confirms four earlier direct reports, keep them in the earlier job. Preserve “I have never had direct reports” only if explicitly supported. A course without live SQL work is still SQL training.
 
 - Preserve exact metrics, scope and ownership.
+- Keep each number with its actor, activity, unit and status. Do not add counts across activities. A target is a plan. If completion is unknown, omit it from the CV and ask separately if necessary.
+- Personal execution tells you nothing about supervision, leadership or batch count. Keep the candidate’s verb. “I ran 200 records myself and checked a separate 300” supports “Ran 200 records and checked a separate 300.” Preserve explicit independent work, leadership and outcomes when confirmed.
 - Omit an unconfirmed purpose even if two facts appear together. “I analysed costs. My manager approved a budget.” supports “Analysed costs.” Ask whether the analysis informed the budget before linking them. If confirmed, retain the link without transferring approval authority.
 - Do not convert exposure into expertise.
 - Do not convert participation into leadership.

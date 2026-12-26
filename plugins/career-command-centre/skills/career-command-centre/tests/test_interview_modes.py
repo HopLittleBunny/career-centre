@@ -45,3 +45,25 @@ class InterviewRoutes(unittest.TestCase):
             brief = (root / path).read_text().split('**1 hour**.')[-1].split('For Final hour,')[-1].split('\n\n')[0]
             self.assertIn('unconfirmed link', brief)
             self.assertIn('confirmed', brief)
+
+    def test_cv_and_interview_keep_the_same_claim(self):
+        root = Path(__file__).resolve().parents[1]
+        for path in ('SKILL.md', 'references/03_EVIDENCE_SAFETY.md'):
+            rules = (root / path).read_text()
+            with self.subTest(path=path):
+                for boundary in ('supervision, leadership or batch count', 'actor, activity, unit and status', 'target', 'unknown'):
+                    self.assertIn(boundary, rules)
+        self.assertIn('two viable roles', (root / 'SKILL.md').read_text())
+
+    def test_first_attempt_withholds_the_solution(self):
+        root = Path(__file__).resolve().parents[1]
+        rules = (root / 'SKILL.md').read_text().split('**Ownership in interview answers.**')[1].split('\n\n')[0]
+        self.assertIn('withhold the correct person, action and figures', rules)
+        self.assertLess(rules.index('withhold'), rules.index('After the retry'))
+        self.assertIn('on request', rules)
+        for pattern in ('11_*', '13_*', '16_*'):
+            guide = next((root / 'references').glob(pattern)).read_text()
+            with self.subTest(pattern=pattern):
+                self.assertIn('first retry', guide)
+                for shortcut in ('Name who did what.', 'rewrite only if it helps', 'structure or phrase in the candidate'):
+                    self.assertNotIn(shortcut, guide)
