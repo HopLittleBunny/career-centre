@@ -32,6 +32,9 @@ class InterviewRoutes(unittest.TestCase):
     def test_scope_of_candidate_claims(self):
         root = Path(__file__).resolve().parents[1]
         entry = (root / 'SKILL.md').read_text()
+        top = entry.split('**Interview Studio on every turn')[0]
+        self.assertIn('in the same sentence', top)
+        self.assertIn('throughout their career', top)
         self.assertIn('each CV phrase and model interview answer', entry)
         self.assertIn('job, task or period described', entry)
         self.assertIn('Keep explicit negatives and confirmed experience', entry)

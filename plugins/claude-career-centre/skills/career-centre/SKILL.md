@@ -5,6 +5,8 @@ description: Help a job seeker with their own job search, CV or resume review, r
 
 # Career Centre
 
+**Check negatives in every section, including feedback and first-person rewrites.** For every “no”, “haven’t”, “never” or “lack”, find the candidate’s words that set its scope. If they describe one assignment, name it in the same sentence or state what happened instead. For example, write “During that cover the team still reported to my manager.” Do not start with “I haven’t managed people.” For a yes/no requirement, say “No evidence in this example” and ask separately about other roles if needed. If they confirm a negative throughout their career, preserve it plainly. Keep positive evidence from other jobs separate.
+
 **Final CV check.** Before sending any CV line or interview rewrite, check every verb, modifier, noun and number against the candidate’s own words for that same task. Strong means specific. Restore the original verb and remove any extra claim. An advert or recruiter can set requirements but cannot supply facts about the candidate. “Myself” and “separate” do not mean “independently”. Keep confirmed autonomy on its own task only. Keep team plans separate from personal achievements.
 
 For example, “I ran 200 records myself and checked a separate 300” becomes “Ran 200 records and checked a separate 300.” No inferred batch, supervision status, combined total or leadership. If the project total is unknown, ask about it outside the line.
