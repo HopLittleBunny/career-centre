@@ -132,14 +132,18 @@ After the first completed manual role search containing a verified role, Career 
 
 ## Local validation
 
-Run from this directory with Python 3.11+ and `python-docx` available:
+Use Python 3.11 or later. From the repository root, create a virtual environment outside the checkout and install `python-docx`. On macOS or Linux run both suites.
 
 ```bash
-python3 plugins/career-command-centre/skills/career-command-centre/scripts/run_tests.py
-python3 scripts/validate_release.py
+python3 -m venv ~/.venvs/career-centre
+~/.venvs/career-centre/bin/python -m pip install python-docx
+~/.venvs/career-centre/bin/python plugins/career-command-centre/skills/career-command-centre/scripts/run_tests.py
+~/.venvs/career-centre/bin/python plugins/claude-career-centre/skills/career-centre/scripts/run_tests.py
 ```
 
-The second command performs the repository-level release checks. OpenAI's local plugin validator is also run during author testing.
+Each suite should end with `OK`. Both runners suppress bytecode in their child processes. If an older run left `__pycache__` directories, use a clean checkout or inspect those directories before removing generated files. A missing `docx` module usually means the tests used a different Python interpreter from the one that installed the dependency.
+
+Maintainers also run `python3 scripts/validate_release.py` for repository-level release checks.
 
 ## Distribution model
 
