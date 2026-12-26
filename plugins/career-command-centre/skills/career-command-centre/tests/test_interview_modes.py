@@ -58,6 +58,7 @@ class InterviewRoutes(unittest.TestCase):
                     self.assertIn(boundary, rules)
         entry = (root / 'SKILL.md').read_text()
         self.assertIn('same task', entry.split('**Interview Studio on every turn')[0])
+        self.assertIn('Keep “did” and “was allowed to” separate', entry.split('**Interview Studio on every turn')[0])
         self.assertIn('Change tense only', entry.split('**Interview Studio on every turn')[0])
         self.assertIn('Keep confirmed autonomy on its own task only', entry)
         self.assertIn('two viable roles', (root / 'SKILL.md').read_text())
