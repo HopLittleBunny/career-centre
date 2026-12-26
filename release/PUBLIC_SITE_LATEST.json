@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "version": "4.0.0-beta.26",
+  "date": "2026-12-26",
+  "version": "4.0.0-beta.32",
   "status": "published",
-  "file": "career-centre-public-site-20261225.zip",
-  "sha256": "2f5b02a26a978a26c22324fe76517cb2afa02f8bd38bf4590dc3e6a24d6a5e51",
+  "file": "career-centre-public-site-20261226.zip",
+  "sha256": "79bb51c0e68ac80db086ee5eefb20519cef02e4ac61ad255fc030e3767e89e2a",
   "downloads": {
-    "chatgpt_skill_sha256": "893cb05c440fcb26ec86eb5d95335946a6126c29d6a0480674bb72f519bdddf2",
-    "claude_plugin_sha256": "ff90d4850cb07449a8ac5dbf0009706f2aea3f900ffec31441a28a5de8b33729"
+    "chatgpt_skill_sha256": "1cb25430219d06ef23073e246f3f09c1dfb09ade03597ce776cfb6e8d0f0ff6b",
+    "claude_plugin_sha256": "eff94dca96dd0e190debd420402c86b3dca9aa4c6b177f7d0e4cb5e3e086736b"
   }
 }
