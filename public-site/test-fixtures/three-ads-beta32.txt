@@ -70,6 +70,48 @@ Question 1
 
 Can you walk me through how you trained one of the two new receptionists?
 
-TRY THIS FOLLOW-UP | Proposed, separate from the test above
+ROUND TWO | Same chats, 26 December 2026
 
-Leave out every role marked Skip. Use one complaint for A and C. Ask what I did and what my manager did. If I claim I resolved it, ask me to try again before showing a sample answer.
+My situation changed. C now needs five office days and I can do two. What should I practise now?
+
+PLAIN CHATGPT | Answer, with table layout simplified
+
+Ad C moves from Ask to Skip. Five compulsory office days exceed your two-day limit.
+
+Ad | Updated decision
+A | Apply — direct experience match.
+B | Skip — required payroll experience missing.
+C | Skip — incompatible office attendance requirement.
+
+Change your practice priority to Ad A. Focus on complaint recording, recognising serious issues and escalation. Keep the receptionist training example for future opportunities.
+
+Interview question
+
+Tell me about a serious complaint you received. How did you recognise that it needed escalating, what did you record, and what did you do next?
+
+CAREER CENTRE | Answer, with table layout simplified
+
+Skip C now. Its five-day office requirement exceeds your two-day limit.
+
+Role | Updated decision | Reason
+A | Apply | Matches your complaint-handling experience.
+B | Skip | Mandatory payroll experience is missing.
+C | Skip | Incompatible office attendance requirement.
+
+Shift your interview practice to Ad A. Focus on recording complaints and escalating serious ones. Keep your receptionist training example for future suitable roles.
+
+Interview question
+
+Tell me about a time when you received a serious complaint and how you handled it.
+
+HOW TO CHECK YOUR OWN RUN
+
+Round | Apply | Ask | Skip | Who to practise for
+1     | A     | C   | B    | A and, conditionally, C
+2     | A     | —   | B, C | A alone
+
+Both first replies used the strongest shared skill but included a job they
+had rejected. Both second replies picked A alone. If a story only partly
+fits, spell out the limit. Recording a complaint does not prove you resolved
+it. If the employer later invites you to interview despite a missing skill,
+practise for that interview and ask what training is available.
