@@ -3,30 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Interview Studio in Career Centre for ChatGPT helps you learn about the company, practise answers, run a mock interview and prepare a final-hour brief.">
-  <title>Interview Studio | 48-hour interview prep with Career Centre</title>
+  <meta name="description" content="Build a free interview prep plan in your time zone. Save practice times to your calendar and try a mock interview in Career Centre for ChatGPT.">
+  <title>Free interview prep planner | Career Centre Interview Studio</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="canonical" href="https://hoplittlebunny.github.io/career-centre/interview-studio.html">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Interview Studio | 48-hour interview prep with Career Centre">
-  <meta property="og:description" content="Interview Studio in Career Centre for ChatGPT helps you learn about the company, practise answers, run a mock interview and prepare a final-hour brief.">
+  <meta property="og:title" content="Free interview prep planner | Career Centre Interview Studio">
+  <meta property="og:description" content="Build a free interview prep plan in your time zone. Save practice times to your calendar and try a mock interview in Career Centre for ChatGPT.">
   <meta property="og:url" content="https://hoplittlebunny.github.io/career-centre/interview-studio.html">
   <meta property="og:image" content="https://hoplittlebunny.github.io/career-centre/assets/interview-studio.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="An interview coach asks what the candidate personally did">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How do I prepare for an interview in 48 hours?", "author": {"@type": "Person", "name": "Amit Sharma", "url": "https://github.com/HopLittleBunny"}, "url": "https://hoplittlebunny.github.io/career-centre/interview-studio.html", "about": {"@id": "https://hoplittlebunny.github.io/career-centre/#source", "name": "Career Centre", "codeRepository": "https://github.com/HopLittleBunny/career-centre", "@type": "SoftwareSourceCode"}, "dateModified": "2026-12-26", "image": "https://hoplittlebunny.github.io/career-centre/assets/interview-studio.jpg", "description": "Interview Studio in Career Centre for ChatGPT helps you learn about the company, practise answers, run a mock interview and prepare a final-hour brief."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How do I prepare for an interview in 48 hours?", "author": {"@type": "Person", "name": "Amit Sharma", "url": "https://github.com/HopLittleBunny"}, "url": "https://hoplittlebunny.github.io/career-centre/interview-studio.html", "about": {"@id": "https://hoplittlebunny.github.io/career-centre/#source", "name": "Career Centre", "codeRepository": "https://github.com/HopLittleBunny/career-centre", "@type": "SoftwareSourceCode"}, "dateModified": "2026-12-26", "image": "https://hoplittlebunny.github.io/career-centre/assets/interview-studio.jpg", "description": "Build a free interview prep plan in your time zone. Save practice times to your calendar and try a mock interview in Career Centre for ChatGPT."}</script>
   <script defer src="assets/site.js"></script>
+  <script defer src="assets/prep.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header"><div class="shell nav"><a class="brand" href="./" aria-label="Career Centre home"><img src="assets/icon.png" alt=""><span>Career Centre</span></a><nav class="nav-links" aria-label="Primary navigation"><a href="how-it-works.html">How it works</a><a href="./#trust">Boundaries</a><a href="privacy.html">Privacy</a><a class="nav-install" href="install.html">Install</a></nav></div></header>
   <main id="main-content">
-    <section class="shell page-hero"><h1>How do I prepare for an interview in 48 hours?</h1><p>In <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a>, say “Open Interview Studio”. Share the job description, interview time and time zone. Start with the company, practise one answer, then try a mock interview. You can also use the four prompts below in ChatGPT or Claude without installing anything.</p></section>
+    <section class="shell page-hero"><h1>How do I prepare for an interview in 48 hours?</h1><p>Plan your practice at 48 hours, 24 hours and one hour before the interview. Save the remaining sessions to your calendar. In <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a>, say “Open Interview Studio” and share the job description. You can also try the prompts below in a plain chat.</p></section>
     <article class="shell prose">
       <p><a href="#learn">Teach me</a> · <a href="#practise">Practise with me</a> · <a href="#aloud">Practise aloud</a> · <a href="#mock">Interview me</a> · <a href="#brief">Final hour</a></p>
+      <form id="plan" class="brief-fields" hidden>
+        <h2>When is your interview?</h2>
+        <label for="interview-at">Interview time in <span id="local-zone"></span></label>
+        <input type="datetime-local" id="interview-at" required>
+        <button class="button" type="submit">Plan my practice</button>
+        <small>Your time stays on this device. Nothing is booked here.</small>
+        <div aria-live="polite">
+          <strong id="next-step"></strong>
+          <ul id="checkpoints"></ul>
+        </div>
+        <div id="export-prep" hidden>
+          <a id="prep-calendar" download="interview-practice.ics">Save practice times (.ics)</a>
+          <small>Import once into your calendar and check its alerts. If your interview moves, remove the old sessions first.</small>
+        </div>
+      </form>
       <h2 id="learn">48 hours before · Teach me</h2>
       <blockquote>Start Module 1 with the company. Use its public materials and the job description. Separate verified facts from assumptions. Teach one concept the role requires, give me an example and check my understanding before moving on.</blockquote>
       <p><strong>Example lesson.</strong> A pilot tests an idea. Production means real people rely on it. For a bank, who can stop the launch if testing uncovers a problem? Find out how the employer makes that decision before assuming you know.</p>
@@ -62,7 +78,7 @@
         <li>Ask how Riverdesk handles serious complaints from clinics.</li>
         <li>Check interview link, camera, microphone, notes and water.</li>
       </ul>
-      <p>Switch modes by asking in the same conversation. If you have only an hour, jump to the brief. Entering a time here creates no reminder. Treat a scheduled task as active only after your provider confirms it.</p>
+      <p>Switch modes by asking in the same conversation. If you have only an hour, jump to the brief. A calendar file gives you reminders once imported with alerts enabled. A ChatGPT task is separate and needs confirmation from ChatGPT.</p>
       <p><a href="./#interview-studio">Copy a chat starter</a> · <a href="release-notes.html">Check plugin availability</a></p>
       <h2>Try it with one role</h2>
       <p>Career Centre by Amit Sharma is a free, open-source skill for ChatGPT and Claude. Your provider’s plan and privacy settings apply. Remove personal details before sharing an example. You decide what to send.</p>

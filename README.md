@@ -22,7 +22,9 @@ In our 26 December 2026 test, one employer described the role as hybrid. The ad 
 
 Check the employer links before applying. If search is unavailable, paste the job ads. Once you choose a role, share a few lines of relevant experience and ask Interview Studio for one question about a gap in your CV.
 
-**Just here for interview practice?** Try this fictional example in a fresh chat.
+**Interview booked?** [Plan your remaining practice sessions](https://hoplittlebunny.github.io/career-centre/interview-studio.html#plan) in your local time. Save a calendar file for the company lesson, practice and final brief. No sign-in or CV needed.
+
+Try this fictional example in a fresh chat.
 
 ```text
 Mock interview for support. I log complaints and my manager resolves them. Ask one question, then wait.

@@ -2746,3 +2746,18 @@ h1 {
 @media (max-width: 780px) { .job-brief { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 .prose > details { border-bottom: 1px solid #dce2ea; }
 .prose > details > summary { padding: 1rem 0; cursor: pointer; }
+
+#plan {
+  scroll-margin-top: 6rem;
+  margin-block: 1.5rem 2rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: #f0f5ff;
+  border: 1px solid #cfdbf1;
+  border-radius: 1.25rem;
+}
+#plan h2 { margin: 0; font-size: clamp(1.55rem, 4vw, 2.25rem); }
+#plan input { min-width: 0; max-width: 23rem; background: white; }
+#plan button { margin-top: 1rem; cursor: pointer; font-size: 1rem; }
+#plan small, #next-step:not(:empty) { display: block; margin-top: .8rem; line-height: 1.45; }
+#checkpoints:empty { display: none; }
+#plan a { text-decoration: underline; }
