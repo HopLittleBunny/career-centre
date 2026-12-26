@@ -27,9 +27,12 @@ class _LocalAssetParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
         self.references: list[str] = []
+        self.descriptions: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        if tag == "meta" and values.get("name") == "description":
+            self.descriptions.append((values.get("content") or "").strip())
         for key in ("href", "src"):
             value = values.get(key)
             if value:
@@ -75,6 +78,10 @@ def _validate_public_site(
 
         parser = _LocalAssetParser()
         parser.feed(text)
+        if path.name != "404.html" and (
+            len(parser.descriptions) != 1 or not 25 <= len(parser.descriptions[0]) <= 160
+        ):
+            errors.append(f"{path.name} needs one 25-160 character meta description")
         for reference in parser.references:
             parsed = urlsplit(reference)
             if parsed.scheme or parsed.netloc or reference.startswith(("#", "mailto:", "tel:")):
