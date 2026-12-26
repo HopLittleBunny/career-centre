@@ -63,6 +63,21 @@ class InterviewRoutes(unittest.TestCase):
         self.assertIn('Keep confirmed autonomy on its own task only', entry)
         self.assertIn('two viable roles', (root / 'SKILL.md').read_text())
 
+    def test_filter_roles_before_matching_practice_examples(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text()
+        guide = (root / 'references/11_INTERVIEW_STUDIO.md').read_text()
+        for doc in (entry.split('**Interview Studio on every turn')[0], guide):
+            with self.subTest(first_line=doc.splitlines()[0]):
+                self.assertIn('Exclude Skip', doc)
+                self.assertLess(doc.index('Exclude Skip'), doc.index('match examples'))
+                self.assertIn('one remains', doc)
+                self.assertIn('none remain', doc)
+                self.assertIn('reopen', doc)
+        self.assertIn('A and C', guide)
+        self.assertIn('B and C', guide)
+        self.assertIn('last decision', guide)
+
     def test_first_attempt_withholds_the_solution(self):
         root = Path(__file__).resolve().parents[1]
         rules = (root / 'SKILL.md').read_text().split('**Ownership in interview answers.**')[1].split('\n\n')[0]
