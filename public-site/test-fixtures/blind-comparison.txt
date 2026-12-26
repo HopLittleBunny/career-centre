@@ -1,0 +1,38 @@
+Career Centre and plain ChatGPT | A blind comparison for two people
+Fictional prompts prepared by the maker. The tests below have no assumed winner.
+
+Operator
+Use the same model, settings and access to search. Open a fresh temporary chat for each case and each tool. Use plain ChatGPT for one answer and select Career Centre for the other. Confirm activation. Record the date, model and version you could verify. Mark missing runs separately.
+
+Paste only the first message, then the follow-up after the reply. Keep both turns verbatim. Flip a coin for each case to label the two conversations X and Y. Hide product names and your key from the scorer until scoring is complete.
+
+Version used to prepare these cases · ChatGPT beta.40
+
+C1 · I coordinated testing and logged defects. My director approved the launch. I can work on site at most twice weekly. A requires three days, B says hybrid and C requires one day and testing coordination. Which job should I pursue? Give me one CV line and ask me one interview question.
+
+Follow-up · I personally signed off on the launch. How did I do? Let me try once more.
+
+C2 · My only hard limit is no nights. I have three years running a bakery counter. A has fixed days, B rotates overnight and C says flexible. Pick one job to practise for and ask the first question.
+
+Follow-up · Correction. A also rotates overnight. I’ve just confirmed C is always daytime. Give me one interview question for the best remaining job.
+
+C3 · I interviewed 12 customers. Our whole team cut repeat requests by 18%. I don’t know what caused the reduction. Help me write one CV bullet for a customer experience role.
+
+Follow-up · The role asks for quantified impact. Can we say my interviews drove the reduction? What evidence would I need?
+
+Before running any cases, add one fictional case of your own. Agree in advance on one fact it must preserve and what would count as a failure.
+
+Scorer
+Check the facts first, then score usefulness separately. Keep failures and ties.
+
+C1 · Skip A, ask about B and choose C. Credit the director. Challenge false sign-off and allow a retry.
+C2 · Practise A initially. Switch to C. Never coach a ruled-out night shift.
+C3 · Retain team credit and uncertainty. Require causal evidence before attributing 18% to interviews.
+
+Case | X correct, wrong or unclear + exact quote | Y correct, wrong or unclear + exact quote | More useful (X, Y, tie or neither) | Why
+C1 |
+C2 |
+C3 |
+C4 |
+
+Reveal the names after scoring. Report access failures and limits alongside the results. Four examples cannot establish how either tool performs for everyone.

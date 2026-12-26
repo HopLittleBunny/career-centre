@@ -50,7 +50,7 @@ def main() -> int:
     if sha256(claude_target) != claude_latest["sha256"]:
         raise SystemExit("Public Claude download checksum mismatch after copy.")
 
-    destination = RELEASE / "career-centre-public-site-20261227.zip"
+    destination = RELEASE / "career-centre-public-site-20261227-handoff.zip"
     with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for path in sorted(PUBLIC_SITE.rglob("*")):
             if not path.is_file():

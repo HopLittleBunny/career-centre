@@ -1,11 +1,11 @@
 const starters = {
   role: [
     "Check a role",
-    "Compare this job with my CV. Recommend apply, maybe or pass. Cite one strength, one gap and my next step. Score role fit separately. Show the hiring data and assumptions behind any shortlist percentage. Without supporting data, say “shortlist chance unknown”.",
+    "Start with the job ad alone. Quote one requirement that could rule me out and give me one question to ask the recruiter. Ask about my experience before scoring fit. Then recommend apply, maybe or pass. Keep role fit separate from shortlist chances. Without hiring data, say “shortlist chance unknown”. Here’s the ad…",
   ],
   sample: [
     "Try the sample role",
-    "An AI strategist role requires launch ownership. I led workshops and coordinated testing in six branches. My director approved the launch. Should I apply? Give me one recruiter question and one honest CV bullet. No hiring data is available.",
+    "An AI Deployment Strategist role requires launch ownership. I ran workshops for executives and coordinated testing in six branches. My director approved the launch. Should I apply? Give me one recruiter question and one honest CV bullet. No hiring data is available.",
   ],
   learn: [
     "Teach me",
@@ -33,9 +33,10 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     const [title, prompt] = starters[mode];
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
-      mode === "sample"
-        ? "78% is a sample fit score. Copy the example. Open ChatGPT and choose “Try in chat”. Paste after the starter and send."
-        : "Copy this into Career Centre with a job link or description and your CV.";
+      "Copy the prompt and choose “Try in chat”. Keep Career Centre selected and replace any prefilled question. " +
+      (mode === "sample"
+        ? "Check the reply. You coordinated testing. Your director signed off."
+        : "Add the job description. You can share your experience later.");
     starterText.textContent = prompt;
     copyButton.textContent = mode === "sample" ? "Copy example" : "Copy starter";
     sessionBox.showModal();
