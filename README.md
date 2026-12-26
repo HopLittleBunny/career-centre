@@ -159,11 +159,13 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ChatGPT version **4.0.0-beta.26** was published on 25 December 2026. The Claude download and the source packages here have separate release histories.
 
-### Earlier beta.3 and beta.4 evaluation
+### When is plain ChatGPT enough?
 
-Rating after the first real application audit and fresh fictional India, Australia and US browser journeys: **8.9/10 for global setup and selective search; 8.6/10 overall product beta until automation is re-proven live**. ChatGPT beta.3 was strong on evidence safety, exact-role decisions, continuity and Word mechanics, but a real browser journey exposed a major failure: it completed a verified search and application pack without surfacing the recurring-search handoff. Version `4.0.0-beta.4` promotes automation to a required readiness, first-search and first-pack milestone; ChatGPT Work creates the Scheduled task after cadence/time/timezone are known, while Claude uses Cowork `/schedule`. The Open Door identity remains in the package and now has a manual portal-icon upload gate. Both provider packages pass 62 tests and submission-ready validation passes with zero errors or warnings. The rating returns above 9 only after the submitted beta.4 build passes a live ChatGPT Work creation test and Claude Cowork handoff test. See `docs/CLAUDE_INDEPENDENT_PACKAGE_AUDIT_2026-07-15.md`, `docs/GLOBAL_PROVIDER_TESTS_2026-07-15.md`, `docs/GLOBAL_BETA_TEST_RESULTS_2026-07-15.md`, `docs/PRODUCT_REVIEW_V4.md`, `docs/ROADMAP.md`, `docs/CLAUDE_COMPATIBILITY.md`, `docs/OPEN_SOURCE_REPO_AUDIT.md` and `docs/PUBLIC_RELEASE_RUNBOOK.md`.
+For a single job requirement, try [the screening prompt and ten fictional CV examples](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#ten-cases). In our 22 December 2026 test, plain ChatGPT and ChatGPT with beta.15 instructions both got all ten right on three runs each. We supplied the instructions manually. This tested how well each chat read the evidence. It tells us nothing about your chances of getting an interview.
 
-The dated job-source, competitor, mentor-voice, submission and website assessment is in `docs/ECOSYSTEM_BENCHMARK.md`.
+For several vacancies, [compare three job ads, pick one and practise an answer](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#your-ads) in the same conversation. Check who actually did the work before using the CV.
+
+The [early beta evaluation](docs/GLOBAL_BETA_TEST_RESULTS_2026-07-15.md) records a missed recurring search prompt. See the [earlier comparison](docs/ECOSYSTEM_BENCHMARK.md) for job sources and alternatives.
 
 ## Safety boundary
 
