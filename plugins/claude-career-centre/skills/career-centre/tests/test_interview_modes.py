@@ -74,6 +74,8 @@ class InterviewRoutes(unittest.TestCase):
                 self.assertIn('one remains', doc)
                 self.assertIn('none remain', doc)
                 self.assertIn('reopen', doc)
+        self.assertIn('Practice targets', entry.split('**Draft from the evidence')[0])
+        self.assertIn('interview invitation', guide)
         self.assertIn('A and C', guide)
         self.assertIn('B and C', guide)
         self.assertIn('last decision', guide)
