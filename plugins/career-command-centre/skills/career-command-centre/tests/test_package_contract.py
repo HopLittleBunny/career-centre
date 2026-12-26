@@ -10,6 +10,19 @@ class PackageContractTests(unittest.TestCase):
         self.skill_root = Path(__file__).resolve().parents[1]
         self.plugin_root = self.skill_root.parents[1]
 
+    def job_instructions(self):
+        entry = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        path = "references/18_JOB_WORKFLOW.md"
+        self.assertIn(f"]({path})", entry)
+        return entry + "\n" + (self.skill_root / path).read_text(encoding="utf-8")
+
+    def test_job_workflow_does_not_load_during_mock(self):
+        entry = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("interview-only turn", entry)
+        self.assertNotIn("## Live-search response release gate", entry)
+        self.assertIn("Live-search response release gate", self.job_instructions())
+        self.assertIn("Never auto-submit", entry)
+
     def test_first_use_direct_request(self):
         skill = (self.skill_root / "SKILL.md").read_text()
         studio = (self.skill_root / "references/11_INTERVIEW_STUDIO.md").read_text()
@@ -30,7 +43,7 @@ class PackageContractTests(unittest.TestCase):
                 json.loads(path.read_text(encoding="utf-8"))
 
     def test_skill_has_simple_first_interaction_and_safety_boundaries(self) -> None:
-        text = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        text = self.job_instructions()
         self.assertIn("Ask for the latest CV in one warm sentence", text)
         self.assertIn("do not inspect unrelated prior chats", text)
         self.assertIn("If the CV is pasted into the current message, analyse that text directly", text)
@@ -82,7 +95,7 @@ class PackageContractTests(unittest.TestCase):
         self.assertNotIn("Estimated shortlist chance using the rubric", text)
 
     def test_multi_cv_review_continuity_and_recovery_contracts_are_explicit(self) -> None:
-        skill = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        skill = self.job_instructions()
         review = (self.skill_root / "references" / "09_CV_REVIEW_AND_CONTINUITY.md").read_text(encoding="utf-8")
         recovery = (self.skill_root / "references" / "08_RECOVERY.md").read_text(encoding="utf-8")
         self.assertIn("share the key versions together", skill)
@@ -98,7 +111,7 @@ class PackageContractTests(unittest.TestCase):
         self.assertIn("entire final CV in chat", recovery)
 
     def test_global_localisation_contract_covers_india_and_us_without_personal_data_defaults(self) -> None:
-        skill = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        skill = self.job_instructions()
         text = (self.skill_root / "references" / "10_MARKET_LOCALISATION.md").read_text(encoding="utf-8")
         self.assertIn("Name the recognisable primary boards", skill)
         self.assertIn("## United States", text)
@@ -138,7 +151,7 @@ class PackageContractTests(unittest.TestCase):
         self.assertIn("external job ID without its URL does not satisfy", text)
 
     def test_automation_handoff_is_enforced_at_ready_search_pack_and_acceptance(self) -> None:
-        skill = (self.skill_root / "SKILL.md").read_text(encoding="utf-8")
+        skill = self.job_instructions()
         scheduling = (self.skill_root / "references" / "06_SCHEDULING.md").read_text(encoding="utf-8")
         self.assertIn("recurring-search handoff as a required product deliverable", skill)
         self.assertIn("After this first search, I’ll ask whether you want me to make it a daily or weekday Scheduled task", skill)
