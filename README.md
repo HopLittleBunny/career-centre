@@ -1,8 +1,30 @@
 # Career Centre by Amit Sharma
 
-Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise interview answers using the same evidence. Your AI provider’s plan limits apply.
+Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise a mock interview in Interview Studio using the same evidence. Your AI provider’s plan limits apply.
 
-[Open in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
+[Open Career Centre in ChatGPT · beta.39](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
+
+## Try a job search without uploading your CV
+
+Change the role, location and office limit in this example. Paste it into Career Centre with web search enabled.
+
+```text
+Find three current analyst openings in Melbourne with at most two days in the office.
+Link to each employer’s vacancy. If the ad only says “hybrid”, mark the office days
+as unknown and draft a question for the recruiter. Show fewer roles if needed.
+```
+
+In our 26 December 2026 test, one employer described the role as hybrid. The ad gave no weekly limit. Career Centre returned one lead to check and asked whether the two-day limit also applied during onboarding. No role was confirmed to fit.
+
+Check the employer links before applying. If search is unavailable, paste the job ads. Once you choose a role, share a few lines of relevant experience and ask Interview Studio for one question about a gap in your CV.
+
+**Just here for interview practice?** Try this fictional example in a fresh chat.
+
+```text
+Mock interview for support. I log complaints and my manager resolves them. Ask one question, then wait.
+```
+
+Expect one question you can answer yourself. Check whether the coach keeps the manager’s decision separate from your work.
 
 [Compare one CV with three jobs in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). Both initially suggested practising for a job they’d ruled out. When the office requirement changed, both picked the one remaining job. Try the two prompts and check which roles survive each decision.
 
@@ -37,12 +59,6 @@ For a long list of vacancies to track, [compare Career Ops](https://github.com/c
 **Can I retry without changing my original mock score?** Yes. Ask Interview Studio to coach your next attempt separately. [Try a second exercise](https://hoplittlebunny.github.io/#career-review).
 
 ## Can ChatGPT help me find a job and tailor my CV?
-
-Try this with public job ads before sharing a CV.
-
-> Find three current analyst openings in Melbourne with at most two days in the office. Use the employer’s vacancy links. Mark each commute requirement as confirmed, incompatible or unknown. For any unknown, draft one question for the recruiter. Then ask for my experience before writing a CV bullet.
-
-A job listed as “hybrid” might require four office days. Keep it in the unknown group until you can check. If you cannot open the listing in chat, paste the criteria instead.
 
 [Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
 
