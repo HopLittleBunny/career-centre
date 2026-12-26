@@ -89,6 +89,15 @@ class InterviewRoutes(unittest.TestCase):
             self.assertIn("six lines", doc)
             self.assertIn("no timetable", doc)
 
+    def test_final_card_example_fits_every_line(self):
+        root = Path(__file__).resolve().parents[1]
+        for path in ("SKILL.md", "references/11_INTERVIEW_STUDIO.md", "references/17_INTERVIEW_COUNTDOWN.md"):
+            text = (root / path).read_text()
+            self.assertIn("Example pocket card", text)
+            lines = text.split("Example pocket card", 1)[1].split("\n\n", 1)[0].splitlines()[1:]
+            self.assertEqual(len(lines), 6)
+            self.assertTrue(all(1 < len(line.split()) <= 12 for line in lines))
+
     def test_first_attempt_withholds_the_solution(self):
         root = Path(__file__).resolve().parents[1]
         rules = (root / 'SKILL.md').read_text().split('**Ownership in interview answers.**')[1].split('\n\n')[0]
