@@ -13,6 +13,8 @@ Amit Sharma publishes the project through the GitHub account and repository owne
 3. Enter `HopLittleBunny/career-centre` or `https://github.com/HopLittleBunny/career-centre`.
 4. Install **Career Centre**.
 
+In Claude Code with one-step marketplace installation, run `/plugin install career-centre --marketplace HopLittleBunny/career-centre`.
+
 ### ZIP fallback
 
 Download the Claude plugin ZIP from the [Career Centre install page](https://hoplittlebunny.github.io/career-centre/install.html), then upload it under **Customize > Plugins > Personal plugins**.
