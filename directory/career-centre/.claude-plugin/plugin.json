@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "career-centre",
+  "displayName": "Career Centre",
+  "version": "4.0.0-beta.40",
+  "description": "Compare job ads against your CV and constraints, draft an honest CV bullet and practise a role-specific interview with feedback and a retry.",
+  "author": {
+    "name": "Amit Sharma"
+  },
+  "homepage": "https://hoplittlebunny.github.io/career-centre/",
+  "repository": "https://github.com/HopLittleBunny/career-centre",
+  "license": "Apache-2.0",
+  "keywords": [
+    "career",
+    "job-search",
+    "resume",
+    "cv",
+    "cover-letter",
+    "applications",
+    "interview-preparation",
+    "mock-interview"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "behavioural": {
+    "label": "A real example",
+    "shape": "Try STAR if it helps. Set the situation and your task briefly. Spend most of the answer on what you did and why. Finish with the result you observed or what you learned.",
+    "check": "Look for one real episode, a personal decision within the team effort and a supportable consequence. Accept a short context, action and result in any clear order. A hypothetical response leaves the past example missing.",
+    "probe": "Which decision in that example was yours?"
+  },
+  "scenario": {
+    "label": "A judgement call",
+    "shape": "Clarify the constraint, weigh the risks, choose a first action and say who will check the outcome.",
+    "check": "Test the decision against the facts, authority, competing options and follow-through. Allow defensible alternatives and explicit assumptions. No past result is needed.",
+    "probe": "What change in the facts would make you reverse that decision?"
+  },
+  "motivation": {
+    "label": "Why this role",
+    "shape": "Pick something specific about the work, explain why it matters to you and connect it to a genuine contribution you could make.",
+    "check": "Check the employer fact and personal connection. A list of company values alone says little about motivation.",
+    "probe": "Which part of the actual job would you choose to do again?"
+  },
+  "career_summary": {
+    "label": "Your introduction",
+    "shape": "Lead with what you can help them do. Give one or two relevant examples of your work and explain why this move makes sense.",
+    "check": "Check relevance, personal scope and the link to the next role. Avoid reciting the CV.",
+    "probe": "Which example best shows how you could help this team?"
+  },
+  "factual": {
+    "label": "A direct answer",
+    "shape": "Give the fact first. Add only the context or qualification needed to make it accurate.",
+    "check": "Check accuracy against available sources. Confirm disputed facts. Respect the candidate’s privacy.",
+    "probe": "Which part, if any, still needs confirming?"
+  },
+  "strengths": {
+    "label": "Strengths and preferences",
+    "shape": "Give your first honest response about work you enjoy or do regularly. A small illustration can help.",
+    "check": "Coach clarity and specificity. Do not prescribe the right personality, infer enthusiasm from sound or drill a memorised answer.",
+    "probe": "When do you find yourself choosing to do that work?"
+  },
+  "gap": {
+    "label": "An experience gap",
+    "shape": "State what is new to you, what related work you have done and where you would seek supervision or verification.",
+    "check": "Preserve the boundary. A good explanation does not establish experience or a credential. Accept no adjacent example when none exists.",
+    "probe": "Which part would you ask someone to check the first time?"
+  },
+  "development": {
+    "label": "A development plan",
+    "shape": "Describe the priority, a realistic first step and how you would review progress with the right person.",
+    "check": "Check scope, milestones and how readiness for more responsibility would be established.",
+    "probe": "What evidence would tell you it was time to work more independently?"
+  },
+  "technical": {
+    "label": "Technical knowledge or process",
+    "shape": "For a concept, give the distinction and a small example. For a process, walk through the input, method, expected result and a check that could expose an error.",
+    "check": "Check correctness against a stated rule, worked calculation, current authoritative source or observed test. Leave unverifiable correctness unassessed. Distinguish a proposed method from execution.",
+    "probe": "What would you compare the result with to catch a mistake?"
+  },
+  "work_sample": {
+    "label": "A practical task",
+    "shape": "Produce the requested output from the supplied inputs. Explain a check and any exception that remains unresolved.",
+    "check": "Compare the actual output with the task rules and independently worked result. For software execution ask for the actual formula, file or code. Leave an unseen deliverable unassessed. After showing a key, test transfer with different data and a different error.",
+    "probe": "Which item needs to be held back, and why?"
+  },
+  "coding": {
+    "label": "A coding exercise",
+    "shape": "Clarify inputs and constraints, choose an approach, implement it and check normal and boundary cases. Discuss cost where relevant.",
+    "check": "Compare with the specification and expected outputs. Separate code inspection, hand tracing and executed tests. Do not claim a run you did not observe.",
+    "probe": "Which smallest input would expose a flaw in this approach?"
+  },
+  "system_design": {
+    "label": "System design",
+    "shape": "Agree on needs and scale, sketch the data flow, justify a trade-off and walk through a failure and recovery.",
+    "check": "Connect choices to requirements, plausible capacity and failure handling. Credit alternatives that satisfy the same constraints.",
+    "probe": "Where would you expect the first bottleneck, and how would you check?"
+  },
+  "case": {
+    "label": "A case discussion",
+    "shape": "Clarify the decision and success measure, split the problem into useful parts, test a hypothesis with the data and recommend a next step with a caveat.",
+    "check": "Check units, arithmetic, assumptions and whether the recommendation follows from the evidence. Accept more than one defensible answer.",
+    "probe": "Which assumption would most change the recommendation?"
+  },
+  "recommendation": {
+    "label": "Advice for a decision maker",
+    "shape": "State your recommendation, give the strongest reason, acknowledge a trade-off and finish with the decision or action needed.",
+    "check": "Look for a clear choice, a supported rationale and realistic ownership. Match the detail to the audience.",
+    "probe": "What do you want the listener to decide now?"
+  },
+  "presentation": {
+    "label": "A presentation",
+    "shape": "Set the audience and purpose, give the main point, support it with relevant evidence and close with a clear request. Prepare for questions.",
+    "check": "Judge the requested material and response to challenge within the brief. Mark unseen visuals, timing or unheard delivery unassessed.",
+    "probe": "What is the strongest objection your audience might raise?"
+  },
+  "role_play": {
+    "label": "A simulated conversation",
+    "shape": "Speak to the other person directly. Listen, clarify the need, explain your boundary and agree a next step.",
+    "check": "Respond in character to what the person actually said. Assess listening, accuracy and a realistic agreement after the exchange.",
+    "probe": "How would you say that to the person in front of you?"
+  },
+  "candidate_questions": {
+    "label": "Your questions for them",
+    "shape": "Choose an uncertainty that matters to your decision and ask one specific question this interviewer can answer.",
+    "check": "Check usefulness to the candidate and relevance to the interviewer. Avoid questions answered in the brief. Practise listening to the reply.",
+    "probe": "What would you learn from the answer that could change your decision?"
+  }
+}
