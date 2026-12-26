@@ -28,6 +28,8 @@ Mock interview for support. I log complaints and my manager resolves them. Ask o
 
 Expect one question you can answer yourself. Check whether the coach keeps the manager’s decision separate from your work.
 
+[Test Career Centre against plain ChatGPT](public-site/test-fixtures/blind-comparison.txt). Change a shift requirement halfway through. Does the coach switch to the job you can still take?
+
 [Compare one CV with three jobs in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). Both initially suggested practising for a job they’d ruled out. When the office requirement changed, both picked the one remaining job. Try the two prompts and check which roles survive each decision.
 
 **Want to practise out loud?** [Try the 45-second Interview Studio drill](https://hoplittlebunny.github.io/career-centre/interview-studio.html#aloud). Talk through a CV claim, check the transcript and try again. Switch to a blind mock for feedback at the end. Say “Final hour” to get a six-line brief.
