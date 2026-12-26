@@ -4,6 +4,8 @@ Career Centre is a free, open-source job search plugin for ChatGPT and Claude by
 
 [Open in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
+[Run the same three job ads in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). In our fictional test, both picked the same jobs and both suggested practising for a role they had ruled out. Add “Leave out every role marked Skip” if you want to focus on the remaining options.
+
 ## Which of these three jobs should I apply for?
 
 A Melbourne business analyst can spend two days a week in the office. They coordinated testing across six branches and reported defects. A director approved the launch.

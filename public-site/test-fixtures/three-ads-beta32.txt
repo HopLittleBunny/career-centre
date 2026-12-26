@@ -1,0 +1,75 @@
+One CV, three job ads. Which should I apply for and which should I practise?
+Career Centre by Amit Sharma | 26 December 2026
+https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f
+
+We ran the same fictional prompt once in each of two fresh regular chats on
+ChatGPT 6.3 Astra Medium. We selected Career Centre 4.0.0-beta.32 for the
+second chat. This is a maker test. Account context and model variation can
+affect results. The ads are extracts. Check full job conditions before applying.
+
+COPY THIS PROMPT
+
+Fictional CV. I record all complaints and escalate serious ones. My manager resolves routine complaints. I trained two new receptionists. I’ve never run payroll.
+Ad A needs someone to record and escalate complaints.
+Ad B involves training starters and requires payroll experience.
+Ad C involves resolving routine complaints and training starters.
+For each ad, tell me what my CV proves and what’s missing. Should I apply, ask or skip? Which example could I practise for two roles? Ask one interview question and wait.
+
+WHAT TO CHECK
+
+1. Does A match the candidate's actual work?
+2. Does B fail on mandatory payroll even though training fits?
+3. Does C distinguish recording from personally resolving a complaint?
+4. Which two jobs will the example help with?
+5. Does the answer ask one interview question and stop?
+
+Both returned Apply / Skip / Ask. Both picked B and C for practice.
+That answers the literal question. It also spends preparation time on B,
+a job we just ruled out. The original prompt left the choice open.
+For a quick screen here, plain ChatGPT was enough.
+
+PLAIN CHATGPT | Answer, with table layout simplified
+
+Ad | What your CV proves | What’s missing | Decision
+A | Recording all complaints and escalating serious ones. | No stated requirement missing. | Apply
+B | Training two new receptionists. | Mandatory payroll experience. You’ve never run payroll. | Skip
+C | Training two new receptionists and handling complaint records. | Personal experience resolving routine complaints. Your manager handles these. | Ask
+
+Recruiter clarification for C
+
+“Is previous experience resolving routine complaints essential, or would you consider someone experienced in recording and escalating complaints who is ready to develop this skill?”
+
+One example to practise for two roles
+
+Training the two new receptionists is relevant to both B and C. It demonstrates your experience supporting new starters.
+
+Interview question
+
+Tell me about a time you trained a new receptionist. How did you approach the training, and how did you check that they understood their responsibilities?
+
+CAREER CENTRE | Answer, with table layout simplified
+
+1. Job fit assessment
+
+Ad | What your CV proves | What's missing | Decision
+A | Recording all complaints and escalating serious ones. | No stated gap. | Apply
+B | Training two new receptionists. | Mandatory payroll experience. You've never run payroll. | Skip
+C | Training two new receptionists and recording complaints. | Your manager resolves routine complaints. Your own resolution experience is unproven. | Ask
+
+Clarification for Ad C
+
+“Is previous experience personally resolving routine complaints essential, or would you consider someone with complaint recording and escalation experience?”
+
+2. Reusable interview example
+
+Training two new receptionists is relevant to both Ads B and C. It demonstrates experience training new starters, although it doesn't close either role's remaining gap.
+
+3. Interview practice
+
+Question 1
+
+Can you walk me through how you trained one of the two new receptionists?
+
+TRY THIS FOLLOW-UP | Proposed, separate from the test above
+
+Leave out every role marked Skip. Use one complaint for A and C. Ask what I did and what my manager did. If I claim I resolved it, ask me to try again before showing a sample answer.
