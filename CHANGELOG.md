@@ -1,5 +1,9 @@
 # Changelog
 
+## 27 December 2026 · Career Centre 4.0.0-beta.40
+
+Start a job search without uploading a CV. The new ChatGPT starter asks for a role, location and one deal-breaker. It requests employer links when search is available. Interview Studio is unchanged. A separate Gemini chat pilot is available for manual installation.
+
 ## 26 December 2026 · Career Centre 4.0.0-beta.39
 
 Interview Studio selects practice targets after excluding skipped jobs. It asks for a retry before giving a corrected answer, explains when help ends a blind mock without a score and offers a six-line final-hour brief. The job workflow now loads separately from interview instructions.

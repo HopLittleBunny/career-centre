@@ -1,31 +1,4 @@
 {
-  "name": "career-command-centre",
-  "version": "4.0.0-beta.39",
-  "description": "Help job seekers find openings, compare job descriptions with a CV or resume, tailor applications and practise interviews in ChatGPT.",
-  "author": {
-    "name": "Amit Sharma",
-    "url": "https://github.com/HopLittleBunny"
-  },
-  "homepage": "https://hoplittlebunny.github.io/career-centre/",
-  "repository": "https://github.com/HopLittleBunny/career-centre",
-  "license": "Apache-2.0",
-  "keywords": [
-    "job-search",
-    "job-fit",
-    "job-openings",
-    "job-matching",
-    "cv",
-    "resume",
-    "resume-tailoring",
-    "cover-letter",
-    "job-application",
-    "interview-preparation",
-    "mock-interview",
-    "interview-practice",
-    "interview-studio",
-    "career-change"
-  ],
-  "skills": "./skills/",
   "interface": {
     "displayName": "Career Centre",
     "shortDescription": "Job search and interview prep",
@@ -43,12 +16,39 @@
     ],
     "defaultPrompt": [
       "Example job ad says “remote, three days a week in the office”. What should I check before applying?",
-      "Compare this job ad with my CV. Should I apply? Show what fits and what I need to check.",
+      "Help me find jobs. Ask for my target role, location and one deal-breaker. No CV yet. Use employer links.",
       "Start Interview Studio. Ask me one practice question for my role, then coach my retry."
     ],
     "brandColor": "#17324D",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/logo.png",
     "supportURL": "https://hoplittlebunny.github.io/career-centre/support.html"
-  }
+  },
+  "name": "career-command-centre",
+  "version": "4.0.0-beta.40",
+  "description": "Help job seekers find openings, compare job descriptions with a CV or resume, tailor applications and practise interviews in ChatGPT.",
+  "author": {
+    "name": "Amit Sharma",
+    "url": "https://github.com/HopLittleBunny"
+  },
+  "keywords": [
+    "job-search",
+    "job-fit",
+    "job-openings",
+    "job-matching",
+    "cv",
+    "resume",
+    "resume-tailoring",
+    "cover-letter",
+    "job-application",
+    "interview-preparation",
+    "mock-interview",
+    "interview-practice",
+    "interview-studio",
+    "career-change"
+  ],
+  "homepage": "https://hoplittlebunny.github.io/career-centre/",
+  "repository": "https://github.com/HopLittleBunny/career-centre",
+  "license": "Apache-2.0",
+  "skills": "./skills"
 }
