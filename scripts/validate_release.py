@@ -98,7 +98,14 @@ def _validate_public_site(
                 )
 
     homepage = (PUBLIC_SITE / "index.html").read_text(encoding="utf-8")
+    guide = (PUBLIC_SITE / "is-this-job-worth-applying-for.html").read_text(encoding="utf-8")
+    if 'id="try-in-chat"' not in guide or not all(
+        phrase in guide for phrase in ("A bank wants someone", "Flag any claim beyond the original facts",
+                                       "retry the same question", 'data-copy-label="Copy recruiter reply"')
+    ):
+        errors.append("The no-install sample needs the linked bank case, recruiter reply and factual retry")
     required_copy = [
+        "is-this-job-worth-applying-for.html#try-in-chat",
         "Your Career Centre is ready",
         "advanced preferences",
         "Quick CV review",

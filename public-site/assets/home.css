@@ -300,8 +300,7 @@ body.warm-site {
     padding: 0 5%;
   }
   .desk > .go,
-  .desk > nav,
-  .goRow small {
+  .desk > nav {
     display: none;
   }
   .desk details {
@@ -356,6 +355,13 @@ body.warm-site {
   }
   .verdict button {
     padding: 10px 0 0;
+  }
+  .goRow small {
+    font-size: 1em;
+    max-width: 100%;
+    flex-basis: 100%;
+    text-align: center;
+    padding-block: 8px;
   }
   .goRow {
     justify-content: space-between;

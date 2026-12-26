@@ -90,7 +90,7 @@
     button.dataset.copy = example.textContent.trim();
     const label = document.createElement("span");
     label.setAttribute("aria-live", "polite");
-    label.textContent = "Copy prompt";
+    label.textContent = example.dataset.copyLabel || "Copy prompt";
     button.append(label);
     example.after(button);
   });

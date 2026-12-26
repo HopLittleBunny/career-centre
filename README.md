@@ -2,6 +2,8 @@
 
 Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise a mock interview in Interview Studio using the same evidence. Your AI provider’s plan limits apply.
 
+[Try a job decision in any AI chat](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#try-in-chat). Copy the fictional case and see how one recruiter answer changes the decision, CV wording and interview question. No installation or personal CV needed.
+
 [Open Career Centre in ChatGPT · beta.40](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
 **Gemini chat pilot** · [Download the Gemini ZIP](https://github.com/HopLittleBunny/career-centre/releases/download/v4.0.0-beta.40/career-centre-gemini-20261226.zip). Upload it intact in [Gemini Skills](https://gemini.google.com/customize/skills) where available, then select Career Centre in a standard chat. This edition supports conversational job comparisons and interview practice. It excludes document builders and background tasks.
