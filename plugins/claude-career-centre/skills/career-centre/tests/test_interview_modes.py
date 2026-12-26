@@ -63,6 +63,45 @@ class InterviewRoutes(unittest.TestCase):
         self.assertIn('Keep confirmed autonomy on its own task only', entry)
         self.assertIn('two viable roles', (root / 'SKILL.md').read_text())
 
+    def test_filter_roles_before_matching_practice_examples(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text()
+        guide = (root / 'references/11_INTERVIEW_STUDIO.md').read_text()
+        for doc in (entry.split('**Interview Studio on every turn')[0], guide):
+            with self.subTest(first_line=doc.splitlines()[0]):
+                self.assertIn('Exclude Skip', doc)
+                self.assertLess(doc.index('Exclude Skip'), doc.index('match examples'))
+                self.assertIn('one remains', doc)
+                self.assertIn('none remain', doc)
+                self.assertIn('reopen', doc)
+        self.assertIn('Practice targets', entry.split('**Draft from the evidence')[0])
+        self.assertIn('interview invitation', guide)
+        self.assertIn('A and C', guide)
+        self.assertIn('B and C', guide)
+        self.assertIn('last decision', guide)
+
+    def test_turn_contract_precedes_examples(self):
+        root = Path(__file__).resolve().parents[1]
+        entry = (root / 'SKILL.md').read_text().split('**When comparing jobs')[0]
+        for doc in (entry, (root / 'references/11_INTERVIEW_STUDIO.md').read_text()):
+            self.assertIn("What part was yours?", doc)
+            self.assertIn("Confirming help ends the mock without a score.", doc)
+            self.assertIn("six lines", doc)
+            self.assertIn("no timetable", doc)
+            self.assertIn("Final hour is a six-line pocket card", doc)
+            self.assertIn("completed mock debrief", doc)
+            self.assertIn("Final hour (6 lines, 60 words)", doc)
+            self.assertLess(doc.index("Final hour (6 lines, 60 words)"), doc.index("Confirming help ends"))
+
+    def test_final_card_example_fits_every_line(self):
+        root = Path(__file__).resolve().parents[1]
+        for path in ("SKILL.md", "references/11_INTERVIEW_STUDIO.md", "references/17_INTERVIEW_COUNTDOWN.md"):
+            text = (root / path).read_text()
+            self.assertIn("Example pocket card", text)
+            lines = text.split("Example pocket card", 1)[1].split("\n\n", 1)[0].splitlines()[1:]
+            self.assertEqual(len(lines), 6)
+            self.assertTrue(all(1 < len(line.split()) <= 12 for line in lines))
+
     def test_first_attempt_withholds_the_solution(self):
         root = Path(__file__).resolve().parents[1]
         rules = (root / 'SKILL.md').read_text().split('**Ownership in interview answers.**')[1].split('\n\n')[0]
