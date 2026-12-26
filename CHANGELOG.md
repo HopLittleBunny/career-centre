@@ -1,5 +1,11 @@
 # Changelog
 
+## 26 December 2026 · Career Centre 4.0.0-beta.32
+
+Career Centre checks who did the work before drafting a CV or cover letter. Interview Studio gives you a chance to correct an overstatement before showing a sample answer. Check every claim before sending.
+
+Thanks to [Jarvis Jeason Jacob](https://github.com/Jarvis-J-Jacob) for the fictional Canadian job examples and checks of their evidence and shortlist estimates (#12), the missing document renderer test (#14), the clean test runner (#15) and the setup guide (#17). The Canadian examples check fixture consistency only.
+
 ## 25 December 2026 · Career Centre 4.0.0-beta.26
 
 Try an example job ad before sharing a CV. Interview Studio separates your availability from the employer’s schedule. If a limit is ambiguous, it asks you to clarify before drafting a commitment.
