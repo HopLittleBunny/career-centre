@@ -1,5 +1,9 @@
 # Changelog
 
+## 26 December 2026 · Career Centre 4.0.0-beta.39
+
+Interview Studio selects practice targets after excluding skipped jobs. It asks for a retry before giving a corrected answer, explains when help ends a blind mock without a score and offers a six-line final-hour brief. The job workflow now loads separately from interview instructions.
+
 ## 26 December 2026 · Career Centre 4.0.0-beta.32
 
 Career Centre checks who did the work before drafting a CV or cover letter. Interview Studio gives you a chance to correct an overstatement before showing a sample answer. Check every claim before sending.

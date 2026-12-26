@@ -22,7 +22,7 @@ A Melbourne business analyst can spend two days a week in the office. They coord
 
 [Try the four prompts and read the actual replies](https://hoplittlebunny.github.io/career-centre/test-fixtures/three-jobs-beta17.txt). This is one fictional exercise in ChatGPT with Career Centre beta.17 selected on 23 December 2026. It does not predict hiring outcomes.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.32)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.32. [See the version history](CHANGELOG.md).
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.39)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.39. [See the version history](CHANGELOG.md).
 
 **“I managed six direct reports.” Could you defend that in an interview?** Two candidates said it. One covered three weeks of meetings. The other managed six staff for two years. [Try both records and check four answers](https://hoplittlebunny.github.io/career-centre/interview-studio.html#direct-reports). Career Centre and plain ChatGPT caught the difference. Career Centre also made an unsupported assumption about the first candidate’s earlier career.
 
@@ -163,7 +163,7 @@ Read [TRANSPARENCY.md](TRANSPARENCY.md), [SECURITY.md](SECURITY.md), [PRIVACY](p
 
 ## Current status
 
-ChatGPT version **4.0.0-beta.32** was published on 26 December 2026. The manual packages include the same CV and interview improvements plus additional tests.
+ChatGPT version **4.0.0-beta.39** was published on 26 December 2026. The [manual downloads](https://github.com/HopLittleBunny/career-centre/releases/tag/v4.0.0-beta.39) include the same interview and job-screening changes.
 
 ### When is plain ChatGPT enough?
 
