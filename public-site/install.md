@@ -10,7 +10,7 @@ Choose one provider, install once, and start a normal conversation with **Help m
 
 ## ChatGPT plugin directory
 
-1. [Open Career Centre by Amit Sharma in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) and follow the connection prompt.
+1. [Open Career Centre by Amit Sharma in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). Choose **Connect** and sign in if asked.
 2. Choose **Try in chat** or select **@Career Centre** in a new chat.
 3. [Try a fictional job ad without uploading a CV](https://hoplittlebunny.github.io/career-centre/install.html#first-task). Keep the director’s approval separate from the testing you coordinated.
 4. For your own search, share your target role, location and one deal-breaker. Add a redacted CV when you want to compare your experience with a job ad.

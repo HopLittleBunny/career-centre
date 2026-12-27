@@ -65,8 +65,8 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
       mode === "sample"
-        ? "Copy the example. In ChatGPT, choose “Try in chat” and replace the starter."
-        : "Copy this, choose “Try in chat” and replace any prefilled question. Keep Career Centre selected. Add the job description. You can share your experience later.";
+        ? "Copy the example. In ChatGPT, choose Connect and sign in if asked. With Career Centre selected, paste over any starter."
+        : "Copy the starter. In ChatGPT, choose Connect and sign in if asked. With Career Centre selected, paste over any prompt and add the job ad.";
     drill.hidden = mode !== "sample";
     detail.open = drill.hidden;
     if (drill.hidden) {
