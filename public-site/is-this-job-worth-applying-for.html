@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare a job ad with your CV, check a missing requirement with the recruiter and practise an honest interview answer. Try the free Career Centre worksheet.">
+  <meta name="description" content="Compare a job ad with your CV. See why Career Centre scored one match 9/10, try the same job fit test and practise an interview answer with feedback.">
   <title>Is this job worth applying for? | Career Centre</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="canonical" href="https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Is this job worth applying for? | Career Centre">
-  <meta property="og:description" content="Compare a job ad with your CV, check a missing requirement with the recruiter and practise an honest interview answer. Try the free Career Centre worksheet.">
+  <meta property="og:description" content="Compare a job ad with your CV. See why Career Centre scored one match 9/10, try the same job fit test and practise an interview answer with feedback.">
   <meta property="og:url" content="https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html">
   <meta property="og:image" content="https://hoplittlebunny.github.io/career-centre/assets/job-fit.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="A sample role fit of 78% leaves hiring odds unknown">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Is this job worth applying for?", "author": {"@type": "Person", "name": "Amit Sharma", "url": "https://github.com/HopLittleBunny"}, "url": "https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html", "about": {"@id": "https://hoplittlebunny.github.io/career-centre/#source", "name": "Career Centre", "codeRepository": "https://github.com/HopLittleBunny/career-centre", "@type": "SoftwareSourceCode"}, "dateModified": "2026-12-27", "image": "https://hoplittlebunny.github.io/career-centre/assets/job-fit.jpg", "description": "Compare a job ad with your CV, check a missing requirement with the recruiter and practise an honest interview answer. Try the free Career Centre worksheet."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Is this job worth applying for?", "author": {"@type": "Person", "name": "Amit Sharma", "url": "https://github.com/HopLittleBunny"}, "url": "https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html", "about": {"@id": "https://hoplittlebunny.github.io/career-centre/#source", "name": "Career Centre", "codeRepository": "https://github.com/HopLittleBunny/career-centre", "@type": "SoftwareSourceCode"}, "dateModified": "2026-12-27", "image": "https://hoplittlebunny.github.io/career-centre/assets/job-fit.jpg", "description": "Compare a job ad with your CV. See why Career Centre scored one match 9/10, try the same job fit test and practise an interview answer with feedback."}</script>
   <script defer src="assets/site.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header"><div class="shell nav"><a class="brand" href="./" aria-label="Career Centre home"><img src="assets/icon.png" alt=""><span>Career Centre</span></a><nav class="nav-links" aria-label="Primary navigation"><a href="how-it-works.html">How it works</a><a href="./#trust">Boundaries</a><a href="privacy.html">Privacy</a><a class="nav-install" href="install.html">Install</a></nav></div></header>
   <main id="main-content">
-    <section class="shell page-hero"><h1>Is this job worth applying for?</h1><p>Check the essential requirements first. Apply when you can demonstrate them. If one is unclear, ask the recruiter before rewriting your CV. A high match score can hide a single deal-breaker.</p></section>
+    <section class="shell page-hero"><h1>Is this job worth applying for?</h1><p>Check the essential requirements first. Apply when you can demonstrate them. If one is unclear, ask the recruiter before rewriting your CV. A high match score can hide a single deal-breaker. <a href="#fit-check"><u>See why one CV scored 9/10.</u></a></p></section>
     <article class="shell prose">
       <h2 id="worked-example">Would you apply if you hadn’t signed off on the launch?</h2>
       <p><strong>Fictional job ad</strong> · A bank wants someone who has led workshops and taken a pilot into production. What does “taken into production” mean here?</p>
@@ -45,8 +45,19 @@
       <p><strong>Candidate</strong> · “I coordinated testing across six branches and reported defects. The director decided whether to launch.”</p>
       <p><a href="#try-in-chat">Try this case in a chat</a> or <a href="#your-turn">check your own job ad</a>.</p>
       <p><a href="job-decision-worksheet.md" download>Download the job decision worksheet (Markdown)</a>. Fill it in offline for your next role. No account or CV upload required.</p>
-      <h2>What does 78% fit mean?</h2>
+      <h2 id="role-fit">What does 78% fit mean?</h2>
       <p>On the <a href="./">sample review</a>, 78% illustrates how closely the evidence fits this role. It cannot predict whether you will be shortlisted. A separate shortlist estimate needs explicit assumptions and can be withheld. The applicant pool and employer’s screening decisions are usually unknown.</p>
+      <h2 id="fit-check">Why did this CV score 9/10?</h2>
+      <p><strong>Apply.</strong> The fictional QA coordinator job required coordinating user acceptance testing (UAT), reporting defects and attending the Melbourne office once a week. The candidate had coordinated testing at six branches, reported defects and could attend. SQL was preferred. The CV didn’t mention it.</p>
+      <p>We asked Career Centre to score the same match in three fresh chats. All three returned <strong>9/10 for fit</strong> and recommended applying. None could estimate the chance of an interview.</p>
+      <p>Each reply also gave a separate <strong>65/100 for evidence</strong>. The <a href="https://github.com/HopLittleBunny/career-centre/blob/v4.0.0-beta.41/plugins/career-command-centre/skills/career-command-centre/scripts/shortlist.py">scoring rules</a> start at 70 and subtract five for the unverified preferred skill. One reply displayed 65% and the others used points. The 9/10 fit rating is a separate judgement. Neither number predicts a hiring outcome.</p>
+      <p><strong>What would you change on the CV?</strong> If you’ve used SQL, give a real example. Otherwise, keep the six-branch testing example and ask how often the team uses SQL.</p>
+      <details class="checksum-panel">
+        <summary>Repeat the CV fit test in ChatGPT</summary>
+        <p>We ran this on 27 December 2026 with Career Centre beta.41 in ChatGPT 6.3 Astra Medium on the maker’s account. One case tests consistency. It cannot tell us who gets hired.</p>
+        <blockquote data-copy-label="Copy the CV fit test">Fictional job ad. Harbour QA Coordinator requires coordinating UAT, reporting defects and one Melbourne office day a week. SQL is preferred. My CV says I coordinated UAT at six branches and reported defects. I can attend one Melbourne office day. No SQL evidence is supplied. Using only this information, give me a fit score out of 10, your decision, the main gap and what you can say about my shortlist chances. Keep it under 90 words. Do not search or apply.</blockquote>
+      </details>
+      <p>For a <a href="interview-studio.html#practise">mock interview with feedback</a>, try “Ask how I coordinated testing across the six branches. Wait for my answer, flag unsupported claims and let me try again.”</p>
       <h2>Is a résumé scanner enough?</h2>
       <p>A keyword check can tell you whether “rollout” appears in your résumé. It cannot tell you what this employer means by “owned”. Ask who made the decision and what you personally delivered before changing a single word.</p>
       <h2 id="explain-gaps">How do I explain a gap without overstating my experience?</h2>
