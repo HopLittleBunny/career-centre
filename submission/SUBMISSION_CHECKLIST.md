@@ -1,4 +1,6 @@
-# Submission checklist
+# Submission checklist (historical)
+
+See the [current ChatGPT listing](LISTING.md) and [release history](../CHANGELOG.md). The record below describes an earlier submission.
 
 - [x] OpenAI Platform submitter is the selected default organization's Owner and therefore has Apps Management write access.
 - [x] Amit Sharma has completed individual verification in the same organization.

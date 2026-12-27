@@ -1,57 +1,33 @@
-# OpenAI plugin listing
+# Career Centre by Amit Sharma
 
-## Submission type
+[Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Installation help](https://hoplittlebunny.github.io/career-centre/support.html#chatgpt) · [Release history](../CHANGELOG.md)
 
-Skills only. No MCP server, external authentication, publisher-operated account or custom UI.
-
-## Plugin name
-
-Career Centre
-
-## Developer
-
-Amit Sharma
-
-## Category
-
-Productivity
+Checked against the public ChatGPT listing for **4.0.0-beta.40** on 27 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
 
 ## Short description
 
-Find roles. Build CVs. Repeat automatically.
+Job search and interview prep
 
 ## Long description
 
-Career Centre has no separate subscription: it runs inside the user's ChatGPT plan. It turns one CV, or several CVs tailored to different role directions, into a selective continuing career conversation. It first gives a constructive overall-strength verdict and compact review without pretending there is one universal ATS score. It can then find and assess roles, explain the strongest match and main risk, show exact posting links with salary and employment context, and create tailored Word CV and cover-letter packs grounded only in the user's evidence. It records application updates and helps prepare for follow-up and interviews. It never auto-submits an application and does not send CV data to an Amit-operated backend.
-
-After reading the CV, it shows a concise “Your Career Centre is ready” summary of the active market, source, salary/employment and document assumptions and prepares a portable Career Passport. Defaults work for most people; advanced preferences stay optional. Reference Word formatting is used only when explicitly requested. After the first useful manual search, Career Centre makes automation the next action and can create a daily or weekday Scheduled task from the same Work task after the user supplies the cadence, time and timezone. If the first offer is missed, it recovers after the first application pack.
-
-## Capabilities
-
-- Career preference onboarding from a CV
-- Multi-CV intake, cross-version consistency checks and qualitative CV review
-- Selective role search and exact-link verification
-- Evidence-led Apply / Maybe / Skip decisions
-- Tailored Word CV and cover-letter packs
-- Application tracking, follow-up and interview preparation
-- Direct recurring-search creation in ChatGPT Work, with a copy-ready Scheduled fallback when the current surface cannot create it
-- Portable Career Passport as the Career Evidence File and history backup, with source CVs, generated-document versions, preferences, corrections, feedback and outcomes
-- Optional reference-CV formatting, configurable section plan, document language and regional spelling
-- Complete CV text in chat as a last-resort partial result when Word creation is unavailable
+Find jobs that fit your experience, location and constraints. Start with a job description, CV or a short summary of your experience. Compare roles, check essential requirements and tailor a CV and cover letter. Interview Studio teaches you about the role, coaches your answers, runs a mock interview and prepares a final-hour brief. Live vacancy checks require search access. You decide where to apply and submit each application yourself.
 
 ## Starter prompts
 
-1. Help me find my next role.
-2. Check whether this job is worth applying for.
-3. Turn this role into a tailored Word application pack.
+1. Example job ad says “remote, three days a week in the office”. What should I check before applying?
+2. Help me find jobs. Ask for my target role, location and one deal-breaker. No CV yet. Use employer links.
+3. Start Interview Studio. Ask me one practice question for my role, then coach my retry.
+
+## Directory details
+
+- Developer · Amit Sharma
+- Category · Productivity
+- Capabilities · Research, Document Creation, Application Tracking, Scheduled Work
+- Package · Skills only. No publisher account or separate API key required.
 
 ## Public URLs
 
-- Website: `https://hoplittlebunny.github.io/career-centre/`
-- Support: `https://github.com/HopLittleBunny/career-centre/issues/new/choose`
-- Privacy: `https://hoplittlebunny.github.io/career-centre/privacy.html`
-- Terms: `https://hoplittlebunny.github.io/career-centre/terms.html`
-
-## Availability recommendation
-
-Initial release: global availability wherever the provider supports skills/plugins, with English-language conversation and documents in the first beta. The product has no Australian default; market, currency, work rights, compensation and sources follow the candidate.
+- Website · <https://hoplittlebunny.github.io/career-centre/>
+- Support · <https://hoplittlebunny.github.io/career-centre/support.html>
+- Privacy · <https://hoplittlebunny.github.io/career-centre/privacy.html>
+- Terms · <https://hoplittlebunny.github.io/career-centre/terms.html>

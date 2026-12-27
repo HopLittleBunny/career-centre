@@ -1,8 +1,8 @@
 # Public release runbook
 
-This runbook closes the remaining zero-cost public release gates without adding a publisher-operated backend.
+[Career Centre is available in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). See the [current listing](../submission/LISTING.md), [release history](../CHANGELOG.md) and [installation options](https://hoplittlebunny.github.io/career-centre/install.html). The original results below apply to the builds tested then.
 
-## Current release position
+## Original release assessment (historical)
 
 - Functional beta: 9.2/10.
 - ChatGPT public-beta readiness: 9.3/10.
@@ -72,10 +72,10 @@ Public URL changes modify the plugin manifest, so the directory plugin ZIP must 
 
 Submit only after the publisher identity and public URLs are consistent.
 
-Use the prepared materials in:
+For an update, compare the proposed listing against the versioned plugin manifest. Refresh the prompts, public links and description together. Use the changelog entry for that release. The previous submission checklist records an earlier version.
 
 - `submission/LISTING.md`
-- `submission/RELEASE_NOTES.md`
+- `CHANGELOG.md`
 - `submission/REVIEWER_TEST_CASES.json`
 - `submission/SUBMISSION_CHECKLIST.md`
 
@@ -83,7 +83,7 @@ Keep the initial package skills-only. Do not add an MCP server, external authent
 
 The final submission action includes publisher representations and attestations. Populate and review the draft, but obtain the account holder's explicit confirmation before selecting **Submit for review**.
 
-## Anthropic directory submission
+## Anthropic directory submission (historical)
 
 The repository includes a native Claude package, the root `.claude-plugin/marketplace.json` manifest and a locally validated beta.2 ZIP. The exact beta.2 ZIP has passed replacement upload and the guided Max-web journey. The current Platform directory form targets Claude Code and Claude Cowork; keep the prepared Cowork-only draft unsubmitted until Cowork parity is separately exercised and the account holder accepts the Privacy Policy and Software Directory Terms. Run `claude plugin validate` if the current Claude developer tooling becomes available.
 

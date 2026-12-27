@@ -1,4 +1,6 @@
-# Beta.4 update release notes
+# Beta.4 update release notes (historical)
+
+See the [current ChatGPT listing](LISTING.md) and [release history](../CHANGELOG.md). The record below describes an earlier submission.
 
 Career Centre now treats the daily-search handoff as a required product milestone. The first verified manual search ends with a visually separate offer to make the calibrated search automatic, even when every role is Maybe or Skip. ChatGPT Work can create the Scheduled task after the user supplies cadence, time and timezone. Claude uses Cowork's `/schedule` flow. If the first offer is missed or ignored, the first completed application pack repeats it once as a recovery path.
 

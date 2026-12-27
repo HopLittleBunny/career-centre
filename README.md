@@ -2,11 +2,13 @@
 
 Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise a mock interview in Interview Studio using the same evidence. Your AI provider’s plan limits apply.
 
+[Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
+
+In ChatGPT, connect the plugin by Amit Sharma and select it in a new chat. Try “I can be in the office twice a week. This job says hybrid. What should I ask before applying?” You can start without a CV, a Codex workspace or an API key.
+
 **Would you apply if a director made the launch decision?** A bank wants someone who took a pilot into production. You coordinated testing across six branches. Ask whether that qualifies before you rewrite your CV.
 
 [See the job ad, CV evidence and interview answer](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#worked-example) · [Try the case in any chat](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#try-in-chat) · [Use the worksheet offline](public-site/job-decision-worksheet.md)
-
-[Open Career Centre in ChatGPT · beta.40](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
 **Gemini chat pilot** · [Download the Gemini ZIP](https://github.com/HopLittleBunny/career-centre/releases/download/v4.0.0-beta.40/career-centre-gemini-20261226.zip). Upload it intact in [Gemini Skills](https://gemini.google.com/customize/skills) where available, then select Career Centre in a standard chat. This edition supports conversational job comparisons and interview practice. It excludes document builders and background tasks.
 
@@ -156,7 +158,7 @@ After the first completed manual role search containing a verified role, Career 
 - `.claude-plugin/marketplace.json` — public Claude marketplace catalog for repository-based installation.
 - `.agents/plugins/marketplace.json` — local marketplace used for pre-release testing.
 - `docs/` — audit, release and evaluation records.
-- `submission/` — public-directory listing copy, reviewer cases and release notes.
+- `submission/` — [ChatGPT listing](submission/LISTING.md), reviewer cases and historical submission records.
 - `public-site/` — Markdown source for the no-cost public website, legal and support pages.
 - `release/` — generated release archives only.
 
@@ -184,9 +186,7 @@ npx skills@1.12.2 add HopLittleBunny/career-centre --list
 npx skills@1.12.2 add HopLittleBunny/career-centre --skill career-centre
 ```
 
-The intended public routes are OpenAI's universal plugin directory and Claude's custom-plugin or marketplace flow. This keeps the publisher's ongoing infrastructure cost at zero: there is no hosted MCP server or paid publisher-side model usage. The free static site hosts the installers, privacy, terms and support pages.
-
-Directory visibility does not prove universal installation. OpenAI documents that plugin installation and invocation can depend on plan, workspace, surface, region and included capabilities. Personal Plus/Pro compatibility is therefore a required post-publication test, not a marketing assumption.
+[Check availability and setup](https://hoplittlebunny.github.io/career-centre/support.html#chatgpt) if the plugin is missing. Access can depend on your plan, workspace, region and chat mode.
 
 Anthropic documents custom plugin upload and GitHub marketplaces for paid plans. The native Claude beta package has been installed on Claude Max web and auto-routed successfully in a normal conversation; ZIP and repository-marketplace installation paths are both included.
 

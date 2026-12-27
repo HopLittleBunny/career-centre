@@ -1,4 +1,6 @@
-# Anthropic submission checklist
+# Anthropic submission checklist (historical)
+
+See the [current Claude installation guide](https://hoplittlebunny.github.io/career-centre/install.html) and [release history](../CHANGELOG.md). This earlier submission does not establish Claude directory approval.
 
 - [x] Public GitHub repository is live.
 - [x] Root `.claude-plugin/marketplace.json` is present.

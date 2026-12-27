@@ -1,4 +1,6 @@
-# Live submission status
+# July 2026 submission status (historical)
+
+See the [current ChatGPT listing](LISTING.md) and [release history](../CHANGELOG.md). The record below describes an earlier submission.
 
 Checked on 15 July 2026 after beta.4 publication and the automation-handoff remediation.
 
