@@ -86,7 +86,9 @@ For a long list of vacancies to track, [compare Career Ops](https://github.com/c
 
 > I coordinated testing across six branches. A director made the launch decision. Ask what I contributed. Wait for my answer, challenge the least specific part and let me try again.
 
-[Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. A fit score describes evidence for the role. Shortlist chances may be unknown. Scheduling needs confirmation from your provider.
+[Check release notes](https://hoplittlebunny.github.io/career-centre/release-notes.html?utm_source=github&utm_medium=referral&utm_campaign=readme) for availability. Scheduling needs confirmation from your provider.
+
+**Does 9/10 mean a 90% chance of an interview?** No. In three fresh Career Centre chats, one fictional CV scored 9/10 each time. All three recommended applying and left personal shortlist chances unknown. [Repeat the CV fit test and see how the separate evidence score works](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#fit-check).
 
 [Compare Career Centre, Qarera, Career Ops and Recruiter BFF](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html). See [three vacancies for one candidate](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#three-jobs) and the question that resolves an unclear requirement.
 
