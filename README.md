@@ -1,6 +1,8 @@
 # Career Centre by Amit Sharma
 
-Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Compare job ads with your CV, decide where to apply and practise a mock interview in Interview Studio using the same evidence. Your AI provider’s plan limits apply.
+Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Find openings with search access or paste a job ad. Compare it with your CV, ask for a job fit score and tailor your application. Your provider’s plan limits apply.
+
+**Interview prep for the same role.** Learn about the company in Interview Studio, then do a mock interview. Get feedback on claims your CV doesn’t support, try again and review a final brief before the interview.
 
 [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
