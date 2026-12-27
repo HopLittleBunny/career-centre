@@ -4,8 +4,8 @@ const starters = {
     "Start with the job ad alone. Quote one requirement that could rule me out and give me one question to ask the recruiter. Ask about my experience before scoring fit. Then recommend apply, maybe or pass. Keep role fit separate from shortlist chances. Without hiring data, say “shortlist chance unknown”. Here’s the ad…",
   ],
   sample: [
-    "Try the sample role",
-    "An AI Deployment Strategist role requires launch ownership. I ran workshops for executives and coordinated testing in six branches. My director approved the launch. Should I apply? Give me one recruiter question and one honest CV bullet. No hiring data is available.",
+    "Which role fits?",
+    "Fictional example. I ran workshops and coordinated testing. My director approved the launch. I can be onsite at most one day a week.\n\nRole A needs an AI Deployment Strategist onsite one day. Role B needs a rollout lead onsite three days.\n\nCompare both. In Interview Studio, ask one question for the job that fits, wait for my answer, then give feedback and let me retry.",
   ],
   learn: [
     "Teach me",
@@ -33,10 +33,9 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     const [title, prompt] = starters[mode];
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
-      "Copy the prompt and choose “Try in chat”. Keep Career Centre selected and replace any prefilled question. " +
-      (mode === "sample"
-        ? "Check the reply. You coordinated testing. Your director signed off."
-        : "Add the job description. You can share your experience later.");
+      "Copy this, choose “Try in chat” and replace any prefilled question. Keep Career Centre selected." +
+      (mode === "sample" ? "" : " Add the job description. You can share your experience later.");
+    document.querySelector("#sampleCheck").hidden = mode !== "sample";
     starterText.textContent = prompt;
     copyButton.textContent = mode === "sample" ? "Copy example" : "Copy starter";
     sessionBox.showModal();
