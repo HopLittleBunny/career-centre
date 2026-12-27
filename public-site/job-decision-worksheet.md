@@ -23,6 +23,12 @@ Use one job description at a time. Omit contact details, confidential projects a
 - Interview follow-up I expect
 - Revised answer after practice
 
+## Pick up the same job in a new chat
+
+If you ruled out the role, choose a different one before practising. Copy the job requirement, the recruiter’s clarification if any, your decision and one checked claim below. Omit names, contact details and confidential information.
+
+[Open the practice prompt in Interview Studio](https://hoplittlebunny.github.io/career-centre/interview-studio.html#next-chat)
+
 ## Carry one CV claim into interview practice
 
 Copy this record into your practice chat after filling it in. Keep a separate record for each claim. Use a fictional project if the details are confidential.
