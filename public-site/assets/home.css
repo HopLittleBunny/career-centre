@@ -247,6 +247,26 @@ body.warm-site {
   border: none;
   border-radius: 14px;
 }
+#drill .question {
+  background: #eef3ff;
+  border-left: 3px solid var(--blue);
+  padding: 10px 14px;
+}
+#drill .choices { display: flex; gap: 8px; }
+#session #drill button {
+  width: 100%;
+  margin-top: 6px;
+  border-radius: 9px;
+  border: 1px solid #9db1fa;
+  font-size: 15px;
+  min-height: 44px;
+}
+#session #drill button[aria-pressed="true"] { background: var(--blue); color: white; }
+#session #drill p { margin: 10px 0; line-height: 1.35; }
+#session #drill button:hover { text-decoration: underline; }
+#drill [role="status"]:not(:empty) { font-weight: bold; color: #064d45; }
+#promptDetail summary { color: var(--blue); cursor: pointer; font-size: 16px; padding: 10px 0; }
+#promptDetail { margin-bottom: 10px; }
 #session::backdrop {
   background: #03133e99;
 }

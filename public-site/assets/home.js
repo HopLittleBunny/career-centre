@@ -1,11 +1,12 @@
+const caseFacts = "Fictional example. I coordinated testing across six branches. My director approved the launch. I can be onsite at most one day a week. Job A is an AI Deployment Strategist needing rollout ownership and one day onsite. Job B needs three days onsite.";
 const starters = {
   role: [
     "Check a role",
     "Start with the job ad alone. Quote one requirement that could rule me out and give me one question to ask the recruiter. Ask about my experience before scoring fit. Then recommend apply, maybe or pass. Keep role fit separate from shortlist chances. Without hiring data, say “shortlist chance unknown”. Here’s the ad…",
   ],
   sample: [
-    "Which role fits?",
-    "Fictional example. I ran workshops and coordinated testing. My director approved the launch. I can be onsite at most one day a week.\n\nRole A needs an AI Deployment Strategist onsite one day. Role B needs a rollout lead onsite three days.\n\nCompare both. In Interview Studio, ask one question for the job that fits, wait for my answer, then give feedback and let me retry.",
+    "Would you apply?",
+    caseFacts + " Compare both. What should I ask the recruiter about ownership? Wait for their reply. Only if a job fits, open Interview Studio for that role, ask one question, wait for my answer, then give feedback and let me retry.",
   ],
   learn: [
     "Teach me",
@@ -27,18 +28,55 @@ const starters = {
 const sessionBox = document.querySelector("#session");
 const copyButton = document.querySelector("#copyStarter");
 const starterText = document.querySelector("#starter");
+const drill = document.querySelector("#drill");
+const detail = document.querySelector("#promptDetail");
+const rehearse = document.querySelector("#rehearse");
+const coach = document.querySelector("#coach");
+
+function chooseReply(reply) {
+  const fits = reply === "accepted";
+  for (const button of drill.querySelectorAll("[aria-pressed]")) {
+    button.setAttribute("aria-pressed", String(button.id === reply));
+  }
+  document.querySelector("#decision").textContent = !reply ? "" : fits
+    ? "Apply for A. Try Interview Studio below."
+    : "Pass on both. A requires personal sign-off. B needs three days onsite. Try the other reply.";
+  rehearse.hidden = !fits;
+  coach.textContent = "";
+  starterText.textContent = !reply ? starters.sample[1] : caseFacts + (fits
+    ? " The recruiter confirms that coordinating testing counts for A. Compare the jobs. For A, open Interview Studio and ask what I did personally. Wait for my answer, give feedback and let me retry."
+    : " The recruiter confirms personal sign-off is mandatory for A. Explain why neither job fits. Do not practise for either. Ask for another ad.");
+  copyButton.textContent = "Copy example";
+}
+for (const button of drill.querySelectorAll("[aria-pressed]")) {
+  button.addEventListener("click", () => chooseReply(button.id));
+}
+document.querySelector("#overclaim").addEventListener("click", () => {
+  coach.textContent = "Your director approved the launch. Try again using the work you did yourself.";
+});
+document.querySelector("#accurate").addEventListener("click", () => {
+  coach.textContent = "Your task and its scale are clear. Credit your director for sign-off.";
+});
+
 document.querySelectorAll("[data-mode]").forEach((button) => {
   button.addEventListener("click", () => {
     const mode = button.dataset.mode;
     const [title, prompt] = starters[mode];
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
-      "Copy this, choose “Try in chat” and replace any prefilled question. Keep Career Centre selected." +
-      (mode === "sample" ? "" : " Add the job description. You can share your experience later.");
-    document.querySelector("#sampleCheck").hidden = mode !== "sample";
-    starterText.textContent = prompt;
-    copyButton.textContent = mode === "sample" ? "Copy example" : "Copy starter";
+      mode === "sample"
+        ? "Copy the example. In ChatGPT, choose “Try in chat” and replace the starter."
+        : "Copy this, choose “Try in chat” and replace any prefilled question. Keep Career Centre selected. Add the job description. You can share your experience later.";
+    drill.hidden = mode !== "sample";
+    detail.open = drill.hidden;
+    if (drill.hidden) {
+      starterText.textContent = prompt;
+      copyButton.textContent = "Copy starter";
+    } else {
+      chooseReply(null);
+    }
     sessionBox.showModal();
+    sessionBox.scrollTop = 0;
   });
 });
 async function copyText(source, button) {

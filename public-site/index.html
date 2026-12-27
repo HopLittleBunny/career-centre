@@ -49,8 +49,8 @@
           <div><b>Who signed off?</b><a href="is-this-job-worth-applying-for.html#role-fit"><u>How to read a 78% fit</u></a><br>Shortlist chances are unknown.</div>
         </div>
         <dl><dt>Strength</dt><dd>Executive advisory</dd><dt>Gap</dt><dd>Production ownership</dd></dl>
-        <button data-mode="sample">Compare two jobs and practise →</button>
-        <noscript><a href="interview-studio.html">See the interview practice prompts</a></noscript>
+        <button data-mode="sample">Try the sample without a CV →</button>
+        <noscript><a href="is-this-job-worth-applying-for.html#try-in-chat">Try the sample without a CV</a></noscript>
       </article>
       <div class="goRow"><button class="go" data-mode="role">Check a role ↗</button><a href="downloads/career-centre-claude-plugin.zip" download>Get it for Claude ↓</a>
         <small><a href="is-this-job-worth-applying-for.html#try-in-chat">Try a job decision without installing</a></small>
@@ -93,9 +93,25 @@
     <dialog id="session" aria-labelledby="sessionName">
       <form method="dialog"><button aria-label="Close">×</button></form>
       <h2 id="sessionName"></h2>
+      <section id="drill" hidden aria-label="Fictional practice example">
+        <p>You coordinated testing across six branches. Your director signed off. You can work onsite one day a week.</p>
+        <p><strong>Job A</strong> needs one day and “rollout ownership”. Skip B. It needs three days.</p>
+        <p class="question"><strong>Ask the recruiter</strong><br>“Does coordinating testing count, or did I need to sign off on the launch?”</p>
+        <strong>Pick a recruiter reply</strong>
+        <div class="choices">
+          <button type="button" id="accepted" aria-pressed="false">Testing counts</button>
+          <button type="button" id="essential" aria-pressed="false">Sign-off required</button>
+        </div>
+        <p id="decision" role="status"></p>
+        <div id="rehearse" hidden>
+          <p>“We delivered the rollout.” <strong>Try again.</strong> What did you personally do?</p>
+          <button type="button" id="overclaim">I approved the launch.</button>
+          <button type="button" id="accurate">I coordinated testing across six branches.</button>
+          <p id="coach" role="status"></p>
+        </div>
+      </section>
       <p id="instructions"></p>
-      <p id="starter"></p>
-      <p id="sampleCheck" hidden><strong>Check the reply.</strong> Only A fits. Your director signed off. Next, try two real ads and a deal-breaker in a fresh chat.</p>
+      <details id="promptDetail"><summary>View the prompt</summary><p id="starter"></p></details>
       <button id="copyStarter" aria-live="polite">Copy starter</button>
       <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" class="go" target="_blank" rel="noopener">Open in ChatGPT ↗</a>
     </dialog>
