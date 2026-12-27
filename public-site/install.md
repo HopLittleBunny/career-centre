@@ -10,12 +10,10 @@ Choose one provider, install once, and start a normal conversation with **Help m
 
 ## ChatGPT plugin directory
 
-1. Open **Plugins** in ChatGPT and search for **Career Centre**.
-2. Open the result by **Amit Sharma** and select **Install** or **Try in chat**.
-3. Start a normal chat or Work task and say **Help me find my next role.** If Career Centre does not start automatically, mention **@Career Centre** once.
-4. Share your CV when asked. If you use different CVs for different role directions, share the key versions together.
-
-No Project, API key, tracker setup, publisher account or separate chat structure is required. The skill uses your ChatGPT plan and its normal limits.
+1. [Open Career Centre by Amit Sharma in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) and follow the connection prompt.
+2. Choose **Try in chat** or select **@Career Centre** in a new chat.
+3. [Try a fictional job ad without uploading a CV](https://hoplittlebunny.github.io/career-centre/install.html#first-task). Keep the director’s approval separate from the testing you coordinated.
+4. For your own search, share your target role, location and one deal-breaker. Add a redacted CV when you want to compare your experience with a job ad.
 
 If Plugins is unavailable, try ChatGPT on the web. Your plan, region or organisation controls may not expose the directory yet. Do not create a Project as a workaround. A controlled Skill ZIP is available only for accounts that explicitly offer personal skill upload.
 
