@@ -1,16 +1,16 @@
 {
-  "version": "4.0.0-beta.40",
+  "version": "4.0.0-beta.41",
   "status": "submission",
   "plugin": {
-    "file": "career-centre-4.0.0-beta.40-submission-plugin.zip",
-    "sha256": "a6e2ea6c78630bd5200d29f1aaf7b905af6abcbf45af499ae661b6eede082276"
+    "file": "career-centre-4.0.0-beta.41-submission-plugin.zip",
+    "sha256": "ff0135f0d302940c3a99a6c5e4afecf91a523dd34b13a0da13ccbe9e008985e3"
   },
   "openai_upload": {
-    "file": "career-centre-4.0.0-beta.40-submission-openai-upload.zip",
-    "sha256": "5db976e215f7f4475214a63b6aaa48c5e342ac5f269e52f41422ed87350549cd"
+    "file": "career-centre-4.0.0-beta.41-submission-openai-upload.zip",
+    "sha256": "8bcae41bc4d3ca1d44fca23e65077ed1fd7cb4547df3e2cdd7a7863b608895b5"
   },
   "skill": {
-    "file": "career-centre-4.0.0-beta.40-submission-skill.zip",
+    "file": "career-centre-4.0.0-beta.41-submission-skill.zip",
     "sha256": "680551be7e4eff33892f6701b45e91b89362660f85f9bd1ff2ea3687487c5d5a"
   }
 }

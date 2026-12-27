@@ -1,5 +1,9 @@
 # Changelog
 
+## 27 December 2026 · Career Centre 4.0.0-beta.41
+
+The ChatGPT listing describes how to start without a CV, interpret a fit score out of ten and retry an interview question after feedback. The score cannot predict shortlisting. The job search and coaching instructions are unchanged.
+
 ## 27 December 2026 · Career Centre 4.0.0-beta.40
 
 Start a job search without uploading a CV. The new ChatGPT starter asks for a role, location and one deal-breaker. It requests employer links when search is available. Interview Studio is unchanged. A separate Gemini chat pilot is available for manual installation.

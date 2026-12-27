@@ -2,7 +2,7 @@
 
 [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Installation help](https://hoplittlebunny.github.io/career-centre/support.html#chatgpt) · [Release history](../CHANGELOG.md)
 
-Checked against the public ChatGPT listing for **4.0.0-beta.40** on 27 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
+Checked against the public ChatGPT listing for **4.0.0-beta.41** on 27 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
 
 ## Short description
 
@@ -10,7 +10,11 @@ Job search and interview prep
 
 ## Long description
 
-Find jobs that fit your experience, location and constraints. Start with a job description, CV or a short summary of your experience. Compare roles, check essential requirements and tailor a CV and cover letter. Interview Studio teaches you about the role, coaches your answers, runs a mock interview and prepares a final-hour brief. Live vacancy checks require search access. You decide where to apply and submit each application yourself.
+Find jobs by role and location with web search, or paste a job ad. You can start without a CV. Share your CV to see how well it matches the requirements, get a job fit score out of 10 and tailor your application. The score can’t predict whether you’ll be shortlisted.
+
+In Interview Studio, learn about the company or start a mock interview. In practice mode, get feedback on claims you can’t support and try the same question again. Review a final brief before your interview.
+
+You choose where to apply and submit each application yourself.
 
 ## Starter prompts
 
