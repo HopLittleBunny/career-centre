@@ -2,7 +2,7 @@
 
 [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Installation help](https://hoplittlebunny.github.io/career-centre/support.html#chatgpt) · [Release history](../CHANGELOG.md)
 
-Checked against the public ChatGPT listing for **4.0.0-beta.41** on 27 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
+Matches the approved ChatGPT description for **4.0.0-beta.42** on 28 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
 
 ## Short description
 
@@ -10,11 +10,11 @@ Job search and interview prep
 
 ## Long description
 
-Find jobs by role and location with web search, or paste a job ad. You can start without a CV. Share your CV to see how well it matches the requirements, get a job fit score out of 10 and tailor your application. The score can’t predict whether you’ll be shortlisted.
+Compare job ads with your CV, choose a role and prepare for that same job in Career Centre’s Interview Studio. Practise one question at a time with feedback and a retry, or take a mock interview and get feedback at the end.
 
-In Interview Studio, learn about the company or start a mock interview. In practice mode, get feedback on claims you can’t support and try the same question again. Review a final brief before your interview.
+Start without a CV by sharing your target role and location, or paste a job ad. You can check requirements, tailor your CV, learn about the company and review a final brief before the interview.
 
-You choose where to apply and submit each application yourself.
+A fit score compares your experience with the job requirements. It can’t predict whether you’ll be shortlisted. You choose where to apply and submit each application yourself.
 
 ## Starter prompts
 

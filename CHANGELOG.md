@@ -1,5 +1,9 @@
 # Changelog
 
+## 28 December 2026 · Career Centre 4.0.0-beta.42
+
+The updated ChatGPT listing explains how to compare roles and practise for the one you choose. In practice mode, get feedback and retry after each answer. In a mock interview, get feedback at the end. The job and interview instructions are unchanged.
+
 ## 27 December 2026 · Career Centre 4.0.0-beta.41
 
 The ChatGPT listing describes how to start without a CV, interpret a fit score out of ten and retry an interview question after feedback. The score cannot predict shortlisting. The job search and coaching instructions are unchanged.
