@@ -2767,3 +2767,9 @@ h1 {
 #plan small, #next-step:not(:empty) { display: block; margin-top: .8rem; line-height: 1.45; }
 #checkpoints:empty { display: none; }
 #plan a { text-decoration: underline; }
+
+.job-reply { background: #f1f5ff; padding: clamp(1rem, 3vw, 1.6rem); border-radius: 1rem; margin: 1.6rem 0; }
+.job-reply h3 { margin-top: 0; }
+.job-reply label { display: block; font-weight: 650; }
+.job-reply select { width: 100%; min-height: 46px; background: white; border: 1px solid #65758b; border-radius: .5rem; padding: .6rem; color: var(--navy-deep); font: inherit; font-size: 1rem; margin-top: .4rem; }
+.job-reply p { color: var(--navy-deep); margin-bottom: 0; }

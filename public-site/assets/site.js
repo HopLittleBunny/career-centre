@@ -95,6 +95,31 @@
     example.after(button);
   });
 
+  const reply = document.querySelector("#recruiter-reply");
+  if (reply) {
+    const outcomes = {
+      unknown: "Check B. Ask about office days and sign-off before preparing for it.",
+      coordination: "Apply for B and C. Both fit the two-day limit and need testing experience.",
+      attendance: "Skip B. Three days exceeds the two-day limit. Practise for C only.",
+      authority: "Check B. The director signed off. Ask if coordination experience is enough before practising for B.",
+    };
+    const prompt = document.querySelector("#studio-starter");
+    const role = prompt.querySelector("#practice-role");
+    const original = role.textContent;
+    const button = prompt.nextElementSibling;
+    const updateShortlist = () => {
+      document.querySelector("#shortlist-result").textContent = outcomes[reply.value];
+      role.textContent = reply.value === "coordination"
+        ? "Practise for B and C, two business analyst roles that require testing coordination."
+        : original;
+      button.dataset.copy = prompt.textContent.trim();
+      button.querySelector("span").textContent = prompt.dataset.copyLabel;
+    };
+    reply.addEventListener("change", updateShortlist);
+    updateShortlist();
+    reply.closest("section").hidden = false;
+  }
+
   document.querySelectorAll("[data-copy]").forEach((button) => {
     const label = button.querySelector("span:last-child");
     const original = label ? label.textContent : "Copy prompt";

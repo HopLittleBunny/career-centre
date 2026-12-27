@@ -73,13 +73,26 @@
       <p><strong>Preparing examples for several interview rounds.</strong> <a href="https://middleton.io/recruiter-bff/">Recruiter BFF</a> checks fit and builds an interview guide from your background. Its story bank helps you reuse examples. It offers a Claude and Codex plugin and a kit you can use in a chat without installing anything.</p>
       <p><strong>Practising the part of your CV a hiring manager might challenge.</strong> <a href="./">Career Centre</a> helps you decide whether to apply, tailor your CV and rehearse the same evidence in ChatGPT. In <a href="interview-studio.html">Interview Studio</a>, choose Teach me for a lesson, Practise with me for feedback and another try, Interview me for a mock interview, or Final hour for a short brief.</p>
       <h2 id="three-jobs">Three jobs came up. Which should I apply for?</h2>
-      <p>A Melbourne business analyst can travel to the office twice a week. They coordinated testing at six branches, but a director approved the launch. All three ads have the same job title.</p>
+      <p>In this fictional example, a Melbourne business analyst can travel to the office twice a week. They coordinated testing at six branches, but a director approved the launch. All three ads have the same job title. Here’s the initial shortlist.</p>
       <ul>
         <li><strong>A · Skip.</strong> The work fits. Three compulsory office days break the candidate’s limit.</li>
         <li><strong>B · Check.</strong> “Hybrid” gives no number of days. “Own the launch” could mean coordinating delivery or signing off.</li>
         <li><strong>C · Apply.</strong> One office day, branch testing and defect reporting. The candidate can give an example of each task.</li>
       </ul>
       <p><strong>Suggested question for the recruiter about B</strong> “Could you confirm the required weekly office days and whether launch ownership means coordinating delivery or holding final sign-off authority?”</p>
+      <section class="job-reply" aria-labelledby="reply-title" hidden>
+        <h3 id="reply-title">Would the recruiter’s answer change your shortlist?</h3>
+        <label for="recruiter-reply">Choose a reply for job B</label>
+        <select id="recruiter-reply">
+          <option value="unknown">No reply yet</option>
+          <option value="coordination">2 days. Coordinate tests.</option>
+          <option value="attendance">3 days. Coordinate tests.</option>
+          <option value="authority">2 days. Must sign off.</option>
+        </select>
+        <p role="status" id="shortlist-result"></p>
+      </section>
+      <p><strong>Take your shortlist into Interview Studio.</strong> Paste this into <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a> to <a href="interview-studio.html#practise">practise one answer</a>. You can also try the exercise in a plain chat.</p>
+      <blockquote id="studio-starter" data-copy-label="Copy interview prompt">Open Interview Studio. <span id="practice-role">Practise for C only, a business analyst role covering branch testing and defect reporting.</span> I coordinated testing across six branches and reported defects. The director approved the launch. Ask one question about my role and wait. If I overstate my authority, flag it and let me retry the same question.</blockquote>
       <p><strong>CV bullet for C</strong></p>
       <p><q>Coordinated testing across six branches and reported defects to the director responsible for launch approval.</q></p>
       <h3 id="interview-retry">Could you defend that CV bullet in an interview?</h3>
