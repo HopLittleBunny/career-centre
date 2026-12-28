@@ -1,5 +1,7 @@
 # Final Claude review prompt — Career Centre — Open Door
 
+> **Historical review material.** This document describes an earlier beta. The [current scoring rules](../plugins/career-command-centre/skills/career-command-centre/SKILL.md) separate CV fit from hiring outcomes. A fit score cannot predict a personal shortlist chance.
+
 Attach the latest `career-centre-4.0.0-beta.3-claude-plugin.zip`, then paste the prompt below into a new Claude conversation.
 
 ---

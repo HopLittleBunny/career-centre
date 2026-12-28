@@ -1,5 +1,7 @@
 # Career Centre v4 — product review
 
+> **Historical review material.** This document describes an earlier beta. The [current scoring rules](../plugins/career-command-centre/skills/career-command-centre/SKILL.md) separate CV fit from hiring outcomes. A fit score cannot predict a personal shortlist chance.
+
 ## Executive verdict
 
 Career Centre v4 is now a credible, provider-neutral career workflow product rather than a large prompt pretending to be one. It has a simple CV-first shell, typed evidence and career state, deterministic Word generation, fail-closed QA, global market defaults, portable learning and a realistic no-publisher-backend distribution model.

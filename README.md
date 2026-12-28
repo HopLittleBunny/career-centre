@@ -1,8 +1,10 @@
 # Career Centre by Amit Sharma
 
-Career Centre is a free, open-source job search plugin for ChatGPT and Claude by Amit Sharma. Find openings with search access or paste a job ad. Compare it with your CV, ask for a job fit score and tailor your application. Your provider’s plan limits apply.
+Career Centre is a free, open-source job search and interview prep plugin for ChatGPT and Claude by Amit Sharma. Compare job ads against your CV, choose where to apply and practise for the same role in one chat. Your provider’s plan limits apply.
 
-**Interview prep for the same role.** Learn about the company in Interview Studio, then do a mock interview. Get feedback on claims your CV doesn’t support, try again and review a final brief before the interview.
+**Interview Studio is included in Career Centre.** Pick a role and ask for a question about a gap in your CV. Practise with feedback and a retry after each answer, or take a mock interview with feedback at the end. [See an answer, a correction and a second attempt](https://hoplittlebunny.github.io/career-centre/interview-studio.html#practise).
+
+**What does a fit score mean?** A score of 9/10 means your CV closely matches the job requirements. It cannot predict whether you’ll be shortlisted. [See the same CV scored in three chats](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#fit-check).
 
 [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
 
