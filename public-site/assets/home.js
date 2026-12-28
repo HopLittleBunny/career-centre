@@ -80,15 +80,22 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
   });
 });
 async function copyText(source, button) {
+  const value = source.textContent;
+  let copied = false;
   try {
-    await navigator.clipboard.writeText(source.textContent);
-    button.textContent = "Copied ✓";
+    await navigator.clipboard.writeText(value);
+    copied = true;
   } catch {
+    // Clipboard access can be denied or unavailable.
+  }
+  // The recruiter reply, interview mode or dialog may have changed while waiting.
+  if (source.textContent !== value || source.closest("dialog:not([open])")) return;
+  if (!copied) {
     const details = source.closest("details");
     if (details) details.open = true;
     window.getSelection().selectAllChildren(source);
-    button.textContent = "Text selected. Use Copy.";
   }
+  button.textContent = copied ? "Copied ✓" : "Text selected. Use Copy.";
 }
 copyButton.addEventListener("click", () => copyText(starterText, copyButton));
 document.querySelector(".desk details nav").addEventListener("click", () => {
