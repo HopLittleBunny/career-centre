@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
   <link rel="stylesheet" href="assets/home.css">
@@ -80,7 +80,7 @@
             <details><summary>View chat starter</summary><p id="prompt">Ask me one question, wait for my answer, give specific feedback and let me retry it. <a href="interview-studio.html">See all four prompts</a>.</p></details>
             <button id="copy" aria-live="polite">Copy practice prompt</button>
           </article>
-          <footer>Paste into <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">ChatGPT</a> or <a href="https://claude.ai/new">Claude</a>. Replace any prefilled question. Switch modes in the same chat.</footer>
+          <footer>Paste into <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">ChatGPT</a> or <a href="https://claude.ai/new">Claude</a>. Keep Career Centre selected and replace only the example text. Switch modes in the same chat.</footer>
         </div>
       </div>
       <div class="prep">
@@ -127,37 +127,37 @@
         </div>
         <ol class="workflow-ribbon">
           <li>
-            <span class="step-number">1</span><span class="material-symbols-rounded step-icon" aria-hidden="true">folder_shared</span>
-            <h3>Start with one or several CVs</h3><p>Upload your current CVs or share links. Add target roles, locations, salary and preferences.</p>
+            <span class="step-number">1</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#folder_shared"/></svg>
+            <h3>Start with what you did</h3><p><a href="how-it-works.html#first-step"><u>Find a job title from one task</u></a> or share one or more CVs. Add your location and priorities.</p>
           </li>
           <li>
-            <span class="step-number">2</span><span class="material-symbols-rounded step-icon" aria-hidden="true">content_paste_search</span>
+            <span class="step-number">2</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#content_paste_search"/></svg>
             <h3>Quick CV review</h3><p>Honest feedback on your CV angle, evidence, role fit and next edit.</p>
           </li>
           <li>
-            <span class="step-number">3</span><span class="material-symbols-rounded step-icon" aria-hidden="true">fact_check</span>
+            <span class="step-number">3</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#fact_check"/></svg>
             <h3>Find relevant roles</h3><p>Check current openings against your target roles, location and preferences.</p>
           </li>
           <li>
-            <span class="step-number">4</span><span class="material-symbols-rounded step-icon" aria-hidden="true">balance</span>
+            <span class="step-number">4</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#balance"/></svg>
             <h3>Decide with fit, salary and risk</h3><p><a href="https://hoplittlebunny.github.io/#career-test"><u>Compare three fictional jobs</u></a> without a CV upload. See a shortlist percentage only when hiring data supports it.</p>
           </li>
           <li>
-            <span class="step-number">5</span><span class="material-symbols-rounded step-icon" aria-hidden="true">contract_edit</span>
+            <span class="step-number">5</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#contract_edit"/></svg>
             <h3>Tailor your application</h3><p>A tailored two-page CV and persuasive cover letter, ready to personalise.</p>
           </li>
           <li>
-            <span class="step-number">6</span><span class="material-symbols-rounded step-icon" aria-hidden="true">forum</span>
+            <span class="step-number">6</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#forum"/></svg>
             <h3><a href="#interview-studio">Interview Studio ↗</a></h3><p>Rehearse for the role, get feedback on your answers and prepare a final brief.</p>
           </li>
           <li>
-            <span class="step-number">7</span><span class="material-symbols-rounded step-icon" aria-hidden="true">schedule_send</span>
+            <span class="step-number">7</span><svg class="site-icon step-icon" aria-hidden="true"><use href="assets/icons.svg#schedule_send"/></svg>
             <h3>Track your search</h3><p>Track results, refine preferences, then schedule daily or weekday runs on an eligible provider plan.</p>
           </li>
         </ol>
         <p class="workflow-proof">Illustrative example using a fictional candidate.</p>
         <aside class="ready-receipt" aria-labelledby="ready-receipt-title">
-          <div class="ready-receipt-heading"><span class="material-symbols-rounded" aria-hidden="true">fact_check</span><div><p class="eyebrow warm-eyebrow">Shown before the first search</p><h3 id="ready-receipt-title">Your Career Centre is ready</h3></div></div>
+          <div class="ready-receipt-heading"><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#fact_check"/></svg><div><p class="eyebrow warm-eyebrow">Shown before the first search</p><h3 id="ready-receipt-title">Your Career Centre is ready</h3></div></div>
           <dl>
             <dt>Target</dt><dd>Your confirmed role families, level and active or passive search mode</dd>
             <dt>Geography</dt><dd>Locations, remote options and work rights</dd>
@@ -178,10 +178,10 @@
           <p class="eyebrow light-eyebrow">The deliverable</p>
           <h2 id="application-title">Your application pack, ready to go</h2>
           <ul class="tick-list">
-            <li><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>Two-page Word CV tailored to the role</li>
-            <li><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>Cover letter aligned to the posting</li>
-            <li><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>Key achievements and impact highlighted</li>
-            <li><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>ATS-friendly and easy to personalise</li>
+            <li><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#check_circle"/></svg>Two-page Word CV tailored to the role</li>
+            <li><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#check_circle"/></svg>Cover letter aligned to the posting</li>
+            <li><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#check_circle"/></svg>Key achievements and impact highlighted</li>
+            <li><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#check_circle"/></svg>ATS-friendly and easy to personalise</li>
           </ul>
           <p class="application-note">Every claim stays tied to the evidence you shared. Applications remain manual.</p>
         </div>
@@ -189,7 +189,7 @@
           <figure class="doc doc-back"><img src="assets/product-word-cover-letter.png" alt="Synthetic one-page Word cover letter created by Career Centre"></figure>
           <figure class="doc doc-middle"><img src="assets/product-word-cv-page-2.png" alt="Second page of a synthetic two-page Word CV"></figure>
           <figure class="doc doc-front"><img src="assets/product-word-cv-page-1.png" alt="First page of a synthetic two-page Word CV"></figure>
-          <span class="word-badge"><span class="material-symbols-rounded" aria-hidden="true">description</span><strong>WORD</strong><small>format</small></span>
+          <span class="word-badge"><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#description"/></svg><strong>WORD</strong><small>format</small></span>
         </div>
       </div>
     </section>
@@ -203,20 +203,20 @@
         </div>
         <div class="market-grid">
           <article class="market-card india-card">
-            <span class="material-symbols-rounded market-icon" aria-hidden="true">public</span>
+            <svg class="site-icon market-icon" aria-hidden="true"><use href="assets/icons.svg#public"/></svg>
             <h3>Your market</h3><div class="market-facts"><p><strong>Sources</strong>Employer sites, authorised recruiters and job boards relevant to your country</p><p><strong>Currency</strong>Your local currency and compensation language</p><p><strong>CV conventions</strong>Length, spelling and expectations adapted to your market</p><p><strong>Schedule</strong>Your own local time and timezone</p></div>
           </article>
           <article class="market-card us-card">
-            <span class="material-symbols-rounded market-icon" aria-hidden="true">tune</span>
+            <svg class="site-icon market-icon" aria-hidden="true"><use href="assets/icons.svg#tune"/></svg>
             <h3>Your boundaries</h3><div class="market-facts"><p><strong>Location</strong>Local, remote, hybrid or relocation preferences</p><p><strong>Work rights</strong>Never inferred across borders</p><p><strong>Employment</strong>Permanent, contract or other types you will consider</p><p><strong>Compensation</strong>Your floor, basis and exclusions</p></div>
           </article>
           <article class="market-card australia-card">
-            <span class="material-symbols-rounded market-icon" aria-hidden="true">speed</span>
+            <svg class="site-icon market-icon" aria-hidden="true"><use href="assets/icons.svg#speed"/></svg>
             <h3>Your search mode</h3><div class="market-facts"><p><strong>Actively looking</strong>Strong matches plus a small number of credible stretches</p><p><strong>Passively open</strong>Up to three exceptional roles only, normally 8/10+ fit with a clear step up</p><p><strong>Same safety bar</strong>No weak filler, invented evidence or unverified Apply recommendation</p></div>
           </article>
         </div>
         <p class="workflow-proof">India, the United States and Australia are tested examples, not product limits. Coverage depends on accessible public postings and the web access available in your provider plan.</p>
-        <div class="advanced-strip"><span class="material-symbols-rounded" aria-hidden="true">settings</span><p><strong>Advanced preferences are optional.</strong> Defaults work for most people. Change fields, section order and language only when you want to. Reference CV formatting is also available when you explicitly provide a permitted Word example.</p></div>
+        <div class="advanced-strip"><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#settings"/></svg><p><strong>Advanced preferences are optional.</strong> Defaults work for most people. Change fields, section order and language only when you want to. Reference CV formatting is also available when you explicitly provide a permitted Word example.</p></div>
       </div>
     </section>
 
@@ -227,7 +227,7 @@
           <p class="eyebrow warm-eyebrow">Optional discovery extension</p>
           <h2 id="indeed-title">Find more with Indeed</h2>
           <p>After your first Career Centre run, ChatGPT users can install the official Indeed plugin to expand discovery.</p>
-          <div class="prompt-chip"><span class="material-symbols-rounded" aria-hidden="true">alternate_email</span>Indeed find me roles matching [target titles] in [location]</div>
+          <div class="prompt-chip"><svg class="site-icon" aria-hidden="true"><use href="assets/icons.svg#alternate_email"/></svg>Indeed find me roles matching [target titles] in [location]</div>
           <p class="small-copy">Career Centre then verifies exact links and fit, checks salary and work rights, and brings only the strongest matches forward.</p>
         </div>
       </div>
@@ -237,8 +237,8 @@
       <div class="shell">
         <div class="section-heading centered compact-heading"><p class="eyebrow warm-eyebrow">No hidden machinery</p><h2 id="trust-title">Trust is part of the product</h2></div>
         <div class="trust-pairs">
-          <article><span class="material-symbols-rounded trust-icon" aria-hidden="true">handshake</span><div><h3>Plain-language trust</h3><p><strong>Evidence-safe:</strong> your files stay within the provider plan you use. <strong>Private by design:</strong> we run no separate CV backend. <strong>Transparent:</strong> you see sources, postings and reasoning.</p></div></article>
-          <article><span class="material-symbols-rounded trust-icon orange" aria-hidden="true">edit_document</span><div><h3>No automatic applications</h3><p>Career Centre prepares you well. You apply manually on employer sites. We do not auto-apply and never share your data without you.</p></div></article>
+          <article><svg class="site-icon trust-icon" aria-hidden="true"><use href="assets/icons.svg#handshake"/></svg><div><h3>Plain-language trust</h3><p><strong>Evidence-safe:</strong> your files stay within the provider plan you use. <strong>Private by design:</strong> we run no separate CV backend. <strong>Transparent:</strong> you see sources, postings and reasoning.</p></div></article>
+          <article><svg class="site-icon trust-icon orange" aria-hidden="true"><use href="assets/icons.svg#edit_document"/></svg><div><h3>No automatic applications</h3><p>Career Centre prepares you well. You apply manually on employer sites. We do not auto-apply and never share your data without you.</p></div></article>
         </div>
       </div>
     </section>

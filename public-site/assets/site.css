@@ -1067,9 +1067,16 @@ h1 {
   line-height: 1.08;
 }
 
-.material-symbols-rounded {
-  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
-  line-height: 1;
+.site-icon {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  vertical-align: middle;
 }
 
 .warm-header {
@@ -1230,7 +1237,7 @@ h1 {
   font-weight: 650;
 }
 
-.free-note .material-symbols-rounded {
+.free-note .site-icon {
   color: var(--door-teal);
   font-size: 1.25rem;
 }
@@ -1414,7 +1421,7 @@ h1 {
   gap: 14px;
 }
 
-.ready-receipt-heading > .material-symbols-rounded {
+.ready-receipt-heading > .site-icon {
   color: var(--door-teal);
   font-size: 2.7rem;
 }
@@ -1503,7 +1510,7 @@ h1 {
   gap: 10px;
 }
 
-.tick-list .material-symbols-rounded {
+.tick-list .site-icon {
   color: var(--door-gold);
 }
 
@@ -1569,7 +1576,7 @@ h1 {
   transform: rotate(-4deg);
 }
 
-.word-badge .material-symbols-rounded {
+.word-badge .site-icon {
   margin: 0 auto 3px;
 }
 
@@ -1646,7 +1653,7 @@ h1 {
   background: #fffdf8;
 }
 
-.advanced-strip .material-symbols-rounded {
+.advanced-strip .site-icon {
   color: var(--door-navy);
   font-size: 2rem;
 }
@@ -2140,7 +2147,7 @@ h1 {
   text-align: center;
 }
 
-.schedule-card > .material-symbols-rounded {
+.schedule-card > .site-icon {
   color: var(--door-orange);
   font-size: 3rem;
 }
@@ -2161,7 +2168,7 @@ h1 {
   line-height: 1;
 }
 
-.schedule-card > span:not(.material-symbols-rounded, .schedule-status) {
+.schedule-card > span:not(.site-icon, .schedule-status) {
   color: var(--door-muted);
   font-size: 0.8rem;
 }
@@ -2255,7 +2262,7 @@ h1 {
   justify-self: center;
 }
 
-.passport-card > .material-symbols-rounded {
+.passport-card > .site-icon {
   color: var(--door-teal);
   font-size: 3.4rem;
 }
