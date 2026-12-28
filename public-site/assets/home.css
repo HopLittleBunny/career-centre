@@ -273,6 +273,7 @@ body.warm-site {
 #session h2 {
   font: bold 32px Georgia;
   margin: 0 0 16px;
+  padding-right: 38px;
 }
 #session button {
   background: none;
@@ -282,7 +283,9 @@ body.warm-site {
   padding: 10px;
 }
 #session form {
-  float: right;
+  position: absolute;
+  right: 14px;
+  top: 12px;
   font-size: 26px;
 }
 #session p {
@@ -294,25 +297,42 @@ body.warm-site {
   background: #eef3ff;
   white-space: pre-line;
 }
-#session .go {
+#session[open] {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 32px);
+}
+.session-body { overflow: auto; overscroll-behavior: contain; scroll-padding: 8px; padding: 4px; margin: 0 -4px; min-height: 7rem; }
+.session-actions {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #d6def6;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+#session .session-actions p { grid-column: 1/-1; margin: 0; font-size: 15px; }
+#session .session-actions :is(button, a) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 4px;
   font-size: 16px;
-  float: right;
+  font-weight: bold;
+  border: 1px solid var(--blue);
+  text-align: center;
+  border-radius: 9px;
+}
+@media (max-height: 380px) {
+  #session[open] { display: block; overflow-y: auto; }
+  .session-body { overflow: visible; }
 }
 @media (max-width: 480px) {
-  #session {
-    padding: 18px;
-  }
-  #session h2 {
-    font-size: 25px;
-  }
-  #session .go {
-    display: flex;
-    justify-content: center;
-    float: none;
-  }
-  #copyStarter {
-    width: 100%;
-  }
+  #session { padding: 16px; }
+  #session h2 { font-size: clamp(21px, 6vw, 25px); margin-bottom: 10px; }
+  #session form { top: 4px; right: 6px; }
+  #session .session-actions :is(button, a) { font-size: 15px; }
 }
 @media (max-width: 950px) {
   .desk {

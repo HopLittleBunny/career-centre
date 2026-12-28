@@ -22,7 +22,7 @@ const starters = {
   ],
   brief: [
     "Final hour",
-    "Give me a one-page final brief now. Include my opening, two real examples, the most useful feedback from practice, two questions to ask and last-minute logistics. Flag any missing evidence. Keep it short enough to read in two minutes.",
+    "Final hour. Use only confirmed details from this chat. Give me six lines in 60 words or fewer. Include the time and my opening, two examples, one practice correction, one question to ask and practical checks. Flag gaps briefly. No timetable.",
   ],
 };
 const sessionBox = document.querySelector("#session");
@@ -47,15 +47,18 @@ function chooseReply(reply) {
     ? " The recruiter confirms that coordinating testing counts for A. Compare the jobs. For A, open Interview Studio and ask what I did personally. Wait for my answer, give feedback and let me retry."
     : " The recruiter confirms personal sign-off is mandatory for A. Explain why neither job fits. Do not practise for either. Ask for another ad.");
   copyButton.textContent = "Copy example";
+  if (reply) (fits ? rehearse : document.querySelector("#decision")).scrollIntoView({ block: "nearest" });
 }
 for (const button of drill.querySelectorAll("[aria-pressed]")) {
   button.addEventListener("click", () => chooseReply(button.id));
 }
 document.querySelector("#overclaim").addEventListener("click", () => {
-  coach.textContent = "Your director approved the launch. Try again using the work you did yourself.";
+  coach.textContent = "“I approved” overstates your role. Try again. What part was yours?";
+  coach.scrollIntoView({ block: "nearest" });
 });
 document.querySelector("#accurate").addEventListener("click", () => {
   coach.textContent = "Your task and its scale are clear. Credit your director for sign-off.";
+  coach.scrollIntoView({ block: "nearest" });
 });
 
 document.querySelectorAll("[data-mode]").forEach((button) => {
@@ -65,8 +68,8 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
       mode === "sample"
-        ? "Copy the example. In ChatGPT, choose Connect and sign in if asked. With Career Centre selected, paste over any starter."
-        : "Copy the starter. In ChatGPT, choose Connect and sign in if asked. With Career Centre selected, paste over any prompt and add the job ad.";
+        ? "Connect if asked. Choose “Try in chat” and paste the example over any starter."
+        : "Connect if asked. Choose “Try in chat”, paste the starter and add your job ad.";
     drill.hidden = mode !== "sample";
     detail.open = drill.hidden;
     if (drill.hidden) {
@@ -76,7 +79,7 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
       chooseReply(null);
     }
     sessionBox.showModal();
-    sessionBox.scrollTop = 0;
+    sessionBox.querySelector(".session-body").scrollTop = 0;
   });
 });
 async function copyText(source, button) {
@@ -93,6 +96,7 @@ async function copyText(source, button) {
   if (!copied) {
     const details = source.closest("details");
     if (details) details.open = true;
+    source.scrollIntoView({ block: "nearest" });
     window.getSelection().selectAllChildren(source);
   }
   button.textContent = copied ? "Copied ✓" : "Text selected. Use Copy.";
@@ -161,12 +165,9 @@ function selectMode(button) {
   find("aside p").textContent = coaching;
   find("details").open = false;
   copy.textContent = "Copy " + action + " prompt";
-  promptText.textContent =
-    "Use the role and evidence already in this chat. Ask for anything essential that’s missing. " +
-    starters[mode][1] +
-    (mode !== "brief"
-      ? " Ask for the interview time and time zone if unknown. Plan only the remaining 48-hour, 24-hour and final-hour checkpoints. Do not schedule anything."
-      : "");
+  promptText.textContent = mode === "brief" ? starters.brief[1] :
+    "Use the role and evidence already in this chat. If the role is missing, ask for its title or job ad. " +
+    starters[mode][1];
 }
 copy.addEventListener("click", () => copyText(promptText, copy));
 modes.forEach((button) =>

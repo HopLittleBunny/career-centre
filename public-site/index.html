@@ -93,27 +93,31 @@
     <dialog id="session" aria-labelledby="sessionName">
       <form method="dialog"><button aria-label="Close">×</button></form>
       <h2 id="sessionName"></h2>
-      <section id="drill" hidden aria-label="Fictional practice example">
-        <p>You coordinated testing across six branches. Your director signed off. You can work onsite one day a week.</p>
-        <p><strong>Job A</strong> needs one day and “rollout ownership”. Skip B. It needs three days.</p>
-        <p class="question"><strong>Ask the recruiter</strong><br>“Does coordinating testing count, or did I need to sign off on the launch?”</p>
-        <strong>Pick a recruiter reply</strong>
-        <div class="choices">
-          <button type="button" id="accepted" aria-pressed="false">Testing counts</button>
-          <button type="button" id="essential" aria-pressed="false">Sign-off required</button>
-        </div>
-        <p id="decision" role="status"></p>
-        <div id="rehearse" hidden>
-          <p>“We delivered the rollout.” <strong>Try again.</strong> What did you personally do?</p>
-          <button type="button" id="overclaim">I approved the launch.</button>
-          <button type="button" id="accurate">I coordinated testing across six branches.</button>
-          <p id="coach" role="status"></p>
-        </div>
-      </section>
-      <p id="instructions"></p>
-      <details id="promptDetail"><summary>View the prompt</summary><p id="starter"></p></details>
-      <button id="copyStarter" aria-live="polite">Copy starter</button>
-      <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" class="go" target="_blank" rel="noopener">Open in ChatGPT ↗</a>
+      <div class="session-body">
+        <section id="drill" hidden aria-label="Fictional practice example">
+          <p>You coordinated testing across six branches. Your director signed off. You can work onsite one day a week.</p>
+          <p><strong>Job A</strong> needs one day and “rollout ownership”. Skip B. It needs three days.</p>
+          <p class="question"><strong>Ask the recruiter</strong><br>“Does coordinating testing count, or did I need to sign off on the launch?”</p>
+          <strong>Pick a recruiter reply</strong>
+          <div class="choices">
+            <button type="button" id="accepted" aria-pressed="false">Testing counts</button>
+            <button type="button" id="essential" aria-pressed="false">Sign-off required</button>
+          </div>
+          <p id="decision" role="status"></p>
+          <div id="rehearse" hidden>
+            <p>“We delivered the rollout.” <strong>Try again.</strong> What did you personally do?</p>
+            <button type="button" id="overclaim">I approved the launch.</button>
+            <button type="button" id="accurate">I coordinated testing across six branches.</button>
+            <p id="coach" role="status"></p>
+          </div>
+        </section>
+        <details id="promptDetail"><summary>View the prompt</summary><p id="starter"></p></details>
+      </div>
+      <div class="session-actions">
+        <p id="instructions"></p>
+        <button id="copyStarter" aria-live="polite">Copy starter</button>
+        <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f" class="go" target="_blank" rel="noopener">Open ChatGPT</a>
+      </div>
     </dialog>
     <section class="warm-workflow" aria-labelledby="workflow-title">
       <div class="shell">
