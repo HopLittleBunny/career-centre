@@ -1,5 +1,9 @@
 # Changelog
 
+## 28 December 2026 · Career Centre 4.0.0-beta.43
+
+Interview Studio rechecks eligibility after a recruiter changes a requirement. When the last eligible job drops out, the pending question is cancelled. You can choose general practice, bring another job or explicitly practise for a specific interview. The original eligibility decision stays visible.
+
 ## 28 December 2026 · Career Centre 4.0.0-beta.42
 
 The updated ChatGPT listing explains how to compare roles and practise for the one you choose. In practice mode, get feedback and retry after each answer. In a mock interview, get feedback at the end. The job and interview instructions are unchanged.
