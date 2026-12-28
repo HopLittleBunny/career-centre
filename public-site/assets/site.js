@@ -53,10 +53,12 @@
     helper.style.position = "fixed";
     helper.style.opacity = "0";
     document.body.appendChild(helper);
-    helper.select();
-    const copied = document.execCommand("copy");
-    helper.remove();
-    return copied;
+    try {
+      helper.select();
+      return document.execCommand("copy");
+    } finally {
+      helper.remove();
+    }
   };
 
   const brief = document.querySelector(".job-brief");
@@ -87,7 +89,7 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "button secondary";
-    button.dataset.copy = example.textContent.trim();
+    button.dataset.copy = example.innerText.trim() || example.textContent.trim();
     const label = document.createElement("span");
     label.setAttribute("aria-live", "polite");
     label.textContent = example.dataset.copyLabel || "Copy prompt";
@@ -122,18 +124,32 @@
 
   document.querySelectorAll("[data-copy]").forEach((button) => {
     const label = button.querySelector("span:last-child");
-    const original = label ? label.textContent : "Copy prompt";
+    const original = label.textContent;
+    let reset;
 
     button.addEventListener("click", async () => {
+      const value = button.dataset.copy;
+      let copied = false;
       try {
-        const copied = await copyText(button.dataset.copy || "");
-        if (label) label.textContent = copied ? "Copied" : "Copy unavailable";
+        copied = await copyText(value);
       } catch {
-        if (label) label.textContent = "Copy unavailable";
+        // Browsers can reject clipboard access even on HTTPS.
       }
-
-      window.setTimeout(() => {
-        if (label && !button.disabled) label.textContent = original;
+      if (button.disabled || button.dataset.copy !== value) return;
+      clearTimeout(reset);
+      if (!copied) {
+        let source = button.previousElementSibling;
+        // The illustrated setup steps only store their prompt on the button.
+        if (source?.tagName !== "BLOCKQUOTE") {
+          source = document.createElement("blockquote");
+          source.textContent = value;
+          button.before(source);
+        }
+        window.getSelection().selectAllChildren(source);
+      }
+      label.textContent = copied ? "Copied" : "Text selected. Use Copy.";
+      reset = window.setTimeout(() => {
+        if (!button.disabled) label.textContent = original;
       }, 1800);
     });
   });
