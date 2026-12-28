@@ -324,7 +324,7 @@ body.warm-site {
   text-align: center;
   border-radius: 9px;
 }
-@media (max-height: 380px) {
+@media (max-height: 480px) {
   #session[open] { display: block; overflow-y: auto; }
   .session-body { overflow: visible; }
 }
