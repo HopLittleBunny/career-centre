@@ -264,7 +264,7 @@ body.warm-site {
 #session #drill button[aria-pressed="true"] { background: var(--blue); color: white; }
 #session #drill p { margin: 10px 0; line-height: 1.35; }
 #session #drill button:hover { text-decoration: underline; }
-#drill [role="status"]:not(:empty) { font-weight: bold; color: #064d45; }
+#drill [role="status"] { font-weight: bold; color: #064d45; }
 #promptDetail summary { color: var(--blue); cursor: pointer; font-size: 16px; padding: 10px 0; }
 #promptDetail { margin-bottom: 10px; }
 #session::backdrop {
