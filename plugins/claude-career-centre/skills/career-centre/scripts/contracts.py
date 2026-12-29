@@ -446,7 +446,12 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 personal = False
             # "The system that alerts users only if required" describes the system.
             # Keep the condition on the action in "approved it only if assigned".
-            phrase = re.split(r" (?:that|which) (?=[a-z]+s\b[^,]*\bif\b)", phrase, 1)[0]
+            # Require an object before the clause, regardless of the following verb tense.
+            head = re.split(r" (?:that|which) (?=[^,]*\bif\b)", phrase, 1)[0]
+            if head != phrase and _ACTION.fullmatch(head) and not re.search(
+                r"\b(?:into|for|on|to|from|with|of|in|at|across|during|through|by)$", head
+            ):
+                phrase = head
             # Read the condition before removing context such as "across sites".
             if re.search(r"\b(?:only if|if (?:assigned|asked|requested|required|given|approved))\b", phrase):
                 limited = True
