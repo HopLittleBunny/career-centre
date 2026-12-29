@@ -444,6 +444,9 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 limited = True
             elif not _PAST_ACTION.match(phrase) and _PAST_ACTION.search(phrase):
                 personal = False
+            # "The system that alerts users only if required" describes the system.
+            # Keep the condition on the action in "approved it only if assigned".
+            phrase = re.split(r" (?:that|which) (?=[a-z]+s\b[^,]*\bif\b)", phrase, 1)[0]
             # Read the condition before removing context such as "across sites".
             if re.search(r"\b(?:only if|if (?:assigned|asked|requested|required|given|approved))\b", phrase):
                 limited = True
