@@ -458,7 +458,8 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 task_text = re.split(
                     r"\s+(?:for|during|across|through|to|by|in|at|covering|spanning|without)\s+", rest, 1
                 )[0]
-                words = re.findall(r"\w+", task_text)
+                # Normalise a leading demonstrative only after checking conditions.
+                words = re.findall(r"\w+", task_text.removeprefix("that "))
                 task = " ".join(w for w in words if w not in {"a", "an", "the"})
                 if task:
                     yield verb, task
