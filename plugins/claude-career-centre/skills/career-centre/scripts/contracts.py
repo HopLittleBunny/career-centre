@@ -420,19 +420,31 @@ def validate_career_passport(data: Any) -> list[str]:
 
 # A narrow English check for ownership upgrades, not a semantic verifier.
 _ACTION = re.compile(r"(led|owned|managed|coordinated|supervised|negotiated|approved|independently)\s+(.+)")
-_ACTION_START = re.compile(r"^(?:i (?:have )?|i['’]ve )?(?:[a-z]+ed|ran|built|made|wrote|did|took|held|independently)\b")
+_PAST_ACTION = re.compile(r"\b(?:[a-z]+ed|ran|built|made|wrote|did|took|held|independently)\b")
 
 
 def _actions(text: str) -> Iterable[tuple[str, str]]:
     for sentence in re.split(r"[.;!?\n]+", text.casefold()):
         sentence = sentence.strip(" \t•-*“”\"")
-        # Only credit the speaker or a CV-style action. Don't inherit another person's verb.
-        if ", i " in sentence and not _ACTION_START.match(sentence):
-            sentence = "i " + sentence.split(", i ", 1)[1]
-        if not _ACTION_START.match(sentence) or re.match(r"^(i )?(did not|never|not)\b", sentence):
-            continue
-        for part in re.split(r",? and |, ", sentence):
-            phrase = re.sub(r"^(?:i (?:have )?|i['’]ve )", "", part.strip())
+        # A list of actions inherits its subject. A new actor ends that credit.
+        personal = bool(_PAST_ACTION.match(sentence))
+        limited = False
+        for part in re.split(r",? (?:and|while) |,? (?=but |who |as (?:she|he|they|we) )|, ", sentence):
+            phrase = part.strip()
+            if phrase.startswith("but "):
+                limited = False
+                phrase = phrase[4:]
+            if re.match(r"^i(?: |['’])", phrase):
+                personal = True
+                limited = False
+                phrase = re.sub(r"^i(?: (?:have |had )?|['’](?:ve|d) )", "", phrase)
+            # A contrast can end a negation or hypothetical without changing the actor.
+            if phrase.startswith(("would have ", "have ", "did not ", "didn't ", "didn’t ", "never ", "not ")):
+                limited = True
+            elif not _PAST_ACTION.match(phrase) and _PAST_ACTION.search(phrase):
+                personal = False
+            if not personal or limited:
+                continue
             match = _ACTION.fullmatch(phrase)
             if match:
                 verb, rest = match.groups()

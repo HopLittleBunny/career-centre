@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+The Word builder now checks who performed each action when a CV example changes speakers. It flags a director’s approval claimed by the candidate and keeps the candidate’s own contribution. Both plugin editions include the check. The English wording check covers common constructions and still needs a factual review.
+
 ## 28 December 2026 · Career Centre 4.0.0-beta.43
 
 Interview Studio rechecks eligibility after a recruiter changes a requirement. When the last eligible job drops out, the pending question is cancelled. You can choose general practice, bring another job or explicitly practise for a specific interview. The original eligibility decision stays visible.
