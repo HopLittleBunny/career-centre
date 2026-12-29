@@ -1,5 +1,9 @@
 # Changelog
 
+## 30 December 2026 · Career Centre 4.0.0-beta.48
+
+You built the reports. Your team built the dashboards. Before creating a Word CV, Career Centre can flag a sentence that gives you credit for both. If you built both, confirm it in your evidence. This check covers common English phrases and can miss paraphrases.
+
 ## 29 December 2026 · Career Centre 4.0.0-beta.46
 
 The Word builder now checks who performed each action when a CV example changes speakers. It flags a director’s approval claimed by the candidate and keeps the candidate’s own contribution. Both plugin editions include the check. The English wording check covers common constructions and still needs a factual review.
