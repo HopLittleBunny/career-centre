@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 29 December 2026 · Career Centre 4.0.0-beta.46
 
 The Word builder now checks who performed each action when a CV example changes speakers. It flags a director’s approval claimed by the candidate and keeps the candidate’s own contribution. Both plugin editions include the check. The English wording check covers common constructions and still needs a factual review.
 

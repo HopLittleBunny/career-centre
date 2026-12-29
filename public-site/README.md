@@ -15,7 +15,7 @@ Career Centre is a free, open-source job search and interview prep plugin for Ch
 
 ## Current downloads
 
-ChatGPT and Claude downloads include Interview Studio in [4.0.0-beta.43](install.html).
+ChatGPT and Claude downloads include Interview Studio in [4.0.0-beta.46](install.html).
 
 ## Earlier beta.4 testing
 

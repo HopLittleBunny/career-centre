@@ -2,7 +2,7 @@
 
 [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Installation help](https://hoplittlebunny.github.io/career-centre/support.html#chatgpt) · [Release history](../CHANGELOG.md)
 
-Matches the approved ChatGPT description for **4.0.0-beta.43** on 28 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
+Matches the approved ChatGPT description for **4.0.0-beta.46** on 29 December 2026. The [plugin manifest](../plugins/career-command-centre/.codex-plugin/plugin.json) contains the listing fields. [Earlier listing copy](https://github.com/HopLittleBunny/career-centre/blob/2b3c039d5deaa26634c7b9cdf308464e7b1debcc/submission/LISTING.md) is available for reference.
 
 ## Short description
 
