@@ -426,6 +426,12 @@ _PAST_ACTION = re.compile(r"\b(?:[a-z]+ed|ran|built|made|wrote|did|took|held|ind
 def _actions(text: str) -> Iterable[tuple[str, str]]:
     for sentence in re.split(r"[.;!?\n]+", text.casefold()):
         sentence = sentence.strip(" \t•-*“”\"")
+        # Preserve a shared tool when splitting two deliverables into actions.
+        sentence = re.sub(
+            r"\bbuilt ([\w-]+(?: [\w-]+){0,4}?) and ((?![a-z]+ed\b|built\b)[\w-]+(?: [\w-]+){0,4}?) "
+            r"((?:using|via|with) [\w-]+(?: [\w-]+)?)(?=,|$)",
+            r"built \1 \3 and built \2 \3", sentence,
+        )
         # A list of actions inherits its subject. A new actor ends that credit.
         personal = bool(_PAST_ACTION.match(sentence.removeprefix("actually ")))
         limited = False
@@ -439,6 +445,8 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 limited = False
                 phrase = re.sub(r"^i(?: (?:have |had )?|['’](?:ve|d) )", "", phrase)
             phrase = phrase.removeprefix("actually ").removesuffix(" instead")
+            if phrase.startswith("personally built "):
+                phrase = phrase.removeprefix("personally ")
             # A contrast can end a negation or hypothetical without changing the actor.
             if phrase.startswith(("would have ", "have ", "did not ", "didn't ", "didn’t ", "never ", "not ")):
                 limited = True
@@ -467,11 +475,9 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 words = re.findall(r"\w+", task_text.removeprefix("that "))
                 task = " ".join(w for w in words if w not in {"a", "an", "the"})
                 if verb == "built":
-                    # Check short claims such as "built dashboards with Tableau".
-                    # Longer project descriptions can legitimately paraphrase the evidence.
-                    task = re.sub(r"\b(?:via|using)\b", "with", task)
-                    if " " in task.partition(" with ")[0]:
-                        continue
+                    # Keep the complete work item and its tool together.
+                    task = re.sub(r"\b(?:via|using)\b", "with", task.partition(" as well as ")[0])
+                    task = re.sub(r"\bgenerative ai\b", "genai", task)
                 if task:
                     yield verb, task
 
@@ -486,10 +492,21 @@ def _evidence_text(raw: Any, path: str, sources: dict[str, str], errors: list[st
     if unknown:
         _error(errors, f"{path}.evidence_ids", "unknown evidence ID(s): " + ", ".join(unknown))
     for verb, task in _actions(text):
+        # A generic personal "dashboards" cannot cover the team's "retention dashboards".
+        # Preserve the existing latitude for project paraphrases outside this literal check.
+        cited = [sources.get(str(ref), "") for ref in refs]
+        exact = False
+        if verb == "built":
+            item = task.partition(" with ")[0]
+            exact = any(f" {item} " in " " + " ".join(re.findall(r"\w+", src.casefold())) + " " for src in cited)
+            if not exact and " " in item and " with " not in task:
+                continue
         # Compare a task phrase, not isolated words elsewhere in the same record.
         if not any(
-            verb == action and (task == obj or (task.endswith(" " + obj) and not re.search(r"\d", task[:-len(obj)])))
-            for ref in refs for action, obj in _actions(sources.get(str(ref), ""))
+            verb == action and (task == obj or (
+                not exact and task.endswith(" " + obj) and not re.search(r"\d", task[:-len(obj)])
+            ))
+            for src in cited for action, obj in _actions(src)
         ):
             _error(errors, f"{path}.text", f"check '{verb}' against the cited source excerpt for this task "
                    f"({', '.join(map(str, refs))}). Restore the candidate's wording or cite confirmation.")
