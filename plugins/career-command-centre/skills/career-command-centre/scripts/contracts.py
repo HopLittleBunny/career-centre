@@ -419,7 +419,7 @@ def validate_career_passport(data: Any) -> list[str]:
 
 
 # A narrow English check for ownership upgrades, not a semantic verifier.
-_ACTION = re.compile(r"(led|owned|managed|coordinated|supervised|negotiated|approved|independently)\s+(.+)")
+_ACTION = re.compile(r"(led|owned|managed|coordinated|supervised|negotiated|approved|built|independently)\s+(.+)")
 _PAST_ACTION = re.compile(r"\b(?:[a-z]+ed|ran|built|made|wrote|did|took|held|independently)\b")
 
 
@@ -466,6 +466,12 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 # Normalise a leading demonstrative only after checking conditions.
                 words = re.findall(r"\w+", task_text.removeprefix("that "))
                 task = " ".join(w for w in words if w not in {"a", "an", "the"})
+                if verb == "built":
+                    # Check short claims such as "built dashboards with Tableau".
+                    # Longer project descriptions can legitimately paraphrase the evidence.
+                    task = re.sub(r"\b(?:via|using)\b", "with", task)
+                    if " " in task.partition(" with ")[0]:
+                        continue
                 if task:
                     yield verb, task
 
