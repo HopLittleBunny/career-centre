@@ -427,7 +427,7 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
     for sentence in re.split(r"[.;!?\n]+", text.casefold()):
         sentence = sentence.strip(" \t•-*“”\"")
         # A list of actions inherits its subject. A new actor ends that credit.
-        personal = bool(_PAST_ACTION.match(sentence))
+        personal = bool(_PAST_ACTION.match(sentence.removeprefix("actually ")))
         limited = False
         for part in re.split(r",? (?:and|while) |,? (?=but |who |as (?:she|he|they|we) )|, ", sentence):
             phrase = part.strip()
@@ -438,11 +438,15 @@ def _actions(text: str) -> Iterable[tuple[str, str]]:
                 personal = True
                 limited = False
                 phrase = re.sub(r"^i(?: (?:have |had )?|['’](?:ve|d) )", "", phrase)
+            phrase = phrase.removeprefix("actually ").removesuffix(" instead")
             # A contrast can end a negation or hypothetical without changing the actor.
             if phrase.startswith(("would have ", "have ", "did not ", "didn't ", "didn’t ", "never ", "not ")):
                 limited = True
             elif not _PAST_ACTION.match(phrase) and _PAST_ACTION.search(phrase):
                 personal = False
+            # Read the condition before removing context such as "across sites".
+            if re.search(r"\b(?:only if|if (?:assigned|asked|requested|required|given|approved))\b", phrase):
+                limited = True
             if not personal or limited:
                 continue
             match = _ACTION.fullmatch(phrase)
