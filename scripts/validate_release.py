@@ -98,6 +98,12 @@ def _validate_public_site(
                 )
 
     homepage = (PUBLIC_SITE / "index.html").read_text(encoding="utf-8")
+    first_try = homepage.partition('class="mobile-start"')[2].partition("</div>")[0]
+    if not all(text in first_try for text in (
+        'href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f"',
+        "Connect", "Try in chat", "send", "remote",
+    )):
+        errors.append("The phone example needs the public Career Centre link and steps to send the remote job prompt.")
     guide = (PUBLIC_SITE / "is-this-job-worth-applying-for.html").read_text(encoding="utf-8")
     if 'id="try-in-chat"' not in guide or not all(
         phrase in guide for phrase in ("A bank wants someone", "Flag any claim beyond the original facts",

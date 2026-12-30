@@ -67,8 +67,9 @@ document.querySelectorAll("[data-mode]").forEach((button) => {
     const [title, prompt] = starters[mode];
     document.querySelector("#sessionName").textContent = title;
     document.querySelector("#instructions").textContent =
-      "Choose “Try in chat”. Keep Career Centre selected. Replace only the starter text." +
-      (mode === "sample" ? "" : " Add your job ad.");
+      "Connect if asked. Tap “Try in chat”. Keep Career Centre selected. " +
+      (mode === "sample" ? "Paste the copied example over the starter and send."
+        : "Replace the starter with the copied prompt. Add your job ad and send.");
     drill.hidden = mode !== "sample";
     detail.open = drill.hidden;
     if (drill.hidden) {

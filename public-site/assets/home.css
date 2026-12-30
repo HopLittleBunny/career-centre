@@ -442,6 +442,7 @@ body.warm-site {
   }
 }
 
+.mobile-start { display: none; }
 .first-task {
   display: flex;
   flex-wrap: wrap;
@@ -470,11 +471,34 @@ body.warm-site {
     font: 16px/1.4 Georgia;
     margin: 0;
   }
+  .mobile-start {
+    display: block;
+    margin-top: 14px;
+    text-align: center;
+    font: 14px/1.35 Arial, sans-serif;
+  }
+  .mobile-start a {
+    display: block;
+    padding: 13px 6px;
+    margin-bottom: 7px;
+    border-radius: 8px;
+    background: var(--blue);
+    color: white;
+    font: bold 16px/1.25 Arial, sans-serif;
+    text-decoration: none;
+  }
+  .first-task .go {
+    color: var(--blue);
+    background: transparent;
+    text-decoration: underline;
+    text-underline-offset: .13em;
+    padding-inline: 0;
+  }
   .first-task {
     justify-content: space-between;
     font-size: clamp(13px, 3.7vw, 17px);
     gap: 0 .5em;
-    margin: 10px 0 16px;
+    margin: 4px 0 10px;
   }
 }
 #interview-studio {
