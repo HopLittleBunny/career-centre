@@ -112,6 +112,12 @@ def main() -> int:
     if errors:
         print(json.dumps(report, indent=2))
         return 1
+    if args.command == "append-event":
+        # Only validated roles and stages reach the summary used in scheduled snapshots.
+        for role in data["role_history"]:
+            if role["role_id"] == args.role_id:
+                role["last_application_stage"] = args.stage
+                break
     if args.command != "validate":
         _atomic_write(path, data)
     print(json.dumps(report, indent=2))

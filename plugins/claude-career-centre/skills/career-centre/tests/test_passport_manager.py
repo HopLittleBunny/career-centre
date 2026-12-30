@@ -13,6 +13,7 @@ FIXTURE_ROOT = Path(__file__).resolve().parent / "fixtures"
 sys.path.insert(0, str(SCRIPT_ROOT))
 sys.path.insert(0, str(FIXTURE_ROOT))
 
+from build_schedule_prompt import build_schedule_prompt  # noqa: E402
 from contracts import validate_career_passport  # noqa: E402
 from factory import career_passport  # noqa: E402
 
@@ -28,6 +29,40 @@ class PassportManagerTests(unittest.TestCase):
             text=True,
             env=environment,
         )
+
+    def test_application_event_reaches_the_next_search_without_moving_other_roles(self) -> None:
+        data = career_passport()
+        data["automation"] = {
+            "enabled": True, "cadence": "weekdays", "local_time": "08:00",
+            "timezone": "Australia/Melbourne", "max_displayed_roles": 3,
+            "application_pack_mode": "on_request", "destination": "scheduled_result_task",
+            "continuity_mode": "snapshot_only",
+        }
+        data["role_history"] = [
+            {"role_id": ref, "company": "City Museum", "title": "Coordinator",
+             "content_fingerprint": f"sha256:museum-{ref}",
+             "exact_posting_url": f"https://jobs.example.org/museum/coordinator-{ref}",
+             "first_seen_at": data["updated_at"], "last_seen_at": data["updated_at"],
+             "recommendation": "apply", "last_application_stage": "applied"}
+            for ref in ("A17", "B09")
+        ]
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "Career_Passport.json"
+            path.write_text(json.dumps(data), encoding="utf-8")
+            for stage in ("interview", "withdrawn"):
+                result = self._run(path, "append-event", "--role-id", "B09", "--stage", stage,
+                                   "--source", "user", "--note", "private scheduling detail")
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                saved = json.loads(path.read_text(encoding="utf-8"))
+                first, second = saved["role_history"]
+                self.assertEqual(first, data["role_history"][0])
+                self.assertEqual(second["recommendation"], "apply")
+                self.assertEqual(saved["application_events"][-1]["stage"], stage)
+                self.assertEqual(second["last_application_stage"], stage)
+                prompt = build_schedule_prompt(saved)
+                self.assertIn(f'"last_application_stage":"{stage}"', prompt)
+                self.assertNotIn("private scheduling detail", prompt)
+            self.assertEqual([e["stage"] for e in saved["application_events"]], ["interview", "withdrawn"])
 
     def test_feedback_and_advanced_preference_correction_persist_safely(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
