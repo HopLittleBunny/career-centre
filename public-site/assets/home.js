@@ -2,7 +2,7 @@ const caseFacts = "Fictional example. I coordinated testing across six branches.
 const starters = {
   role: [
     "Check a role",
-    "Start with the job ad alone. Quote one requirement that could rule me out and give me one question to ask the recruiter. Ask about my experience before scoring fit. Then recommend apply, maybe or pass. Keep role fit separate from shortlist chances. Without hiring data, say “shortlist chance unknown”. Here’s the ad…",
+    "Quote a possible deal-breaker if present. Give me one recruiter question. Ask about my experience before rating fit. Say apply, maybe or pass. Without hiring data, say “shortlist chance unknown”.",
   ],
   sample: [
     "Would you apply?",

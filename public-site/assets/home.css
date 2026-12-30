@@ -68,7 +68,7 @@ body.warm-site {
   clip-path: polygon(0 22%, 90% 0, 90% 80%, 100% 100%, 0 100%);
 }
 .desk .go,
-.goRow .go,
+.first-task .go,
 #session .go {
   display: inline-block;
   font: 700 1em Arial;
@@ -131,7 +131,7 @@ body.warm-site {
   font-size: clamp(16px, 1.45vw, 26px);
   margin-top: 2vw;
 }
-.goRow .go,
+.first-task .go,
 #session .go {
   background: var(--blue);
 }
@@ -226,7 +226,7 @@ body.warm-site {
 }
 .verdict button,
 #session button,
-.goRow button {
+.first-task button {
   font: inherit;
   cursor: pointer;
 }
@@ -442,6 +442,23 @@ body.warm-site {
   }
 }
 
+.first-task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1em;
+  font: 700 clamp(15px, 1.32vw, 23px) Arial, sans-serif;
+  margin-top: 1em;
+}
+.first-task a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.first-task .go {
+  min-height: 44px;
+  padding-inline: .85em;
+}
 .pitch a,
 .workflow-ribbon a {
   color: var(--blue);
@@ -451,7 +468,13 @@ body.warm-site {
 @media (max-width: 950px) {
   .pitch p {
     font: 16px/1.4 Georgia;
-    margin: 0 0 16px;
+    margin: 0;
+  }
+  .first-task {
+    justify-content: space-between;
+    font-size: clamp(13px, 3.7vw, 17px);
+    gap: 0 .5em;
+    margin: 10px 0 16px;
   }
 }
 #interview-studio {
