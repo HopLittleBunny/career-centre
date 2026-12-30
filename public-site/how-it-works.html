@@ -58,24 +58,34 @@
     </section>
 
     <section class="shell job-brief" id="job-search" aria-labelledby="job-brief-title">
-      <div>
+      <div id="return-search">
         <p class="eyebrow warm-eyebrow">Try it now</p>
         <h2 id="job-brief-title">Build your job search</h2>
         <p>No CV needed. Try the example or edit it here. <a href="#first-step">Unsure which job title to search for?</a> Start with one task you know well.</p>
         <div class="brief-fields" hidden>
-          <label>Target role<input id="target-role" required maxlength="100" autocomplete="off" value="Business analyst"></label>
-          <label>Where you can work<input id="target-place" required maxlength="120" autocomplete="off" value="Melbourne, Australia"></label>
-          <label>What would rule a job out?<input id="target-limit" maxlength="150" autocomplete="off" value="More than two days a week in the office"></label>
+          <label>Target role<input id="target-role" required maxlength="100" autocomplete="off" value="Business analyst" placeholder="E.g. Business analyst"></label>
+          <label>Where you can work<input id="target-place" required maxlength="120" autocomplete="off" value="Melbourne, Australia" placeholder="E.g. Melbourne, Australia"></label>
+          <label>What would rule a job out? (optional)<input id="target-limit" maxlength="150" autocomplete="off" placeholder="E.g. more than two office days"></label>
+          <details id="previous-search">
+            <summary>Continue a previous search</summary>
+            <p>Use job titles and reference numbers. Leave out names and contact details.</p>
+            <label>Already applied<input id="prior-roles" maxlength="400" autocomplete="off" placeholder="E.g. Museum coordinator, B09"></label>
+            <label>Ruled out<input id="excluded-roles" maxlength="400" autocomplete="off" placeholder="E.g. Visitor services, A17"></label>
+            <label>Interview coming up<input id="interview-role" maxlength="200" autocomplete="off" placeholder="E.g. Museum coordinator, B09, Friday"></label>
+            <p id="search-conflict" role="alert" hidden>This interview is also on your ruled-out list. Correct one of the two entries to continue.</p>
+          </details>
           <button type="button" id="brief-reset">Restore example</button>
         </div>
       </div>
       <div class="brief-output">
         <h3>Your search prompt</h3>
-        <blockquote id="job-prompt">Find up to three current openings matching “<span data-field="target-role">Business analyst</span>” in <span data-field="target-place">Melbourne, Australia</span>. My deal-breaker is “<span data-field="target-limit">More than two days a week in the office</span>”.
+        <blockquote id="job-prompt">Find up to three current openings matching “<span data-field="target-role">Business analyst</span>” in <span data-field="target-place">Melbourne, Australia</span>.<span id="search-context"></span>
 
 Check the employer’s careers page. Give me the direct link, closing date if listed and any requirement I should clarify. Flag missing details. Treat shortlist chances as unknown unless you can show supporting hiring data. If you can’t check live listings, ask me for a job ad instead.</blockquote>
         <button class="button secondary" data-copy="" hidden type="button"><span aria-live="polite">Copy search prompt</span></button>
-        <p>Open <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a>. Keep the plugin selected and replace any starter text. You can also try a chat with <a href="https://help.openai.com/en/articles/9237897-chatgpt-search">web search</a>.</p>
+        <a id="save-search" download="job-search.txt" hidden>Save search as text</a>
+        <p id="search-help" hidden>Next time, attach the saved text in a fresh chat and add any changes. The file stays on your device until you share it. <a href="#job-alerts">Set up weekday alerts separately</a>.</p>
+        <p>Open <a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Career Centre in ChatGPT</a>. Keep the plugin selected and replace any starter text with your prompt. You can also try a chat with <a href="https://help.openai.com/en/articles/9237897-chatgpt-search">web search</a>.</p>
       </div>
     </section>
 

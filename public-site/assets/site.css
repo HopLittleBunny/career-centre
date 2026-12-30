@@ -2746,6 +2746,10 @@ h1 {
 .job-brief [hidden] { display: none; }
 .brief-fields label { display: block; font-weight: 700; margin-top: 1rem; }
 .brief-fields input { display: block; width: 100%; font: inherit; font-weight: 400; color: inherit; background: var(--door-paper); border: 1px solid #8b8e8a; margin-top: .35rem; padding: .75rem; border-radius: .5rem; }
+#return-search { scroll-margin-top: 6rem; }
+#previous-search { margin-top: 1rem; }
+#return-search summary, #save-search { padding: .8rem 0; cursor: pointer; font-weight: 700; }
+#save-search:not([hidden]) { display: inline-block; margin-inline: .5rem; }
 #brief-reset { font: inherit; padding: .8rem 0; text-decoration: underline; border: none; color: inherit; background: transparent; cursor: pointer; }
 .brief-output { background: var(--door-navy-deep); color: white; padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: 1.4rem; }
 .brief-output h3 { color: var(--door-cream); font-size: 2rem; margin: 0; }

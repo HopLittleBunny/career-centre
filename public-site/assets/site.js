@@ -66,19 +66,47 @@
     const fields = brief.querySelector(".brief-fields");
     const prompt = brief.querySelector("#job-prompt");
     const copy = brief.querySelector("[data-copy]");
+    const save = brief.querySelector("#save-search");
+    const context = brief.querySelector("#search-context");
+    const previous = brief.querySelector("#previous-search");
+    if (location.hash === "#return-search") {
+      previous.open = true;
+      for (const input of fields.querySelectorAll("input[required]")) input.value = "";
+    }
     const pairs = Array.from(prompt.querySelectorAll("[data-field]"), span =>
       [span, document.getElementById(span.dataset.field)]);
     const render = () => {
       for (const [span, input] of pairs) {
-        span.textContent = input.value.trim() || (input.id === "target-limit" ? "No hard limits" : "[please specify]");
+        span.textContent = input.value.trim() || "[please specify]";
       }
+      const read = id => fields.querySelector(id).value.trim();
+      const limit = read("#target-limit");
+      const applied = read("#prior-roles");
+      const excluded = read("#excluded-roles");
+      const interview = read("#interview-role");
+      const sameRole = role => role.trim().toLowerCase() === interview.toLowerCase();
+      const conflict = interview && (sameRole(excluded) || excluded.split(/[,;]/).some(sameRole));
+      const updates = [
+        limit && "Deal-breaker: " + limit,
+        applied && "Already applied (skip repeat applications): " + applied,
+        excluded && "Ruled out (do not recommend or rehearse): " + excluded,
+        interview && "Interview: " + interview,
+        interview && "If this role is ruled out or conflicts with my limits, stop and ask me to clarify. Only for an eligible role, ask for the invitation and offer Interview Studio.",
+      ].filter(Boolean).join("\n");
+      context.textContent = updates ? "\n" + updates : "";
       copy.dataset.copy = prompt.textContent;
       copy.disabled = pairs.some(([, input]) => input.required && !input.value.trim());
-      copy.querySelector("span").textContent = copy.disabled ? "Add role and location" : "Copy search prompt";
+      brief.querySelector("#search-conflict").hidden = !conflict;
+      if (conflict) copy.disabled = true;
+      save.hidden = copy.disabled;
+      brief.querySelector("#search-help").hidden = copy.disabled;
+      if (copy.disabled) save.removeAttribute("href");
+      else save.href = "data:text/plain;charset=utf-8," + encodeURIComponent(prompt.textContent);
+      copy.querySelector("span").textContent = conflict ? "Check interview role" : copy.disabled ? "Add role and location" : "Copy search prompt";
     };
     fields.addEventListener("input", render);
     brief.querySelector("#brief-reset").addEventListener("click", () => {
-      for (const [, input] of pairs) input.value = input.defaultValue;
+      for (const input of fields.querySelectorAll("input")) input.value = input.defaultValue;
       render();
     });
     render();
