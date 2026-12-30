@@ -1,5 +1,9 @@
 # Changelog
 
+## 31 December 2026 · Career Centre 4.0.0-beta.49
+
+Two jobs can have the same title. When you record an interview or a withdrawal in your job passport, the saved search now updates the application with the matching job ID. Your other application keeps its stage. Private notes stay out of the search summary.
+
 ## 30 December 2026 · Career Centre 4.0.0-beta.48
 
 You built the reports. Your team built the dashboards. Before creating a Word CV, Career Centre can flag a sentence that gives you credit for both. If you built both, confirm it in your evidence. This check covers common English phrases and can miss paraphrases.
