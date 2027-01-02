@@ -2784,3 +2784,16 @@ h1 {
 .job-reply label { display: block; font-weight: 650; }
 .job-reply select { width: 100%; min-height: 46px; background: white; border: 1px solid #65758b; border-radius: .5rem; padding: .6rem; color: var(--navy-deep); font: inherit; font-size: 1rem; margin-top: .4rem; }
 .job-reply p { color: var(--navy-deep); margin-bottom: 0; }
+
+.guide-start { padding-block: clamp(24px, 5vw, 64px) 24px; }
+.guide-start .button { margin-top: 1.15rem; }
+.guide-start small { display: block; max-width: 34rem; margin: .7rem 0 1rem; color: var(--muted); }
+.guide-start nav { display: flex; flex-wrap: wrap; gap: .5rem; }
+.guide-start nav a { display: grid; place-items: center; min-height: 44px; padding: .3rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: white; text-decoration: none; font-weight: 650; }
+.guide-start nav a:hover { border-color: var(--navy); }
+@media (max-width: 680px) {
+  .guide-start h1 { font-size: clamp(2rem, 8vw, 2.7rem); }
+  .guide-start p { font-size: 1rem; margin-top: 1rem; line-height: 1.45; }
+  .guide-start nav { display: grid; grid-template-columns: 1fr 1fr; }
+  .guide-start nav a { padding-inline: .2rem; font-size: .9rem; text-align: center; }
+}
