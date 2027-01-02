@@ -1,20 +1,45 @@
 # Career Centre by Amit Sharma
 
-Career Centre is a free, open-source job search and interview prep plugin for ChatGPT and Claude by Amit Sharma. Compare job ads against your CV, choose where to apply and practise for the same role in one chat. Your provider’s plan limits apply.
+Career Centre is a free, open-source job search and interview prep plugin for ChatGPT and Claude. Find vacancies, compare job ads with your CV, tailor an application and practise for the same role in **Interview Studio**. Provider limits apply.
 
-**Interview Studio is included in Career Centre.** Pick a role and ask for a question about a gap in your CV. Practise with feedback and a retry after each answer, or take a mock interview with feedback at the end. [See an answer, a correction and a second attempt](https://hoplittlebunny.github.io/career-centre/interview-studio.html#practise).
+[Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html) · [Try a sample in your browser](https://hoplittlebunny.github.io/career-centre/)
 
-**What does a fit score mean?** A score of 9/10 means your CV closely matches the job requirements. It cannot predict whether you’ll be shortlisted. [See the same CV scored in three chats](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#fit-check).
+## Is this job worth applying for?
 
-[Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) · [Install for Claude](https://hoplittlebunny.github.io/career-centre/install.html)
+Select Career Centre in a new chat. Try this without sharing your CV.
 
-In ChatGPT, connect the plugin by Amit Sharma and select it in a new chat. Try “I can be in the office twice a week. This job says hybrid. What should I ask before applying?” You can start without a CV, a Codex workspace or an API key.
+```text
+Job fit example. “Remote” job, three
+office days a week. My limit is one.
+Give a verdict and one recruiter
+question in 45 words.
+```
 
-**Would you apply if a director made the launch decision?** A bank wants someone who took a pilot into production. You coordinated testing across six branches. Ask whether that qualifies before you rewrite your CV.
+**Skip** if the three days are mandatory. Ask the recruiter whether one day would be acceptable. Now change just one fact in the same chat.
 
-[See the job ad, CV evidence and interview answer](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#worked-example) · [Try the case in any chat](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#try-in-chat) · [Use the worksheet offline](public-site/job-decision-worksheet.md)
+```text
+Change only the office requirement
+to one day per week. Same one-day
+limit. Give a verdict and one
+recruiter question in 45 words.
+```
 
-**Gemini chat pilot** · [Download the Gemini ZIP](https://github.com/HopLittleBunny/career-centre/releases/download/v4.0.0-beta.50/career-centre-gemini-20261226.zip). Upload it intact in [Gemini Skills](https://gemini.google.com/customize/skills) where available, then select Career Centre in a standard chat. This edition supports conversational job comparisons and interview practice. It excludes document builders and background tasks.
+**Maybe.** The commute fits. You still need to check the work, pay and other requirements. These were the verdicts in one fictional ChatGPT test with beta.50.
+
+## Already have a job ad?
+
+Paste the ad and a few relevant lines from your CV. Remove names and contact details first.
+
+```text
+Compare the must-haves with my CV.
+Show what I can prove, what
+conflicts with the job and what is
+still unclear. Ask about the biggest
+gap before drafting one CV bullet I
+could defend in an interview.
+```
+
+**Got an interview?** Give Interview Studio the invitation, time and time zone. Say **Teach me** for a company lesson, **Practise with me** for feedback and a retry, **Interview me** for a mock with feedback at the end, or **Final hour** for a short brief. You can [plan your sessions](https://hoplittlebunny.github.io/career-centre/interview-studio.html#plan) or [try one coached answer](https://hoplittlebunny.github.io/career-centre/interview-studio.html#practise).
 
 ## Try a job search without uploading your CV
 
@@ -26,25 +51,18 @@ Link to each employer’s vacancy. If the ad only says “hybrid”, mark the of
 as unknown and draft a question for the recruiter. Show fewer roles if needed.
 ```
 
-In our 26 December 2026 test, one employer described the role as hybrid. The ad gave no weekly limit. Career Centre returned one lead to check and asked whether the two-day limit also applied during onboarding. No role was confirmed to fit.
-
 Check the employer links before applying. If search is unavailable, paste the job ads. Once you choose a role, share a few lines of relevant experience and ask Interview Studio for one question about a gap in your CV.
 
-**Interview booked?** [Plan your remaining practice sessions](https://hoplittlebunny.github.io/career-centre/interview-studio.html#plan) in your local time. Save a calendar file for the company lesson, practice and final brief. No sign-in or CV needed.
+[Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
 
-Try this fictional example in a fresh chat.
+[Set up weekday job alerts in ChatGPT](https://hoplittlebunny.github.io/career-centre/how-it-works.html?utm_source=github&utm_medium=referral&utm_campaign=readme#job-alerts). See a simulated search catch an earlier deadline and a change in office days without repeating yesterday’s results. Scheduling depends on account access.
 
-```text
-Mock interview for support. I log complaints and my manager resolves them. Ask one question, then wait.
-```
+**What does a fit score mean?** A score of 9/10 means your CV closely matches the job requirements. It cannot predict whether you’ll be shortlisted. [See the same CV scored in three chats](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#fit-check).
 
-Expect one question you can answer yourself. Check whether the coach keeps the manager’s decision separate from your work.
+[Compare Career Centre, Qarera, Career Ops and Recruiter BFF](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html). See [three vacancies for one candidate](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#three-jobs) and the question that resolves an unclear requirement.
 
-[Test Career Centre against plain ChatGPT](public-site/test-fixtures/blind-comparison.txt). Change a shift requirement halfway through. Does the coach switch to the job you can still take?
-
-[Compare one CV with three jobs in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). Both initially suggested practising for a job they’d ruled out. When the office requirement changed, both picked the one remaining job. Try the two prompts and check which roles survive each decision.
-
-**Want to practise out loud?** [Try the 45-second Interview Studio drill](https://hoplittlebunny.github.io/career-centre/interview-studio.html#aloud). Talk through a CV claim, check the transcript and try again. Switch to a blind mock for feedback at the end. Say “Final hour” to get a six-line brief.
+<details>
+<summary>See three job decisions and the interview answer that needed a retry</summary>
 
 ## Which of these three jobs should I apply for?
 
@@ -62,7 +80,9 @@ A Melbourne business analyst can spend two days a week in the office. They coord
 
 [Try the four prompts and read the actual replies](https://hoplittlebunny.github.io/career-centre/test-fixtures/three-jobs-beta17.txt). This is one fictional exercise in ChatGPT with Career Centre beta.17 selected on 23 December 2026. It does not predict hiring outcomes.
 
-**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.50)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.50. [See the version history](CHANGELOG.md).
+**Would you apply if a director made the launch decision?** A bank wants someone who took a pilot into production. You coordinated testing across six branches. Ask whether that qualifies before you rewrite your CV.
+
+[See the job ad, CV evidence and interview answer](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#worked-example) · [Try the case in any chat](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#try-in-chat) · [Use the worksheet offline](public-site/job-decision-worksheet.md)
 
 **“I managed six direct reports.” Could you defend that in an interview?** Two candidates said it. One covered three weeks of meetings. The other managed six staff for two years. [Try both records and check four answers](https://hoplittlebunny.github.io/career-centre/interview-studio.html#direct-reports). Career Centre and plain ChatGPT caught the difference. Career Centre also made an unsupported assumption about the first candidate’s earlier career.
 
@@ -74,15 +94,26 @@ For a long list of vacancies to track, [compare Career Ops](https://github.com/c
 
 **Can I retry without changing my original mock score?** Yes. Ask Interview Studio to coach your next attempt separately. [Try a second exercise](https://hoplittlebunny.github.io/#career-review).
 
-## Can ChatGPT help me find a job and tailor my CV?
+</details>
 
-[Build a job search prompt](https://hoplittlebunny.github.io/career-centre/how-it-works.html#job-search) from your role, location and one deal-breaker. Ask for current employer links. Check the requirements before tailoring a CV or résumé.
+<details>
+<summary>Compare with plain ChatGPT and try a mock interview</summary>
 
-[Set up weekday job alerts in ChatGPT](https://hoplittlebunny.github.io/career-centre/how-it-works.html?utm_source=github&utm_medium=referral&utm_campaign=readme#job-alerts). See a simulated search catch an earlier deadline and a change in office days without repeating yesterday’s results. Scheduling depends on account access.
+Try this fictional example in a fresh chat.
 
-**Is this job worth applying for?** Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
+```text
+Mock interview for support. I log complaints and my manager resolves them. Ask one question, then wait.
+```
 
-**Interview Studio is included in [Career Centre for ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f).** Say “Open Interview Studio” and share the job description, interview time and time zone.
+Expect one question you can answer yourself. Check whether the coach keeps the manager’s decision separate from your work.
+
+[Test Career Centre against plain ChatGPT](public-site/test-fixtures/blind-comparison.txt). Change a shift requirement halfway through. Does the coach switch to the job you can still take?
+
+[Compare one CV with three jobs in plain ChatGPT and Career Centre](public-site/test-fixtures/three-ads-beta32.txt). Both initially suggested practising for a job they’d ruled out. When the office requirement changed, both picked the one remaining job. Try the two prompts and check which roles survive each decision.
+
+**Want to practise out loud?** [Try the 45-second Interview Studio drill](https://hoplittlebunny.github.io/career-centre/interview-studio.html#aloud). Talk through a CV claim, check the transcript and try again. Switch to a blind mock for feedback at the end. Say “Final hour” to get a six-line brief.
+
+In our 26 December 2026 test, one employer described the role as hybrid. The ad gave no weekly limit. Career Centre returned one lead to check and asked whether the two-day limit also applied during onboarding. No role was confirmed to fit.
 
 [Try the four modes](https://hoplittlebunny.github.io/career-centre/interview-studio.html?utm_source=github&utm_medium=referral&utm_campaign=readme) to learn about the employer, practise an answer, run a mock interview or get a final-hour brief. Try this in chat without installing anything.
 
@@ -92,19 +123,21 @@ For a long list of vacancies to track, [compare Career Ops](https://github.com/c
 
 **Does 9/10 mean a 90% chance of an interview?** No. In three fresh Career Centre chats, one fictional CV scored 9/10 each time. All three recommended applying and left personal shortlist chances unknown. [Repeat the CV fit test and see how the separate evidence score works](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#fit-check).
 
-[Compare Career Centre, Qarera, Career Ops and Recruiter BFF](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html). See [three vacancies for one candidate](https://hoplittlebunny.github.io/career-centre/compare-ai-job-search-tools.html#three-jobs) and the question that resolves an unclear requirement.
+</details>
 
-**Use it now:** [Open Career Centre in ChatGPT](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f)
+## Can ChatGPT help me find a job and tailor my CV?
 
-**Learn more:** [Product site](https://hoplittlebunny.github.io/career-centre/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Installation guide](https://hoplittlebunny.github.io/career-centre/install.html) · [Apache 2.0 License](LICENSE)
+Yes. Ask for current employer links, check each vacancy and choose one role. Ask Career Centre to tailor your CV using only the experience you can explain. If a claim is unclear, [practise explaining the gap](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#explain-gaps). Review every claim before you submit it yourself.
 
-Career Centre is created by Amit Sharma and published through his `HopLittleBunny` GitHub account.
+Try [a fictional bank role](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html?utm_source=github&utm_medium=referral&utm_campaign=readme) before uploading anything. You coordinated testing at six branches. The director approved the launch. Would the recruiter count that experience?
 
-Career Centre is a free, evidence-safe career decision agent packaged for ChatGPT and Claude. “Free” means there is no separate Career Centre subscription, API key or publisher-operated backend; the user still needs an eligible ChatGPT or Claude plan and uses that plan's allowance. It helps a job seeker move from an uploaded CV and a few natural preferences to selective role recommendations, exact posting links, honest fit commentary, Word application packs and application follow-through.
+**Which version should I use?** For Interview Studio, open the [ChatGPT plugin (4.0.0-beta.50)](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f). For manual setup, [download the Claude plugin or ChatGPT skill](https://hoplittlebunny.github.io/career-centre/install.html). Both include Interview Studio in beta.50. [See the version history](CHANGELOG.md).
 
-The plugins are intentionally backend-free. Amit Sharma does not operate a model API, CV database or account system for them. The user's ChatGPT or Claude environment performs the reasoning and document work using the user's own plan and product limits.
+**Gemini chat pilot** · [Download the Gemini ZIP](https://github.com/HopLittleBunny/career-centre/releases/download/v4.0.0-beta.50/career-centre-gemini-20261226.zip). Upload it intact in [Gemini Skills](https://gemini.google.com/customize/skills) where available, then select Career Centre in a standard chat. This edition supports conversational job comparisons and interview practice. It excludes document builders and background tasks.
 
-In ChatGPT, look for **Career Centre** by Amit Sharma. [Try a job-fit check](https://hoplittlebunny.github.io/career-centre/install.html#first-task) with a fictional candidate, then [practise explaining a gap](https://hoplittlebunny.github.io/career-centre/is-this-job-worth-applying-for.html#explain-gaps).
+**Learn more** · [Product site](https://hoplittlebunny.github.io/career-centre/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Installation guide](https://hoplittlebunny.github.io/career-centre/install.html) · [Apache 2.0 License](LICENSE)
+
+There is no separate Career Centre subscription or API key. You need access to a supported host. Its plan limits and privacy settings apply. Check [availability and the first task](https://hoplittlebunny.github.io/career-centre/install.html#first-task) if you cannot see the plugin.
 
 ## Compare a job without uploading your CV
 
@@ -121,8 +154,6 @@ Job requirement:
 > Led a global transformation programme.
 
 Career Centre may identify relevant collaboration evidence, but it must not quietly rewrite “supported APAC” as “led global.” It shows the gap, uncertainty and evidence boundary before recommending `Apply`, `Maybe` or `Skip`.
-
-That is the product in miniature: AI can improve how a candidate tells a career story, but it cannot invent a more impressive career. If that boundary matters to you, **star the repository** and inspect or improve the open methodology.
 
 ## The user experience
 
