@@ -1,5 +1,9 @@
 # Changelog
 
+## 2 January 2027 · Career Centre 4.0.0-beta.50
+
+The first ChatGPT example compares a remote job requiring three office days with your one-day limit. Try it without a CV to get a verdict and one question for the recruiter.
+
 ## 31 December 2026 · Career Centre 4.0.0-beta.49
 
 Two jobs can have the same title. When you record an interview or a withdrawal in your job passport, the saved search now updates the application with the matching job ID. Your other application keeps its stage. Private notes stay out of the search summary.

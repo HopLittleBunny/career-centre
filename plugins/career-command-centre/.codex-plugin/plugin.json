@@ -15,7 +15,7 @@
       "Scheduled Work"
     ],
     "defaultPrompt": [
-      "Example job ad says “remote, three days a week in the office”. What should I check before applying?",
+      "Job fit example. “Remote” job, three office days a week. My limit is one. Give a verdict and one recruiter question in 45 words.",
       "Help me find jobs. Ask for my target role, location and one deal-breaker. No CV yet. Use employer links.",
       "Start Interview Studio. Ask me one practice question for my role, then coach my retry."
     ],
@@ -25,7 +25,7 @@
     "supportURL": "https://hoplittlebunny.github.io/career-centre/support.html"
   },
   "name": "career-command-centre",
-  "version": "4.0.0-beta.49",
+  "version": "4.0.0-beta.50",
   "description": "Help job seekers find openings, compare job descriptions with a CV or resume, tailor applications and practise interviews in ChatGPT.",
   "author": {
     "name": "Amit Sharma",
