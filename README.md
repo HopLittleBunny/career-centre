@@ -9,19 +9,25 @@ Career Centre is a free, open-source job search and interview prep plugin for Ch
 Select Career Centre in a new chat. Try this without sharing your CV.
 
 ```text
-Job fit example. “Remote” job, three
-office days a week. My limit is one.
-Give a verdict and one recruiter
-question in 45 words.
+Job fit example.
+“Remote” job, three
+office days a week.
+My limit is one.
+Give a verdict and one
+recruiter question
+in 45 words.
 ```
 
 **Skip** if the three days are mandatory. Ask the recruiter whether one day would be acceptable. Now change just one fact in the same chat.
 
 ```text
-Change only the office requirement
-to one day per week. Same one-day
-limit. Give a verdict and one
-recruiter question in 45 words.
+Change only the office
+requirement to one day
+per week.
+Same one-day limit.
+Give a verdict and one
+recruiter question
+in 45 words.
 ```
 
 **Maybe.** The commute fits. You still need to check the work, pay and other requirements. These were the verdicts in one fictional ChatGPT test with beta.50.
@@ -31,12 +37,15 @@ recruiter question in 45 words.
 Paste the ad and a few relevant lines from your CV. Remove names and contact details first.
 
 ```text
-Compare the must-haves with my CV.
-Show what I can prove, what
-conflicts with the job and what is
-still unclear. Ask about the biggest
-gap before drafting one CV bullet I
-could defend in an interview.
+Compare the must-haves
+with my CV. Show what I
+can prove, what conflicts
+with the job and what
+is still unclear.
+Ask about the biggest gap
+before drafting one CV
+bullet I could defend in
+an interview.
 ```
 
 **Got an interview?** Give Interview Studio the invitation, time and time zone. Say **Teach me** for a company lesson, **Practise with me** for feedback and a retry, **Interview me** for a mock with feedback at the end, or **Final hour** for a short brief. You can [plan your sessions](https://hoplittlebunny.github.io/career-centre/interview-studio.html#plan) or [try one coached answer](https://hoplittlebunny.github.io/career-centre/interview-studio.html#practise).
